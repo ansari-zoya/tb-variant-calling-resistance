@@ -1,0 +1,1089 @@
+CHROM	POS	TYPE	REF	ALT	EVIDENCE	FTYPE	STRAND	NT_POS	AA_POS	EFFECT	LOCUS_TAG	GENE	PRODUCT
+Chromosome	2532	snp	C	T	T:196 C:0	CDS	+	481/1209	161/402	synonymous_variant c.481C>T p.Leu161Leu	Rv0002	dnaN	DNA polymerase III subunit beta
+Chromosome	9143	snp	C	T	T:178 C:0	CDS	+	1842/2517	614/838	synonymous_variant c.1842C>T p.Ile614Ile	Rv0006	gyrA	DNA gyrase subunit A
+Chromosome	13460	snp	G	A	A:202 G:0	CDS	-	99/426	33/141	synonymous_variant c.99C>T p.Asp33Asp	Rv0010c		membrane protein
+Chromosome	14401	snp	G	A	A:229 G:1	CDS	+	313/789	105/262	missense_variant c.313G>A p.Glu105Lys	Rv0012		membrane protein
+Chromosome	15036	snp	C	G	G:166 C:0	CDS	+	123/699	41/232	synonymous_variant c.123C>G p.Ala41Ala	Rv0013	trpG	anthranilate synthase component II
+Chromosome	15117	snp	G	C	C:135 G:0	CDS	+	204/699	68/232	missense_variant c.204G>C p.Met68Ile	Rv0013	trpG	anthranilate synthase component II
+Chromosome	21819	snp	C	A	A:175 C:0	CDS	-	1363/1545	455/514	missense_variant c.1363G>T p.Ala455Ser	Rv0018c	pstP	phosphoserine/threonine phosphatase PstP
+Chromosome	23174	snp	A	C	C:228 A:1	CDS	-	8/1545	3/514	missense_variant c.8T>G p.Leu3Arg	Rv0018c	pstP	phosphoserine/threonine phosphatase PstP
+Chromosome	27469	snp	G	A	A:136 G:0								
+Chromosome	29641	snp	G	A	A:227 G:0								
+Chromosome	33436	snp	C	T	T:180 C:1	CDS	+	213/330	71/109	synonymous_variant c.213C>T p.Gly71Gly	Rv0030		hypothetical protein
+Chromosome	33841	snp	C	G	G:222 C:0								
+Chromosome	36538	snp	C	T	T:173 C:0	CDS	+	2244/2316	748/771	synonymous_variant c.2244C>T p.Ser748Ser	Rv0032	bioF2	8-amino-7-oxononanoate synthase
+Chromosome	39758	snp	G	A	A:270 G:0	CDS	-	72/774	24/257	synonymous_variant c.72C>T p.His24His	Rv0036c		hypothetical protein
+Chromosome	42281	snp	A	C	C:265 A:0	CDS	-	71/348	24/115	missense_variant c.71T>G p.Phe24Cys	Rv0039c		transmembrane protein
+Chromosome	43945	snp	G	A	A:209 G:0	CDS	+	384/2910	128/969	synonymous_variant c.384G>A p.Val128Val	Rv0041	leuS	leucine--tRNA ligase
+Chromosome	50557	snp	C	T	T:174 C:2	CDS	-	568/1104	190/367	missense_variant c.568G>A p.Gly190Arg	Rv0046c	ino1	inositol-3-phosphate synthase
+Chromosome	51949	snp	G	A	A:177 G:0	CDS	-	749/870	250/289	missense_variant c.749C>T p.Ala250Val	Rv0048c		membrane protein
+Chromosome	54394	snp	G	A	A:218 G:0	CDS	+	732/2037	244/678	synonymous_variant c.732G>A p.Ala244Ala	Rv0050	ponA1	bifunctional penicillin-insensitive transglycosylase/penicillin-sensitive transpeptidase
+Chromosome	55533	ins	T	TGCC	TGCC:57 T:1	CDS	+	1891/2037	631/678	conservative_inframe_insertion c.1888_1890dupCCG p.Pro630dup	Rv0050	ponA1	bifunctional penicillin-insensitive transglycosylase/penicillin-sensitive transpeptidase
+Chromosome	55813	snp	G	A	A:170 G:0	CDS	+	118/1683	40/560	missense_variant c.118G>A p.Ala40Thr	Rv0051		transmembrane protein
+Chromosome	63214	snp	C	T	T:168 C:0	CDS	+	15/693	5/230	synonymous_variant c.15C>T p.Tyr5Tyr	Rv0059		hypothetical protein
+Chromosome	67792	snp	C	T	T:216 C:0	CDS	+	870/1440	290/479	synonymous_variant c.870C>T p.Cys290Cys	Rv0063		oxidoreductase
+Chromosome	68688	snp	C	T	T:155 C:0	CDS	+	69/2940	23/979	synonymous_variant c.69C>T p.Gly23Gly	Rv0064		transmembrane protein
+Chromosome	70267	snp	T	G	G:192 T:0	CDS	+	1648/2940	550/979	missense_variant c.1648T>G p.Phe550Val	Rv0064		transmembrane protein
+Chromosome	71439	del	CCGGGGGCCGGACGTCCCCCCCGCGA	C	C:119 CCGGGGGCCGGACGTCCCCCCCGCGA:0	CDS	+	2824/2940	942/979	frameshift_variant c.2824_2848delGGGCCGGACGTCCCCCCCGCGACGG p.Gly942fs	Rv0064		transmembrane protein
+Chromosome	84908	snp	C	T	T:166 C:0	CDS	+	913/1173	305/390	synonymous_variant c.913C>T p.Leu305Leu	Rv0075		aminotransferase
+Chromosome	89200	snp	T	G	G:189 T:0	CDS	+	179/459	60/152	missense_variant c.179T>G p.Val60Gly	Rv0080		hypothetical protein
+Chromosome	97696	snp	C	T	T:178 C:1								
+Chromosome	102348	snp	T	C	C:193 T:0	CDS	+	1766/2286	589/761	missense_variant c.1766T>C p.Leu589Ser	Rv0092	ctpA	cation transporter ATPase A
+Chromosome	103600	snp	G	A	A:210 G:0	CDS	-	64/849	22/282	missense_variant c.64C>T p.Arg22Cys	Rv0093c		membrane protein
+Chromosome	104824	snp	A	C	C:547 A:2	repeat_region	-	392/411	131/136	missense_variant c.392T>G p.Ile131Ser			
+Chromosome	104838	snp	G	T	T:538 G:4	repeat_region	-	378/411	126/136	missense_variant c.378C>A p.Asp126Glu			
+Chromosome	105007	complex	CTCAG	GTCAA	GTCAA:98 CTCAG:0	repeat_region	-	209/411	69/136	missense_variant c.205_209delCTGAGinsTTGAC p.Ser70Thr			
+Chromosome	105045	snp	C	G	G:127 C:0	repeat_region	-	171/411	57/136	missense_variant c.171G>C p.Glu57Asp			
+Chromosome	105050	snp	C	G	G:140 C:0	repeat_region	-	166/411	56/136	missense_variant c.166G>C p.Ala56Pro			
+Chromosome	123520	snp	C	T	T:207 C:0	CDS	+	1204/1515	402/504	missense_variant c.1204C>T p.His402Tyr	Rv0104		hypothetical protein
+Chromosome	125830	ins	G	GA	GA:180 G:0	CDS	-	4711/4899	1571/1632	frameshift_variant c.4711dupT p.Ser1571fs	Rv0107c	ctpI	cation-transporter ATPase I
+Chromosome	126803	snp	G	A	A:152 G:0	CDS	-	3739/4899	1247/1632	missense_variant c.3739C>T p.Pro1247Ser	Rv0107c	ctpI	cation-transporter ATPase I
+Chromosome	131174	ins	T	TG	TG:183 T:0								
+Chromosome	135695	snp	C	A	A:211 C:0	CDS	+	1746/2058	582/685	synonymous_variant c.1746C>A p.Ile582Ile	Rv0111		transmembrane acyltransferase
+Chromosome	137153	snp	A	C	C:173 A:0	CDS	+	865/957	289/318	missense_variant c.865A>C p.Thr289Pro	Rv0112	gca	GDP-mannose 4,6-dehydratase
+Chromosome	138151	snp	G	A	A:149 G:1	CDS	+	211/573	71/190	missense_variant c.211G>A p.Ala71Thr	Rv0114	gmhB	D-glycero-alpha-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+Chromosome	139756	snp	C	T	T:188 C:1								
+Chromosome	141733	snp	G	A	A:185 G:0	CDS	+	534/945	178/314	synonymous_variant c.534G>A p.Gly178Gly	Rv0117	oxyS	oxidative stress response regulatory protein OxyS
+Chromosome	143207	snp	C	T	T:234 C:0	CDS	-	670/1749	224/582	missense_variant c.670G>A p.Gly224Ser	Rv0118c	oxcA	oxalyl-CoA decarboxylase OxcA
+Chromosome	160357	snp	C	T	T:187 C:0	CDS	-	426/1083	142/360	synonymous_variant c.426G>A p.Gly142Gly	Rv0132c	fgd2	F420-dependent glucose-6-phosphate dehydrogenase
+Chromosome	163814	snp	T	C	C:187 T:4	CDS	+	449/1326	150/441	missense_variant c.449T>C p.Met150Thr	Rv0136	cyp138	cytochrome P450 Cyp138
+Chromosome	178297	snp	A	C	C:153 A:0	CDS	-	1013/1767	338/588	missense_variant c.1013T>G p.Ile338Ser	Rv0151c	PE1	PE family protein PE1
+Chromosome	195360	snp	C	T	T:138 C:0	CDS	+	368/1665	123/554	missense_variant c.368C>T p.Ala123Val	Rv0166	fadD5	fatty-acid--CoA ligase FadD5
+Chromosome	197397	snp	G	C	C:176 G:0	CDS	+	537/798	179/265	synonymous_variant c.537G>C p.Leu179Leu	Rv0167	yrbE1A	membrane protein
+Chromosome	199470	snp	G	T	T:246 G:0	CDS	+	937/1365	313/454	missense_variant c.937G>T p.Ala313Ser	Rv0169	mce1A	Mce family protein Mce1A
+Chromosome	206481	complex	GGGT	CGGG	CGGG:110 GGGT:5	CDS	+	1251/1548	417/515	synonymous_variant c.1251_1254delGGGTinsCGGG p.419	Rv0174	mce1F	Mce family protein Mce1F
+Chromosome	208316	ins	A	AT	AT:99 A:0	CDS	+	867/969	289/322	frameshift_variant c.866dupT p.Ser290fs	Rv0176		Mce associated transmembrane protein
+Chromosome	208321	complex	CG	T	T:98 CG:0	CDS	+	870/969	290/322	frameshift_variant&synonymous_variant c.870_871delCGinsT p.Ala291fs	Rv0176		Mce associated transmembrane protein
+Chromosome	208710	snp	C	A	A:188 C:0	CDS	+	294/555	98/184	synonymous_variant c.294C>A p.Gly98Gly	Rv0177		Mce associated protein
+Chromosome	217201	snp	C	T	T:236 C:0	CDS	+	933/2076	311/691	synonymous_variant c.933C>T p.Asn311Asn	Rv0186	bglS	beta-glucosidase BglS
+Chromosome	223752	snp	G	C	C:223 G:0	CDS	+	189/1101	63/366	synonymous_variant c.189G>C p.Gly63Gly	Rv0192		hypothetical protein
+Chromosome	224901	snp	C	G	G:178 C:0	CDS	-	1671/1848	557/615	synonymous_variant c.1671G>C p.Val557Val	Rv0193c		hypothetical protein
+Chromosome	225668	snp	T	C	C:195 T:0	CDS	-	904/1848	302/615	missense_variant c.904A>G p.Ser302Gly	Rv0193c		hypothetical protein
+Chromosome	226517	snp	C	T	T:186 C:0	CDS	-	55/1848	19/615	missense_variant c.55G>A p.Ala19Thr	Rv0193c		hypothetical protein
+Chromosome	233358	snp	C	A	A:172 C:0	CDS	+	1128/2289	376/762	synonymous_variant c.1128C>A p.Val376Val	Rv0197		oxidoreductase
+Chromosome	233364	snp	C	G	G:168 C:0	CDS	+	1134/2289	378/762	missense_variant c.1134C>G p.Ser378Arg	Rv0197		oxidoreductase
+Chromosome	234398	snp	A	C	C:134 A:0	CDS	+	2168/2289	723/762	missense_variant c.2168A>C p.Asp723Ala	Rv0197		oxidoreductase
+Chromosome	234494	ins	T	TGC	TGC:105 T:0	CDS	+	2266/2289	756/762	frameshift_variant c.2265_2266insCG p.Ser756fs	Rv0197		oxidoreductase
+Chromosome	243598	snp	G	A	A:150 G:0	CDS	+	215/1104	72/367	missense_variant c.215G>A p.Arg72His	Rv0205		transmembrane protein
+Chromosome	249522	snp	C	T	T:230 C:0	CDS	+	485/1086	162/361	missense_variant c.485C>T p.Ala162Val	Rv0209		hypothetical protein
+Chromosome	251575	snp	A	G	G:219 A:0	CDS	+	1456/1479	486/492	missense_variant c.1456A>G p.Thr486Ala	Rv0210		hypothetical protein
+Chromosome	251669	snp	C	T	T:157 C:0								
+Chromosome	252083	snp	A	C	C:208 A:0	CDS	+	302/1821	101/606	missense_variant c.302A>C p.Asn101Thr	Rv0211	pckA	phosphoenolpyruvate carboxykinase
+Chromosome	260282	snp	T	G	G:265 T:0	CDS	-	550/909	184/302	missense_variant c.550A>C p.Thr184Pro	Rv0217c	lipW	esterase LipW
+Chromosome	261716	snp	G	T	T:273 G:0	CDS	+	793/1329	265/442	missense_variant c.793G>T p.Val265Phe	Rv0218		transmembrane protein
+Chromosome	263306	snp	T	C	C:161 T:0	CDS	+	495/1212	165/403	synonymous_variant c.495T>C p.Gly165Gly	Rv0220	lipC	esterase LipC
+Chromosome	275328	snp	G	C	C:191 G:0	CDS	-	636/981	212/326	synonymous_variant c.636C>G p.Thr212Thr	Rv0230c	php	phosphotriesterase
+Chromosome	283313	snp	G	A	A:198 G:0	CDS	-	3539/4203	1180/1400	missense_variant c.3539C>T p.Thr1180Ile	Rv0236c	aftD	alpha-(1->3)-arabinofuranosyltransferase
+Chromosome	287843	snp	C	T	T:208 C:0	CDS	+	658/1167	220/388	missense_variant c.658C>T p.Pro220Ser	Rv0237	lpqI	lipoprotein LpqI
+Chromosome	289095	snp	A	G	G:146 A:0								
+Chromosome	304923	snp	G	A	A:171 G:1	CDS	+	2058/2562	686/853	synonymous_variant c.2058G>A p.Lys686Lys	Rv0252	nirB	nitrite reductase large subunit NirB
+Chromosome	309765	snp	T	C	C:166 T:0	CDS	+	67/375	23/124	stop_lost c.67T>C p.Ter23Argext*?	Rv0257		hypothetical protein
+Chromosome	317720	snp	C	T	T:253 C:0	CDS	-	3435/3630	1145/1209	synonymous_variant c.3435G>A p.Arg1145Arg	Rv0266c	oplA	5-oxoprolinase OplA
+Chromosome	320180	snp	G	A	A:254 G:0	CDS	-	975/3630	325/1209	synonymous_variant c.975C>T p.Ile325Ile	Rv0266c	oplA	5-oxoprolinase OplA
+Chromosome	321338	ins	T	TC	TC:123 T:0	CDS	+	10/1392	4/463	frameshift_variant c.9dupC p.Thr4fs	Rv0267	narU	nitrite extrusion protein NarU
+Chromosome	322655	snp	C	T	T:145 C:0	CDS	+	1325/1392	442/463	missense_variant c.1325C>T p.Ala442Val	Rv0267	narU	nitrite extrusion protein NarU
+Chromosome	325505	snp	C	T	T:195 C:0	CDS	+	939/1683	313/560	synonymous_variant c.939C>T p.Val313Val	Rv0270	fadD2	fatty-acid--CoA ligase FadD2
+Chromosome	329923	snp	T	C	C:170 T:2	CDS	-	403/621	135/206	missense_variant c.403A>G p.Thr135Ala	Rv0273c		transcriptional regulator
+Chromosome	330002	snp	G	A	A:179 G:0	CDS	-	324/621	108/206	synonymous_variant c.324C>T p.Ser108Ser	Rv0273c		transcriptional regulator
+Chromosome	331502	snp	G	A	A:89 G:0	CDS	-	157/726	53/241	synonymous_variant c.157C>T p.Leu53Leu	Rv0275c		transcriptional regulator
+Chromosome	331588	snp	A	G	G:100 A:0	CDS	-	71/726	24/241	missense_variant c.71T>C p.Leu24Ser	Rv0275c		transcriptional regulator
+Chromosome	333212	snp	C	G	G:218 C:9								
+Chromosome	333292	snp	G	A	A:205 G:0								
+Chromosome	333680	snp	C	G	G:306 C:0	CDS	-	2631/2874	877/957	missense_variant c.2631G>C p.Glu877Asp	Rv0278c		PE-PGRS family protein PE_PGRS3
+Chromosome	335642	snp	G	A	A:253 G:0	CDS	-	669/2874	223/957	synonymous_variant c.669C>T p.Ala223Ala	Rv0278c		PE-PGRS family protein PE_PGRS3
+Chromosome	335803	snp	G	C	C:195 G:0	CDS	-	508/2874	170/957	missense_variant c.508C>G p.Arg170Gly	Rv0278c		PE-PGRS family protein PE_PGRS3
+Chromosome	335847	snp	C	A	A:38 C:0	CDS	-	464/2874	155/957	missense_variant c.464G>T p.Gly155Val	Rv0278c		PE-PGRS family protein PE_PGRS3
+Chromosome	342146	snp	C	A	A:130 C:0	CDS	+	17/1896	6/631	missense_variant c.17C>A p.Ala6Glu	Rv0282	eccA3	ESX-3 secretion system protein EccA
+Chromosome	343103	snp	C	G	G:167 C:0	CDS	+	974/1896	325/631	missense_variant c.974C>G p.Ala325Gly	Rv0282	eccA3	ESX-3 secretion system protein EccA
+Chromosome	343281	snp	C	G	G:190 C:0	CDS	+	1152/1896	384/631	synonymous_variant c.1152C>G p.Ala384Ala	Rv0282	eccA3	ESX-3 secretion system protein EccA
+Chromosome	350489	snp	C	G	G:171 C:0	CDS	+	555/1542	185/513	synonymous_variant c.555C>G p.Ala185Ala	Rv0286	PPE4	PPE family protein PPE4
+Chromosome	355181	snp	G	A	A:188 G:0	CDS	+	684/1386	228/461	synonymous_variant c.684G>A p.Lys228Lys	Rv0291	mycP3	membrane-anchored mycosin MycP
+Chromosome	361145	snp	T	C	C:189 T:2	CDS	-	11/1398	4/465	missense_variant c.11A>G p.Glu4Gly	Rv0296c		sulfatase
+Chromosome	367471	snp	A	G	G:159 A:2	CDS	-	5294/6615	1765/2204	missense_variant c.5294T>C p.Phe1765Ser	Rv0304c	PPE5	PPE family protein PPE5
+Chromosome	372149	snp	A	G	G:225 A:4	CDS	-	616/6615	206/2204	synonymous_variant c.616T>C p.Leu206Leu	Rv0304c	PPE5	PPE family protein PPE5
+Chromosome	372913	snp	C	A	A:160 C:0	CDS	-	2799/2892	933/963	synonymous_variant c.2799G>T p.Gly933Gly	Rv0305c	PPE6	PPE family protein PPE6
+Chromosome	373282	del	TA	T	T:183 TA:0	CDS	-	2429/2892	810/963	frameshift_variant c.2429delT p.Leu810fs	Rv0305c	PPE6	PPE family protein PPE6
+Chromosome	381030	snp	G	A	A:196 G:0	CDS	+	475/1863	159/620	missense_variant c.475G>A p.Gly159Ser	Rv0312		hypothetical protein
+Chromosome	383081	snp	A	G	G:166 A:0	CDS	-	461/663	154/220	missense_variant c.461T>C p.Ile154Thr	Rv0314c		membrane protein
+Chromosome	391853	snp	G	A	A:197 G:0	CDS	+	502/681	168/226	missense_variant c.502G>A p.Ala168Thr	Rv0324		transcriptional regulator
+Chromosome	392261	snp	C	T	T:222 C:0	CDS	+	223/225	75/74	stop_gained&splice_region_variant c.223C>T p.Gln75*	Rv0325		hypothetical protein
+Chromosome	411371	snp	T	C	C:178 T:1	CDS	+	534/1923	178/640	synonymous_variant c.534T>C p.Gly178Gly	Rv0342	iniA	isoniazid inductible protein IniA
+Chromosome	412280	snp	G	T	T:194 G:0	CDS	+	1443/1923	481/640	missense_variant c.1443G>T p.Gln481His	Rv0342	iniA	isoniazid inductible protein IniA
+Chromosome	422745	snp	C	T	T:155 C:0	CDS	+	294/1188	98/395	synonymous_variant c.294C>T p.Gly98Gly	Rv0352	dnaJ1	chaperone protein DnaJ
+Chromosome	424320	ins	T	TC	TC:122 T:0	CDS	-	374/426	125/141	frameshift_variant c.374dupG p.Ile126fs	Rv0354c	PPE7	PPE family protein PPE7
+Chromosome	424932	snp	A	T	T:248 A:0	CDS	-	9748/9903	3250/3300	missense_variant c.9748T>A p.Phe3250Ile	Rv0355c	PPE8	PPE family protein PPE8
+Chromosome	425193	snp	A	T	T:59 A:0	CDS	-	9487/9903	3163/3300	missense_variant c.9487T>A p.Ser3163Thr	Rv0355c	PPE8	PPE family protein PPE8
+Chromosome	428698	snp	T	C	C:132 T:0	CDS	-	5982/9903	1994/3300	synonymous_variant c.5982A>G p.Ala1994Ala	Rv0355c	PPE8	PPE family protein PPE8
+Chromosome	438271	snp	A	G	G:166 A:0	CDS	+	754/780	252/259	missense_variant c.754A>G p.Thr252Ala	Rv0359		zinc metalloprotease
+Chromosome	445780	snp	T	C	C:277 T:0	CDS	-	746/1212	249/403	missense_variant c.746A>G p.His249Arg	Rv0368c		hypothetical protein
+Chromosome	447442	snp	T	C	C:175 T:0	CDS	-	602/897	201/298	missense_variant c.602A>G p.Glu201Gly	Rv0370c		oxidoreductase
+Chromosome	455325	complex	GGGGC	CGGGT	CGGGT:176 GGGGC:0	CDS	+	905/966	302/321	missense_variant c.905_909delGGGGCinsCGGGT p.Arg302Pro	Rv0377		HTH-type transcriptional regulator
+Chromosome	455759	snp	T	G	G:110 T:0	CDS	+	123/222	41/73	synonymous_variant c.123T>G p.Gly41Gly	Rv0378		hypothetical protein
+Chromosome	467504	complex	GACGC	AACGGCG	AACGGCG:149 GACGC:0								
+Chromosome	467516	snp	G	C	C:190 G:1								
+Chromosome	467526	snp	C	G	G:205 C:1								
+Chromosome	468357	snp	G	A	A:200 G:0	CDS	+	23/1260	8/419	missense_variant c.23G>A p.Gly8Glu	Rv0389	purT	phosphoribosylglycinamide formyltransferase PurT
+Chromosome	482418	snp	C	T	T:189 C:0	CDS	-	814/2877	272/958	missense_variant c.814G>A p.Gly272Arg	Rv0402c	mmpL1	transmembrane transport protein MmpL1
+Chromosome	483935	snp	G	T	T:152 G:0								
+Chromosome	491742	snp	C	T	T:212 C:2	CDS	+	960/1011	320/336	synonymous_variant c.960C>T p.Phe320Phe	Rv0407	fgd1	F420-dependent glucose-6-phosphate dehydrogenase
+Chromosome	492150	snp	C	G	G:221 C:0	CDS	+	365/2073	122/690	missense_variant c.365C>G p.Ala122Gly	Rv0408	pta	phosphate acetyltransferase
+Chromosome	498531	snp	G	A	A:174 G:0	CDS	-	1089/1320	363/439	synonymous_variant c.1089C>T p.Ala363Ala	Rv0412c		membrane protein
+Chromosome	502347	snp	G	C	C:205 G:0	CDS	+	181/207	61/68	missense_variant c.181G>C p.Val61Leu	Rv0416	thiS	sulfur carrier protein ThiS
+Chromosome	505974	snp	A	G	G:174 A:0	CDS	+	889/1497	297/498	missense_variant c.889A>G p.Thr297Ala	Rv0419	lpqM	lipoprotein peptidase LpqM
+Chromosome	506386	snp	T	C	C:224 T:0	CDS	+	1301/1497	434/498	missense_variant c.1301T>C p.Ile434Thr	Rv0419	lpqM	lipoprotein peptidase LpqM
+Chromosome	510135	snp	C	G	G:181 C:0	CDS	-	91/1644	31/547	missense_variant c.91G>C p.Ala31Pro	Rv0423c	thiC	phosphomethylpyrimidine synthase
+Chromosome	514657	snp	G	T	T:321 G:0	CDS	-	665/4620	222/1539	missense_variant c.665C>A p.Ala222Glu	Rv0425c	ctpH	metal cation transporting ATPase H
+Chromosome	517358	snp	C	T	T:176 C:2	CDS	-	446/909	149/302	missense_variant c.446G>A p.Gly149Asp	Rv0428c		GCN5-like N-acetyltransferase
+Chromosome	517411	snp	G	A	A:202 G:0	CDS	-	393/909	131/302	synonymous_variant c.393C>T p.Arg131Arg	Rv0428c		GCN5-like N-acetyltransferase
+Chromosome	519185	snp	G	T	T:148 G:0	CDS	+	113/495	38/164	missense_variant c.113G>T p.Gly38Val	Rv0431		tuberculin-like peptide
+Chromosome	522081	snp	G	A	A:177 G:0	CDS	+	568/654	190/217	missense_variant c.568G>A p.Ala190Thr	Rv0434		hypothetical protein
+Chromosome	524891	snp	A	C	C:176 A:0	CDS	-	500/861	167/286	missense_variant c.500T>G p.Val167Gly	Rv0436c	pssA	CDP-diacylglycerol--serine O-phosphatidyltransferase
+Chromosome	527316	snp	G	C	C:200 G:0	CDS	-	45/1218	15/405	missense_variant c.45C>G p.Ile15Met	Rv0438c	moeA2	molybdopterin molybdenumtransferase
+Chromosome	528354	snp	A	C	C:205 A:0								
+Chromosome	534427	snp	A	T	T:165 A:1								
+Chromosome	542396	snp	G	C	C:199 G:0	CDS	+	255/711	85/236	synonymous_variant c.255G>C p.Thr85Thr	Rv0452		transcriptional regulator
+Chromosome	542900	snp	C	T	T:164 C:0								
+Chromosome	546357	snp	G	A	A:192 G:0	CDS	-	447/915	149/304	synonymous_variant c.447C>T p.Thr149Thr	Rv0456c	echA2	enoyl-CoA hydratase EchA2
+Chromosome	555991	snp	G	A	A:157 G:0	CDS	-	316/1425	106/474	missense_variant c.316C>T p.Arg106Cys	Rv0465c		HTH-type transcriptional regulator
+Chromosome	559234	snp	G	A	A:239 G:0	CDS	+	340/861	114/286	missense_variant c.340G>A p.Asp114Asn	Rv0468	fadB2	3-hydroxybutyryl-CoA dehydrogenase
+Chromosome	565404	snp	T	G	G:172 T:0	CDS	+	384/423	128/140	synonymous_variant c.384T>G p.Arg128Arg	Rv0474		HTH-type transcriptional regulator
+Chromosome	565655	snp	G	A	A:148 G:0								
+Chromosome	573384	snp	G	T	T:216 G:0	CDS	-	418/756	140/251	missense_variant c.418C>A p.Leu140Ile	Rv0484c		short-chain type oxidoreductase
+Chromosome	584171	snp	C	T	T:193 C:0	CDS	-	520/990	174/329	missense_variant c.520G>A p.Gly174Ser	Rv0493c		hypothetical protein
+Chromosome	584511	snp	T	G	G:168 T:0	CDS	-	180/990	60/329	synonymous_variant c.180A>C p.Thr60Thr	Rv0493c		hypothetical protein
+Chromosome	589290	ins	C	CG	CG:208 C:0	CDS	+	112/876	38/291	frameshift_variant c.111dupG p.Pro38fs	Rv0499		hypothetical protein
+Chromosome	590763	snp	C	G	G:131 C:0	CDS	+	681/888	227/295	missense_variant c.681C>G p.Asp227Glu	Rv0500	proC	pyrroline-5-carboxylate reductase
+Chromosome	595374	snp	T	C	C:121 T:0								
+Chromosome	599868	snp	G	A	A:154 G:1	CDS	+	2670/2907	890/968	synonymous_variant c.2670G>A p.Arg890Arg	Rv0507	mmpL2	transmembrane transport protein MmpL2
+Chromosome	609511	complex	GCCG	ACCA	ACCA:184 GCCG:0	CDS	+	766/1311	256/436	missense_variant c.766_769delGCCGinsACCA p.AlaAla256ThrThr	Rv0517		acyltransferase
+Chromosome	623270	complex	GTGG	CTGA	CTGA:67 GTGG:0	CDS	+	478/1785	160/594	missense_variant c.478_481delGTGGinsCTGA p.ValVal160LeuIle	Rv0532	PE_PGRS6	PE-PGRS family protein PE_PGRS6
+Chromosome	623464	snp	G	C	C:227 G:0	CDS	+	672/1785	224/594	synonymous_variant c.672G>C p.Gly224Gly	Rv0532	PE_PGRS6	PE-PGRS family protein PE_PGRS6
+Chromosome	648856	snp	C	T	T:213 C:0	CDS	+	321/1137	107/378	synonymous_variant c.321C>T p.Gly107Gly	Rv0557	mgtA	GDP-mannose-dependent alpha-mannosyltransferase
+Chromosome	648992	snp	C	G	G:250 C:1	CDS	+	457/1137	153/378	missense_variant c.457C>G p.Leu153Val	Rv0557	mgtA	GDP-mannose-dependent alpha-mannosyltransferase
+Chromosome	651772	snp	C	A	A:192 C:0	CDS	-	984/1227	328/408	synonymous_variant c.984G>T p.Ser328Ser	Rv0561c		oxidoreductase
+Chromosome	655986	snp	G	T	T:199 G:0								
+Chromosome	657578	snp	G	A	A:184 G:0	CDS	-	462/492	154/163	synonymous_variant c.462C>T p.Asp154Asp	Rv0566c		hypothetical protein
+Chromosome	659341	snp	C	T	T:145 C:0								
+Chromosome	662911	snp	C	T	T:203 C:0	CDS	+	1617/2079	539/692	synonymous_variant c.1617C>T p.Ala539Ala	Rv0570	nrdZ	vitamin B12-dependent ribonucleoside-diphosphate reductase
+Chromosome	670545	snp	A	G	G:154 A:1	CDS	+	698/1305	233/434	missense_variant c.698A>G p.His233Arg	Rv0576		transcriptional regulator
+Chromosome	672330	complex	CCC	TCA	TCA:387 CCC:0	CDS	-	3587/3921	1195/1306	missense_variant c.3585_3587delGGGinsTGA p.Gly1196Asp	Rv0578c	PE_PGRS7	PE-PGRS family protein PE_PGRS7
+Chromosome	674416	snp	C	T	T:375 C:2	CDS	-	1501/3921	501/1306	missense_variant c.1501G>A p.Gly501Ser	Rv0578c	PE_PGRS7	PE-PGRS family protein PE_PGRS7
+Chromosome	684290	snp	G	A	A:169 G:0								
+Chromosome	690248	snp	A	C	C:200 A:0	CDS	+	1190/1446	397/481	missense_variant c.1190A>C p.Asn397Thr	Rv0591	mce2C	Mce family protein Mce2C
+Chromosome	690450	snp	C	A	A:261 C:0	CDS	+	1392/1446	464/481	synonymous_variant c.1392C>A p.Ala464Ala	Rv0591	mce2C	Mce family protein Mce2C
+Chromosome	700776	snp	C	T	T:219 C:0	CDS	+	538/951	180/316	missense_variant c.538C>T p.Pro180Ser	Rv0604	lpqO	lipoprotein LpqO
+Chromosome	705062	snp	G	C	C:262 G:1	CDS	-	848/1158	283/385	missense_variant c.848C>G p.Pro283Arg	Rv0610c		hypothetical protein
+Chromosome	705602	snp	C	T	T:203 C:1	CDS	-	308/1158	103/385	missense_variant c.308G>A p.Ser103Asn	Rv0610c		hypothetical protein
+Chromosome	712693	snp	G	A	A:236 G:0								
+Chromosome	713310	snp	C	T	T:330 C:0	CDS	+	595/1092	199/363	missense_variant c.595C>T p.Arg199Cys	Rv0620	galK	galactokinase
+Chromosome	715266	snp	G	A	A:181 G:0	CDS	+	1065/1065	355/354	stop_gained&splice_region_variant c.1065G>A p.Trp355*	Rv0621		membrane protein
+Chromosome	717588	snp	G	A	A:272 G:0	CDS	-	306/741	102/246	synonymous_variant c.306C>T p.Val102Val	Rv0625c		transmembrane protein
+Chromosome	744624	snp	G	T	T:421 G:0	CDS	+	1906/3648	636/1215	missense_variant c.1906G>T p.Val636Phe	Rv0648		alpha-mannosidase
+Chromosome	748107	ins	G	GA	GA:182 G:0								
+Chromosome	753088	snp	C	T	T:215 C:0	CDS	-	280/384	94/127	missense_variant c.280G>A p.Ala94Thr	Rv0656c	vapC6	ribonuclease VapC6
+Chromosome	757182	snp	G	A	A:190 G:0	CDS	+	1046/2364	349/787	missense_variant c.1046G>A p.Gly349Asp	Rv0663	atsD	arylsulfatase AtsD
+Chromosome	761155	snp	C	T	T:140 C:2	CDS	+	1349/3519	450/1172	missense_variant c.1349C>T p.Ser450Leu	Rv0667	rpoB	DNA-directed RNA polymerase subunit beta
+Chromosome	763031	snp	C	T	T:186 C:1	CDS	+	3225/3519	1075/1172	synonymous_variant c.3225C>T p.Ala1075Ala	Rv0667	rpoB	DNA-directed RNA polymerase subunit beta
+Chromosome	766487	snp	C	T	T:157 C:0	CDS	+	3118/3951	1040/1316	missense_variant c.3118C>T p.Pro1040Ser	Rv0668	rpoC	DNA-directed RNA polymerase subunit beta'
+Chromosome	767366	snp	C	T	T:105 C:1								
+Chromosome	767414	snp	A	G	G:163 A:0								
+Chromosome	775254	snp	A	C	C:233 A:0	CDS	+	472/792	158/263	missense_variant c.472A>C p.Ile158Leu	Rv0675	echA5	enoyl-CoA hydratase EchA5
+Chromosome	776100	snp	A	G	G:165 A:0	CDS	-	2381/2895	794/964	missense_variant c.2381T>C p.Ile794Thr	Rv0676c	mmpL5	transmembrane transport protein MmpL5
+Chromosome	781687	snp	A	G	G:205 A:2	CDS	+	128/375	43/124	missense_variant c.128A>G p.Lys43Arg	Rv0682	rpsL	30S ribosomal protein S12
+Chromosome	809806	snp	C	T	T:214 C:2								
+Chromosome	812435	snp	C	T	T:211 C:2	CDS	+	377/564	126/187	missense_variant c.377C>T p.Pro126Leu	Rv0716	rplE	50S ribosomal protein L5
+Chromosome	815236	snp	C	T	T:205 C:0	CDS	+	47/441	16/146	missense_variant c.47C>T p.Thr16Ile	Rv0723	rplO	50S ribosomal protein L15
+Chromosome	815851	snp	G	A	A:175 G:0	CDS	+	189/1872	63/623	synonymous_variant c.189G>A p.Arg63Arg	Rv0724	sppA	protease IV SppA
+Chromosome	820752	snp	T	C	C:230 T:0	CDS	-	725/981	242/326	missense_variant c.725A>G p.His242Arg	Rv0728c	serA2	D-3-phosphoglycerate dehydrogenase SerA
+Chromosome	821102	snp	C	T	T:250 C:0	CDS	-	375/981	125/326	synonymous_variant c.375G>A p.Leu125Leu	Rv0728c	serA2	D-3-phosphoglycerate dehydrogenase SerA
+Chromosome	821907	snp	C	T	T:234 C:4	CDS	+	401/1347	134/448	missense_variant c.401C>T p.Pro134Leu	Rv0729	xylB	D-xylulose kinase XylB
+Chromosome	832109	snp	A	G	G:134 A:0	CDS	+	334/528	112/175	missense_variant c.334A>G p.Arg112Gly	Rv0740		hypothetical protein
+Chromosome	835716	snp	G	A	A:273 G:1	CDS	+	16/2352	6/783	missense_variant c.16G>A p.Ala6Thr	Rv0746	PE_PGRS9	PE-PGRS family protein PE_PGRS9
+Chromosome	836414	complex	GGG	CGC	CGC:274 GGG:0	CDS	+	714/2352	238/783	missense_variant c.714_716delGGGinsCGC p.Gly239Ala	Rv0746	PE_PGRS9	PE-PGRS family protein PE_PGRS9
+Chromosome	837218	complex	GGTGGG	CGCGGC	CGCGGC:238 GGTGGG:0	CDS	+	1518/2352	506/783	missense_variant c.1518_1523delGGTGGGinsCGCGGC p.ValGly507AlaAla	Rv0746	PE_PGRS9	PE-PGRS family protein PE_PGRS9
+Chromosome	837293	snp	G	C	C:163 G:0	CDS	+	1593/2352	531/783	synonymous_variant c.1593G>C p.Ala531Ala	Rv0746	PE_PGRS9	PE-PGRS family protein PE_PGRS9
+Chromosome	837332	complex	TTCCGATCG	CGGCGGGGC	CGGCGGGGC:26 TTCCGATCG:0	CDS	+	1632/2352	544/783	missense_variant c.1632_1640delTTCCGATCGinsCGGCGGGGC p.SerAspArg545GlyGlyAla	Rv0746	PE_PGRS9	PE-PGRS family protein PE_PGRS9
+Chromosome	837911	snp	G	T	T:227 G:1	CDS	+	2211/2352	737/783	synonymous_variant c.2211G>T p.Gly737Gly	Rv0746	PE_PGRS9	PE-PGRS family protein PE_PGRS9
+Chromosome	847995	snp	C	T	T:185 C:1								
+Chromosome	848407	snp	T	C	C:158 T:0	CDS	-	1634/1938	545/645	missense_variant c.1634A>G p.Lys545Arg	Rv0755c	PPE12	PPE family protein PPE12
+Chromosome	853153	snp	T	G	G:183 T:0	CDS	+	758/1458	253/485	missense_variant c.758T>G p.Phe253Cys	Rv0758	phoR	two component system response sensor kinase PhoR
+Chromosome	854252	del	GC	G	G:154 GC:3								
+Chromosome	871271	snp	C	A	A:166 C:0	CDS	+	1264/1419	422/472	missense_variant c.1264C>A p.Pro422Thr	Rv0777	purB	adenylosuccinate lyase PurB
+Chromosome	874640	snp	C	T	T:173 C:0								
+Chromosome	874835	ins	C	CCG	CCG:197 C:0								
+Chromosome	888993	del	ACCTCAACACCCCCTCAAGTGAAGGAGG	A	A:57 ACCTCAACACCCCCTCAAGTGAAGGAGG:0	repeat_region	+			intergenic_region n.888994_889020delCCTCAACACCCCCTCAAGTGAAGGAGG 			
+Chromosome	894888	snp	C	T	T:185 C:0	CDS	+	258/348	86/115	synonymous_variant c.258C>T p.Ser86Ser	Rv0801		hypothetical protein
+Chromosome	909453	snp	C	A	A:158 C:0								
+Chromosome	910436	snp	C	T	T:172 C:0	CDS	-	407/813	136/270	missense_variant c.407G>A p.Ser136Asn	Rv0817c		hypothetical protein
+Chromosome	911261	snp	C	T	T:186 C:0	CDS	+	290/768	97/255	missense_variant c.290C>T p.Pro97Leu	Rv0818		transcriptional regulator
+Chromosome	913274	snp	G	C	C:206 G:0	CDS	+	549/777	183/258	synonymous_variant c.549G>C p.Ser183Ser	Rv0820	phoT	phosphate ABC transporter ATP-binding protein PhoT
+Chromosome	916046	snp	G	T	T:183 G:0	CDS	-	266/2055	89/684	missense_variant c.266C>A p.Pro89His	Rv0822c		hypothetical protein
+Chromosome	921174	snp	C	T	T:173 C:3								
+Chromosome	927072	mnp	GG	CC	CC:123 GG:0	CDS	+	1712/2250	571/749	missense_variant c.1712_1713delGGinsCC p.Gly571Ala	Rv0833	PE_PGRS13	PE-PGRS family protein PE_PGRS13
+Chromosome	929094	snp	C	A	A:200 C:0	CDS	-	1392/2649	464/882	synonymous_variant c.1392G>T p.Ala464Ala	Rv0834c	PE_PGRS14	PE-PGRS family protein PE_PGRS14
+Chromosome	929748	snp	T	C	C:276 T:0	CDS	-	738/2649	246/882	synonymous_variant c.738A>G p.Ala246Ala	Rv0834c	PE_PGRS14	PE-PGRS family protein PE_PGRS14
+Chromosome	931123	snp	C	T	T:224 C:0	CDS	+	171/645	57/214	synonymous_variant c.171C>T p.Tyr57Tyr	Rv0835	lpqQ	lipoprotein LpqQ
+Chromosome	932280	snp	C	T	T:252 C:2	CDS	-	653/654	218/217	stop_gained&splice_region_variant c.653G>A p.Trp218*	Rv0836c		hypothetical protein
+Chromosome	932994	snp	A	T	T:196 A:0								
+Chromosome	933699	snp	T	G	G:172 T:0	CDS	-	333/1029	111/342	synonymous_variant c.333A>C p.Gly111Gly	Rv0837c		hypothetical protein
+Chromosome	934230	snp	G	C	C:217 G:1								
+Chromosome	934611	snp	T	G	G:166 T:0								
+Chromosome	938246	snp	G	A	A:128 G:0	CDS	+	135/1293	45/430	synonymous_variant c.135G>A p.Leu45Leu	Rv0842		integral membrane protein
+Chromosome	941845	snp	A	C	C:171 A:0	CDS	+	656/1278	219/425	missense_variant c.656A>C p.Glu219Ala	Rv0845		sensor histidine kinase NarS
+Chromosome	948270	snp	G	A	A:181 G:1	CDS	-	199/828	67/275	stop_gained c.199C>T p.Arg67*	Rv0851c		short-chain type dehydrogenase/reductase
+Chromosome	948294	snp	C	T	T:203 C:0	CDS	-	175/828	59/275	missense_variant c.175G>A p.Gly59Ser	Rv0851c		short-chain type dehydrogenase/reductase
+Chromosome	951142	snp	A	C	C:188 A:0								
+Chromosome	957117	snp	C	T	T:197 C:0	CDS	+	825/2163	275/720	synonymous_variant c.825C>T p.Asp275Asp	Rv0860	fadB	fatty oxidation protein FadB
+Chromosome	960367	snp	G	A	A:166 G:1	CDS	-	2246/2271	749/756	missense_variant c.2246C>T p.Ser749Leu	Rv0862c		hypothetical protein
+Chromosome	964099	snp	T	C	C:170 T:0	CDS	+	231/426	77/141	synonymous_variant c.231T>C p.Arg77Arg	Rv0866	moaE2	molybdopterin synthase catalytic subunit 2
+Chromosome	966508	snp	G	A	A:235 G:1	CDS	-	840/1083	280/360	synonymous_variant c.840C>T p.Ala280Ala	Rv0869c	moaA2	molybdenum cofactor biosynthesis protein MoaA
+Chromosome	968426	ins	A	AGCCGGGTTG	AGCCGGGTTG:169 A:17	CDS	-	1818/1821	606/606	conservative_inframe_insertion c.1810_1818dupCAACCCGGC p.Gly606_Ter607insGlnProGly	Rv0872c	PE_PGRS15	PE-PGRS family protein PE_PGRS15
+Chromosome	969733	del	GC	G	G:151 GC:15	CDS	-	511/1821	171/606	frameshift_variant c.511delG p.Ala171fs	Rv0872c	PE_PGRS15	PE-PGRS family protein PE_PGRS15
+Chromosome	970204	snp	G	A	A:166 G:0	CDS	-	41/1821	14/606	missense_variant c.41C>T p.Ala14Val	Rv0872c	PE_PGRS15	PE-PGRS family protein PE_PGRS15
+Chromosome	976896	del	TGG	T	T:152 TGG:0	CDS	-	1307/1332	436/443	frameshift_variant c.1306_1307delCC p.Pro436fs	Rv0878c	PPE13	PPE family protein PPE13
+Chromosome	982655	snp	G	A	A:190 G:0								
+Chromosome	996982	snp	G	A	A:171 G:0	CDS	+	459/1182	153/393	synonymous_variant c.459G>A p.Ala153Ala	Rv0894		transcriptional regulator
+Chromosome	1010204	ins	C	CG	CG:140 C:0	CDS	+	72/1599	24/532	frameshift_variant c.71dupG p.Cys25fs	Rv0907		hypothetical protein
+Chromosome	1014815	snp	G	T	T:162 G:1	CDS	+	135/180	45/59	missense_variant c.135G>T p.Gln45His	Rv0909		antitoxin
+Chromosome	1024346	snp	G	A	A:203 G:0	CDS	+	136/477	46/158	missense_variant c.136G>A p.Gly46Ser	Rv0918		hypothetical protein
+Chromosome	1031285	snp	G	A	A:156 G:0	CDS	-	580/1287	194/428	missense_variant c.580C>T p.Pro194Ser	Rv0924c	mntH	divalent metal cation transporter MntH
+Chromosome	1032674	snp	C	G	G:140 C:0								
+Chromosome	1039467	snp	C	T	T:170 C:1	CDS	-	448/1995	150/664	missense_variant c.448G>A p.Asp150Asn	Rv0931c	pknD	serine/threonine-protein kinase PknD
+Chromosome	1040706	snp	C	A	A:170 C:0	CDS	-	343/1113	115/370	missense_variant c.343G>T p.Ala115Ser	Rv0932c	pstS2	phosphate ABC transporter substrate-binding lipoprotein PstS
+Chromosome	1042177	ins	G	GA	GA:170 G:0	CDS	+	64/1125	22/374	frameshift_variant c.63_64insA p.Ala22fs	Rv0934	pstS1	phosphate ABC transporter substrate-binding lipoprotein PstS
+Chromosome	1051949	snp	G	A	A:185 G:0	CDS	-	369/774	123/257	synonymous_variant c.369C>T p.Ala123Ala	Rv0941c		hypothetical protein
+Chromosome	1052899	snp	C	T	T:198 C:0	CDS	-	838/1041	280/346	missense_variant c.838G>A p.Asp280Asn	Rv0943c		monooxygenase
+Chromosome	1054784	snp	G	C	C:184 G:0	CDS	+	538/762	180/253	missense_variant c.538G>C p.Gly180Arg	Rv0945		oxidoreductase
+Chromosome	1063765	snp	A	G	G:175 A:0	CDS	+	626/912	209/303	missense_variant c.626A>G p.Lys209Arg	Rv0952	sucD	succinyl-CoA ligase subunit alpha
+Chromosome	1080192	snp	A	G	G:197 A:0	CDS	+	1450/2313	484/770	missense_variant c.1450A>G p.Asn484Asp	Rv0969	ctpV	copper-exporting ATPase
+Chromosome	1093850	snp	C	G	G:197 C:2	CDS	-	507/996	169/331	synonymous_variant c.507G>C p.Gly169Gly	Rv0978c	PE_PGRS17	PE-PGRS family protein PE_PGRS17
+Chromosome	1093928	snp	G	A	A:49 G:0	CDS	-	429/996	143/331	synonymous_variant c.429C>T p.Asn143Asn	Rv0978c	PE_PGRS17	PE-PGRS family protein PE_PGRS17
+Chromosome	1095669	complex	ACCC	GCCG	GCCG:32 ACCC:0	CDS	-	783/1374	260/457	synonymous_variant c.780_783delGGGTinsCGGC p.262	Rv0980c	PE_PGRS18	PE-PGRS family protein PE_PGRS18
+Chromosome	1095678	snp	G	A	A:43 G:1	CDS	-	774/1374	258/457	synonymous_variant c.774C>T p.Gly258Gly	Rv0980c	PE_PGRS18	PE-PGRS family protein PE_PGRS18
+Chromosome	1097023	snp	A	G	G:126 A:0	CDS	+	202/687	68/228	missense_variant c.202A>G p.Ser68Gly	Rv0981	mprA	two-component response regulator MrpA
+Chromosome	1098523	snp	A	T	T:148 A:1	CDS	+	1016/1515	339/504	missense_variant c.1016A>T p.His339Leu	Rv0982	mprB	two component histidine-protein kinase/phosphatase MprB
+Chromosome	1103786	snp	G	T	T:217 G:0	CDS	+	1245/2568	415/855	missense_variant c.1245G>T p.Leu415Phe	Rv0987		adhesion component ABC transporter permease
+Chromosome	1103895	ins	A	ACC	ACC:136 A:0	CDS	+	1358/2568	453/855	frameshift_variant c.1356_1357dupCC p.Arg453fs	Rv0987		adhesion component ABC transporter permease
+Chromosome	1104690	snp	G	T	T:179 G:0	CDS	+	2149/2568	717/855	missense_variant c.2149G>T p.Val717Phe	Rv0987		adhesion component ABC transporter permease
+Chromosome	1105102	snp	A	C	C:198 A:1	CDS	+	2561/2568	854/855	missense_variant c.2561A>C p.Glu854Ala	Rv0987		adhesion component ABC transporter permease
+Chromosome	1105284	snp	A	G	G:189 A:0	CDS	+	169/1161	57/386	missense_variant c.169A>G p.Ile57Val	Rv0988		hypothetical protein
+Chromosome	1106652	snp	A	G	G:175 A:0	CDS	-	731/978	244/325	missense_variant c.731T>C p.Leu244Pro	Rv0989c	grcC2	polyprenyl-diphosphate synthase GrcC
+Chromosome	1107940	snp	C	A	A:197 C:0	CDS	-	160/657	54/218	missense_variant c.160G>T p.Ala54Ser	Rv0990c		hypothetical protein
+Chromosome	1109163	snp	G	C	C:253 G:0	CDS	-	9/594	3/197	missense_variant c.9C>G p.Ile3Met	Rv0992c		hypothetical protein
+Chromosome	1110956	snp	G	T	T:143 G:1	CDS	+	688/1281	230/426	missense_variant c.688G>T p.Gly230Cys	Rv0994	moeA1	molybdopterin molybdenumtransferase 1
+Chromosome	1113290	snp	C	G	G:142 C:0	CDS	+	907/1077	303/358	missense_variant c.907C>G p.Gln303Glu	Rv0996		transmembrane protein
+Chromosome	1121126	ins	C	CA	CA:356 C:0	CDS	-	1022/1260	341/419	frameshift_variant c.1022_1023insT p.Ala342fs	Rv1004c		membrane protein
+Chromosome	1123597	snp	G	A	A:218 G:0	CDS	-	2/1377	1/458	missense_variant c.2C>T p.Ser1Leu	Rv1005c		para-aminobenzoate synthase component I
+Chromosome	1124506	snp	G	A	A:179 G:0	CDS	+	793/1704	265/567	missense_variant c.793G>A p.Ala265Thr	Rv1006		hypothetical protein
+Chromosome	1126895	snp	G	A	A:151 G:0	CDS	-	109/1560	37/519	synonymous_variant c.109C>T p.Leu37Leu	Rv1007c	metS	methionine--tRNA ligase
+Chromosome	1130261	snp	G	A	A:182 G:2	CDS	+	71/921	24/306	missense_variant c.71G>A p.Arg24His	Rv1011	ispE	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+Chromosome	1131300	snp	A	G	G:226 A:0	CDS	+	173/294	58/97	missense_variant c.173A>G p.Asn58Ser	Rv1012		hypothetical protein
+Chromosome	1143832	snp	C	A	A:125 C:0	CDS	+	97/732	33/243	missense_variant c.97C>A p.Pro33Thr	Rv1022	lpqU	lipoprotein LpqU
+Chromosome	1144585	snp	G	A	A:164 G:2	CDS	+	22/1290	8/429	missense_variant c.22G>A p.Gly8Arg	Rv1023	eno	enolase
+Chromosome	1146421	snp	C	T	T:186 C:1	CDS	+	564/687	188/228	synonymous_variant c.564C>T p.Thr188Thr	Rv1024		membrane protein
+Chromosome	1148259	snp	G	A	A:215 G:0								
+Chromosome	1159141	snp	G	A	A:230 G:0	mobile_element	-			intergenic_region n.1159141G>A 			
+Chromosome	1164336	snp	A	G	G:216 A:2								
+Chromosome	1165521	ins	T	TA	TA:93 T:6	mobile_element	-			intergenic_region n.1165521_1165522insA 			
+Chromosome	1168718	ins	T	TC	TC:156 T:0								
+Chromosome	1189578	complex	TTGTAT	GTCCGC	GTCCGC:30 TTGTAT:0	CDS	-	847/2004	281/667	missense_variant c.842_847delATACAAinsGCGGAC p.AspThrLys281GlyGlyGln	Rv1067c	PE_PGRS19	PE-PGRS family protein PE_PGRS19
+Chromosome	1191135	snp	C	G	G:372 C:0	CDS	-	1014/1392	338/463	synonymous_variant c.1014G>C p.Ala338Ala	Rv1068c	PE_PGRS20	PE-PGRS family protein PE_PGRS20
+Chromosome	1191450	complex	GGCC	CGCT	CGCT:206 GGCC:0	CDS	-	699/1392	232/463	synonymous_variant c.696_699delGGCCinsAGCG p.234	Rv1068c	PE_PGRS20	PE-PGRS family protein PE_PGRS20
+Chromosome	1203824	snp	C	T	T:147 C:0	CDS	+	512/723	171/240	missense_variant c.512C>T p.Thr171Ile	Rv1078		hypothetical protein
+Chromosome	1208652	snp	G	A	A:333 G:0	CDS	+	1017/2022	339/673	synonymous_variant c.1017G>A p.Leu339Leu	Rv1084		hypothetical protein
+Chromosome	1211369	snp	C	A	A:220 C:0	CDS	+	775/789	259/262	missense_variant c.775C>A p.Arg259Ser	Rv1086		(2Z,6E)-farnesyl diphosphate synthase
+Chromosome	1212343	snp	T	G	G:259 T:0	CDS	+	784/2304	262/767	missense_variant c.784T>G p.Ser262Ala	Rv1087	PE_PGRS21	PE-PGRS family protein PE_PGRS21
+Chromosome	1213024	mnp	GC	AA	AA:341 GC:0	CDS	+	1465/2304	489/767	missense_variant c.1465_1466delGCinsAA p.Ala489Asn	Rv1087	PE_PGRS21	PE-PGRS family protein PE_PGRS21
+Chromosome	1213406	snp	T	C	C:448 T:0	CDS	+	1847/2304	616/767	missense_variant c.1847T>C p.Val616Ala	Rv1087	PE_PGRS21	PE-PGRS family protein PE_PGRS21
+Chromosome	1220570	snp	T	G	G:150 T:0								
+Chromosome	1221479	snp	C	T	T:179 C:0	CDS	+	906/1281	302/426	synonymous_variant c.906C>T p.Val302Val	Rv1093	glyA1	serine hydroxymethyltransferase
+Chromosome	1224307	snp	C	G	G:101 C:0								
+Chromosome	1226129	snp	C	T	T:241 C:0	CDS	-	16/882	6/293	missense_variant c.16G>A p.Ala6Thr	Rv1097c		hypothetical protein
+Chromosome	1230778	snp	A	G	G:175 A:0	CDS	-	194/312	65/103	missense_variant c.194T>C p.Ile65Thr	Rv1102c	mazF3	mRNA interferase MazF3
+Chromosome	1231372	snp	A	C	C:157 A:0								
+Chromosome	1234999	snp	G	A	A:246 G:0	CDS	-	462/1248	154/415	synonymous_variant c.462C>T p.Ala154Ala	Rv1108c	xseA	exodeoxyribonuclease VII large subunit
+Chromosome	1235446	snp	C	T	T:185 C:1	CDS	-	15/1248	5/415	synonymous_variant c.15G>A p.Ser5Ser	Rv1108c	xseA	exodeoxyribonuclease VII large subunit
+Chromosome	1243157	snp	C	T	T:163 C:0	CDS	-	348/495	116/164	synonymous_variant c.348G>A p.Gln116Gln	Rv1120c		hypothetical protein
+Chromosome	1248382	snp	G	A	A:323 G:0	CDS	+	301/1245	101/414	missense_variant c.301G>A p.Gly101Ser	Rv1125		hypothetical protein
+Chromosome	1248936	snp	C	G	G:190 C:0	CDS	+	855/1245	285/414	synonymous_variant c.855C>G p.Pro285Pro	Rv1125		hypothetical protein
+Chromosome	1250340	snp	G	A	A:251 G:0	CDS	-	1065/1473	355/490	synonymous_variant c.1065C>T p.Ala355Ala	Rv1127c	ppdK	pyruvate, phosphate dikinase PpdK
+Chromosome	1250357	snp	G	T	T:238 G:0	CDS	-	1048/1473	350/490	missense_variant c.1048C>A p.Pro350Thr	Rv1127c	ppdK	pyruvate, phosphate dikinase PpdK
+Chromosome	1251199	snp	T	C	C:192 T:1	CDS	-	206/1473	69/490	missense_variant c.206A>G p.Glu69Gly	Rv1127c	ppdK	pyruvate, phosphate dikinase PpdK
+Chromosome	1252164	snp	C	T	T:184 C:0	CDS	-	809/1356	270/451	missense_variant c.809G>A p.Gly270Glu	Rv1128c		hypothetical protein
+Chromosome	1254562	snp	G	A	A:215 G:0	CDS	+	8/1581	3/526	missense_variant c.8G>A p.Gly3Asp	Rv1130	prpD	methylcitrate dehydratase PrpD
+Chromosome	1257610	snp	G	T	T:136 G:0	CDS	+	286/1731	96/576	missense_variant c.286G>T p.Val96Leu	Rv1132		hypothetical protein
+Chromosome	1260654	snp	G	A	A:257 G:0	CDS	-	693/2280	231/759	synonymous_variant c.693C>T p.Thr231Thr	Rv1133c	metE	5-methyltetrahydropteroyltriglutamate-- homocysteine methyltransferase
+Chromosome	1275957	snp	C	T	T:194 C:1								
+Chromosome	1276938	snp	G	C	C:87 G:0	repeat_region	+	811/1449	271/482	missense_variant c.811C>G p.Leu271Val			
+Chromosome	1281771	snp	C	T	T:180 C:0	CDS	+	343/444	115/147	missense_variant c.343C>T p.Pro115Ser	Rv1155		pyridoxine/pyridoxamine 5'-phosphate oxidase
+Chromosome	1287112	snp	C	T	T:187 C:0								
+Chromosome	1305703	snp	A	G	G:209 A:0	CDS	-	299/333	100/110	missense_variant c.299T>C p.Val100Ala	Rv1174c	TB8.4	low molecular weight T-cell antigen
+Chromosome	1306259	snp	G	A	A:175 G:0	CDS	-	1968/2025	656/674	synonymous_variant c.1968C>T p.Ala656Ala	Rv1175c	fadH	NADPH dependent 2,4-dienoyl-CoA reductase FadH
+Chromosome	1307293	ins	T	TA	TA:152 T:0	CDS	-	933/2025	311/674	frameshift_variant c.933_934insT p.Met312fs	Rv1175c	fadH	NADPH dependent 2,4-dienoyl-CoA reductase FadH
+Chromosome	1310316	snp	T	C	C:254 T:0	CDS	+	953/1089	318/362	missense_variant c.953T>C p.Val318Ala	Rv1178		aminotransferase
+Chromosome	1311932	snp	G	A	A:235 G:1	CDS	-	1368/2820	456/939	synonymous_variant c.1368C>T p.Ala456Ala	Rv1179c		hypothetical protein
+Chromosome	1320675	snp	G	A	A:155 G:0	CDS	+	641/1419	214/472	missense_variant c.641G>A p.Arg214His	Rv1182	papA3	acyltransferase PapA
+Chromosome	1321210	snp	C	T	T:196 C:0	CDS	+	1176/1419	392/472	synonymous_variant c.1176C>T p.Gly392Gly	Rv1182	papA3	acyltransferase PapA
+Chromosome	1335913	snp	C	G	G:254 C:0	CDS	+	120/1422	40/473	synonymous_variant c.120C>G p.Ala40Ala	Rv1193	fadD36	fatty-acid--CoA ligase FadD36
+Chromosome	1340052	snp	T	G	G:222 T:8	CDS	+	704/1176	235/391	missense_variant c.704T>G p.Leu235Arg	Rv1196	PPE18	PPE family protein PPE18
+Chromosome	1340667	snp	A	G	G:93 A:3	CDS	+	9/297	3/98	synonymous_variant c.9A>G p.Ser3Ser	Rv1197	esxK	ESAT-6 like protein EsxK
+Chromosome	1340688	snp	C	T	T:57 C:2	CDS	+	30/297	10/98	synonymous_variant c.30C>T p.His10His	Rv1197	esxK	ESAT-6 like protein EsxK
+Chromosome	1341040	complex	ATCAT	CTCAC	CTCAC:223 ATCAT:0	CDS	+	35/285	12/94	missense_variant c.35_39delATCATinsCTCAC p.Asp12Ala	Rv1198	esxL	ESAT-6 like protein EsxL
+Chromosome	1341254	snp	G	A	A:132 G:0	CDS	+	249/285	83/94	synonymous_variant c.249G>A p.Ala83Ala	Rv1198	esxL	ESAT-6 like protein EsxL
+Chromosome	1351172	snp	G	A	A:174 G:0								
+Chromosome	1357309	snp	G	A	A:318 G:1	CDS	-	317/333	106/110	missense_variant c.317C>T p.Ala106Val	Rv1214c	PE14	PE family protein PE14
+Chromosome	1358940	snp	A	C	C:171 A:0	CDS	-	505/1686	169/561	missense_variant c.505T>G p.Ser169Ala	Rv1215c		hypothetical protein
+Chromosome	1362006	snp	C	T	T:179 C:0	CDS	-	728/936	243/311	missense_variant c.728G>A p.Arg243Gln	Rv1218c		tetronasin ABC transporter ATP-binding protein
+Chromosome	1365818	snp	C	A	A:168 C:0								
+Chromosome	1365837	ins	C	CG	CG:148 C:0								
+Chromosome	1367484	snp	G	T	T:141 G:0	CDS	+	22/396	8/131	missense_variant c.22G>T p.Gly8Trp	Rv1224	tatB	Sec-independent protein translocase protein TatB
+Chromosome	1368947	snp	G	A	A:238 G:0	CDS	-	1349/1464	450/487	missense_variant c.1349C>T p.Ala450Val	Rv1226c		transmembrane protein
+Chromosome	1369464	snp	C	T	T:263 C:1	CDS	-	832/1464	278/487	missense_variant c.832G>A p.Ala278Thr	Rv1226c		transmembrane protein
+Chromosome	1372301	snp	G	C	C:163 G:1	CDS	-	649/1173	217/390	missense_variant c.649C>G p.Leu217Val	Rv1229c	mrp	multiple resistance/pH adaptation protein
+Chromosome	1374411	snp	G	C	C:203 G:0	CDS	-	454/543	152/180	missense_variant c.454C>G p.Leu152Val	Rv1231c		membrane protein
+Chromosome	1385600	snp	T	C	C:300 T:0	CDS	-	1078/1689	360/562	missense_variant c.1078A>G p.Asn360Asp	Rv1243c	PE_PGRS23	PE-PGRS family protein PE_PGRS23
+Chromosome	1388470	snp	G	A	A:178 G:0	CDS	-	159/831	53/276	synonymous_variant c.159C>T p.Ile53Ile	Rv1245c		short-chain type dehydrogenase/reductase
+Chromosome	1390763	snp	T	C	C:187 T:0	CDS	-	2290/3696	764/1231	missense_variant c.2290A>G p.Met764Val	Rv1248c		multifunctional 2-oxoglutarate dehydrogenase E1 component /2-oxoglutarate dehydrogenase dihydrolipoyllysine-residue succinyltransferase
+Chromosome	1392921	snp	G	A	A:208 G:0	CDS	-	132/3696	44/1231	synonymous_variant c.132C>T p.Pro44Pro	Rv1248c		multifunctional 2-oxoglutarate dehydrogenase E1 component /2-oxoglutarate dehydrogenase dihydrolipoyllysine-residue succinyltransferase
+Chromosome	1395010	snp	G	A	A:198 G:0	CDS	+	832/1740	278/579	missense_variant c.832G>A p.Gly278Arg	Rv1250		MFS-type drug transporter
+Chromosome	1396310	snp	G	A	A:175 G:0	CDS	-	2931/3420	977/1139	synonymous_variant c.2931C>T p.Pro977Pro	Rv1251c		hypothetical protein
+Chromosome	1397201	snp	G	A	A:207 G:0	CDS	-	2040/3420	680/1139	synonymous_variant c.2040C>T p.Asn680Asn	Rv1251c		hypothetical protein
+Chromosome	1400396	snp	G	A	A:156 G:0	CDS	+	427/1692	143/563	missense_variant c.427G>A p.Val143Met	Rv1253	deaD	ATP-dependent RNA helicase DeaD
+Chromosome	1410062	snp	C	G	G:224 C:0	CDS	-	311/435	104/144	missense_variant c.311G>C p.Arg104Pro	Rv1262c		hypothetical protein
+Chromosome	1417554	snp	C	G	G:204 C:0								
+Chromosome	1424699	snp	C	T	T:123 C:0	CDS	+	503/558	168/185	missense_variant c.503C>T p.Pro168Leu	Rv1274	lprB	lipoprotein LprB
+Chromosome	1434298	snp	C	T	T:159 C:1	CDS	-	974/1839	325/612	missense_variant c.974G>A p.Gly325Glu	Rv1281c	oppD	oligopeptide ABC transporter ATP-binding protein OppD
+Chromosome	1438369	snp	G	T	T:149 G:0	CDS	+	461/999	154/332	missense_variant c.461G>T p.Arg154Leu	Rv1285	cysD	sulfate adenylyltransferase subunit 2
+Chromosome	1446543	snp	G	C	C:191 G:0	CDS	+	165/1653	55/550	missense_variant c.165G>C p.Lys55Asn	Rv1292	argS	arginine--tRNA ligase
+Chromosome	1447655	snp	T	C	C:198 T:0	CDS	+	1277/1653	426/550	missense_variant c.1277T>C p.Val426Ala	Rv1292	argS	arginine--tRNA ligase
+Chromosome	1458144	snp	A	C	C:201 A:0	CDS	+	587/654	196/217	missense_variant c.587A>C p.Gln196Pro	Rv1301		threonylcarbamoyl-AMP synthase
+Chromosome	1468208	snp	A	C	C:101 A:0	mobile_element	-	1298/1335	433/444	missense_variant c.1298T>G p.Leu433Arg			
+Chromosome	1479085	snp	C	T	T:176 C:0	CDS	-	34/1491	12/496	missense_variant c.34G>A p.Val12Ile	Rv1317c	alkA	bifunctional regulatory protein/DNA repair enzyme AlkA
+Chromosome	1488645	snp	G	C	C:278 G:1	CDS	-	1321/1812	441/603	missense_variant c.1321C>G p.Arg441Gly	Rv1325c	PE_PGRS24	PE-PGRS family protein PE_PGRS24
+Chromosome	1490905	snp	G	A	A:206 G:0	CDS	-	1408/2196	470/731	missense_variant c.1408C>T p.Pro470Ser	Rv1326c	glgB	1,4-alpha-glucan branching protein
+Chromosome	1490911	snp	A	G	G:205 A:0	CDS	-	1402/2196	468/731	missense_variant c.1402T>C p.Ser468Pro	Rv1326c	glgB	1,4-alpha-glucan branching protein
+Chromosome	1492194	snp	C	T	T:169 C:0	CDS	-	119/2196	40/731	missense_variant c.119G>A p.Gly40Asp	Rv1326c	glgB	1,4-alpha-glucan branching protein
+Chromosome	1493868	snp	G	A	A:202 G:0	CDS	-	558/2106	186/701	synonymous_variant c.558C>T p.Pro186Pro	Rv1327c	glgE	alpha-1,4-glucan:maltose-1-phosphate maltosyltransferase
+Chromosome	1496964	snp	T	G	G:214 T:0	CDS	+	2401/2592	801/863	missense_variant c.2401T>G p.Ser801Ala	Rv1328	glgP	glycogen phosphorylase
+Chromosome	1497735	snp	A	C	C:180 A:0	CDS	-	1455/1995	485/664	synonymous_variant c.1455T>G p.Ala485Ala	Rv1329c	dinG	ATP-dependent helicase DinG
+Chromosome	1501125	snp	C	T	T:234 C:0	CDS	+	200/657	67/218	missense_variant c.200C>T p.Ser67Leu	Rv1332		transcriptional regulator
+Chromosome	1505194	snp	C	T	T:176 C:0	CDS	+	120/816	40/271	synonymous_variant c.120C>T p.Gly40Gly	Rv1338	murI	glutamate racemase
+Chromosome	1505973	snp	A	G	G:167 A:1	CDS	+	57/822	19/273	synonymous_variant c.57A>G p.Arg19Arg	Rv1339		hypothetical protein
+Chromosome	1507546	snp	C	A	A:205 C:2	repeat_region	+			intergenic_region n.1507546C>A 			
+Chromosome	1508817	snp	G	A	A:193 G:0	CDS	-	107/381	36/126	missense_variant c.107C>T p.Thr36Ile	Rv1343c	lprD	lipoprotein LprD
+Chromosome	1523175	snp	C	A	A:223 C:1	CDS	-	858/2148	286/715	synonymous_variant c.858G>T p.Ala286Ala	Rv1355c	moeY	molybdopterin biosynthesis protein MoeY
+Chromosome	1523791	snp	G	A	A:208 G:0	CDS	-	242/2148	81/715	missense_variant c.242C>T p.Pro81Leu	Rv1355c	moeY	molybdopterin biosynthesis protein MoeY
+Chromosome	1524616	snp	G	A	A:193 G:0	CDS	-	205/792	69/263	missense_variant c.205C>T p.His69Tyr	Rv1356c		hypothetical protein
+Chromosome	1533208	snp	G	C	C:94 G:5	CDS	-	426/1191	142/396	synonymous_variant c.426C>G p.Gly142Gly	Rv1361c	PPE19	PPE family protein PPE19
+Chromosome	1538720	snp	C	T	T:203 C:0	CDS	+	331/822	111/273	missense_variant c.331C>T p.Leu111Phe	Rv1366		hypothetical protein
+Chromosome	1540141	snp	C	T	T:186 C:0	CDS	-	505/1134	169/377	missense_variant c.505G>A p.Val169Ile	Rv1367c		hypothetical protein
+Chromosome	1544255	snp	T	C	C:160 T:0	CDS	+	897/1470	299/489	synonymous_variant c.897T>C p.Arg299Arg	Rv1371		membrane protein
+Chromosome	1546703	snp	T	C	C:194 T:0	CDS	+	692/981	231/326	missense_variant c.692T>C p.Leu231Pro	Rv1373		glycolipid sulfotransferase
+Chromosome	1548087	snp	A	G	G:183 A:0	CDS	+	256/1320	86/439	missense_variant c.256A>G p.Arg86Gly	Rv1375		hypothetical protein
+Chromosome	1548106	snp	G	A	A:197 G:0	CDS	+	275/1320	92/439	stop_gained c.275G>A p.Trp92*	Rv1375		hypothetical protein
+Chromosome	1559562	snp	A	C	C:226 A:0	CDS	+	2462/3348	821/1115	missense_variant c.2462A>C p.Glu821Ala	Rv1384	carB	carbamoyl-phosphate synthase large subunit
+Chromosome	1572851	snp	G	T	T:161 G:0	CDS	-	1007/1731	336/576	missense_variant c.1007C>A p.Thr336Asn	Rv1396c	PE_PGRS25	PE-PGRS family protein PE_PGRS25
+Chromosome	1572959	snp	T	C	C:231 T:0	CDS	-	899/1731	300/576	missense_variant c.899A>G p.His300Arg	Rv1396c	PE_PGRS25	PE-PGRS family protein PE_PGRS25
+Chromosome	1573448	snp	C	T	T:273 C:3	CDS	-	410/1731	137/576	missense_variant c.410G>A p.Cys137Tyr	Rv1396c	PE_PGRS25	PE-PGRS family protein PE_PGRS25
+Chromosome	1573683	snp	C	T	T:271 C:4	CDS	-	175/1731	59/576	missense_variant c.175G>A p.Ala59Thr	Rv1396c	PE_PGRS25	PE-PGRS family protein PE_PGRS25
+Chromosome	1574206	snp	C	T	T:104 C:0	CDS	-	308/402	103/133	missense_variant c.308G>A p.Gly103Asp	Rv1397c	vapC10	ribonuclease VapC10
+Chromosome	1584379	snp	C	A	A:224 C:0	CDS	+	1279/1374	427/457	missense_variant c.1279C>A p.Leu427Ile	Rv1407	fmu	methyltransferase
+Chromosome	1585283	snp	C	A	A:218 C:0	CDS	+	90/1020	30/339	missense_variant c.90C>A p.Asn30Lys	Rv1409	ribG	bifunctional riboflavin biosynthesis diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino) uracil reductase
+Chromosome	1585404	snp	A	G	G:186 A:0	CDS	+	211/1020	71/339	missense_variant c.211A>G p.Thr71Ala	Rv1409	ribG	bifunctional riboflavin biosynthesis diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino) uracil reductase
+Chromosome	1600685	snp	T	C	C:211 T:0	CDS	+	1028/1380	343/459	missense_variant c.1028T>C p.Leu343Pro	Rv1425		diacyglycerol O-acyltransferase
+Chromosome	1608276	snp	C	A	A:167 C:0	CDS	+	194/1770	65/589	missense_variant c.194C>A p.Thr65Asn	Rv1431		hypothetical protein
+Chromosome	1611283	snp	C	T	T:225 C:2								
+Chromosome	1618978	snp	C	T	T:333 C:0	CDS	-	707/1476	236/491	missense_variant c.707G>A p.Gly236Asp	Rv1441c	PE_PGRS26	PE-PGRS family protein PE_PGRS26
+Chromosome	1619109	snp	C	A	A:260 C:0	CDS	-	576/1476	192/491	synonymous_variant c.576G>T p.Gly192Gly	Rv1441c	PE_PGRS26	PE-PGRS family protein PE_PGRS26
+Chromosome	1627351	snp	C	T	T:163 C:1	CDS	-	730/1122	244/373	missense_variant c.730G>A p.Ala244Thr	Rv1448c	tal	transaldolase
+Chromosome	1631066	del	GGCCGCCGGT	G	G:155 GGCCGCCGGT:0	CDS	-	3561/3990	1185/1329	conservative_inframe_deletion c.3553_3561delACCGGCGGC p.Thr1185_Gly1187del	Rv1450c	PE_PGRS27	PE-PGRS family protein PE_PGRS27
+Chromosome	1631845	snp	C	G	G:350 C:0	CDS	-	2783/3990	928/1329	missense_variant c.2783G>C p.Gly928Ala	Rv1450c	PE_PGRS27	PE-PGRS family protein PE_PGRS27
+Chromosome	1632912	snp	A	G	G:333 A:2	CDS	-	1716/3990	572/1329	synonymous_variant c.1716T>C p.Gly572Gly	Rv1450c	PE_PGRS27	PE-PGRS family protein PE_PGRS27
+Chromosome	1633431	snp	C	A	A:323 C:0	CDS	-	1197/3990	399/1329	synonymous_variant c.1197G>T p.Gly399Gly	Rv1450c	PE_PGRS27	PE-PGRS family protein PE_PGRS27
+Chromosome	1635607	snp	C	T	T:152 C:0	CDS	+	579/927	193/308	synonymous_variant c.579C>T p.His193His	Rv1451		protoheme IX farnesyltransferase
+Chromosome	1636170	mnp	GCG	TTT	TTT:162 GCG:0	CDS	-	2060/2226	686/741	missense_variant c.2058_2060delCGCinsAAA p.Ala687Asn	Rv1452c	PE_PGRS28	PE-PGRS family protein PE_PGRS28
+Chromosome	1636732	mnp	CC	TG	TG:383 CC:0	CDS	-	1498/2226	499/741	missense_variant c.1497_1498delGGinsCA p.Ala500Thr	Rv1452c	PE_PGRS28	PE-PGRS family protein PE_PGRS28
+Chromosome	1636742	snp	C	G	G:431 C:0	CDS	-	1488/2226	496/741	synonymous_variant c.1488G>C p.Gly496Gly	Rv1452c	PE_PGRS28	PE-PGRS family protein PE_PGRS28
+Chromosome	1637026	snp	C	T	T:113 C:1	CDS	-	1204/2226	402/741	missense_variant c.1204G>A p.Ala402Thr	Rv1452c	PE_PGRS28	PE-PGRS family protein PE_PGRS28
+Chromosome	1638364	snp	T	C	C:76 T:0	repeat_region	-			intergenic_region n.1638364T>C 			
+Chromosome	1639418	snp	G	A	A:142 G:0	CDS	+	1038/1266	346/421	synonymous_variant c.1038G>A p.Leu346Leu	Rv1453		transcriptional activator protein
+Chromosome	1639643	snp	C	T	T:170 C:0	CDS	+	1263/1266	421/421	synonymous_variant c.1263C>T p.Arg421Arg	Rv1453		transcriptional activator protein
+Chromosome	1640442	snp	T	C	C:199 T:0	CDS	-	219/987	73/328	synonymous_variant c.219A>G p.Gly73Gly	Rv1454c	qor	quinone reductase
+Chromosome	1646940	snp	C	T	T:164 C:0	CDS	+	755/807	252/268	missense_variant c.755C>T p.Pro252Leu	Rv1460		transcriptional regulator
+Chromosome	1659994	snp	T	C	C:159 T:1	CDS	+	232/858	78/285	missense_variant c.232T>C p.Ser78Pro	Rv1472	echA12	enoyl-CoA hydratase EchA12
+Chromosome	1688300	snp	C	T	T:226 C:0	CDS	+	360/1290	120/429	synonymous_variant c.360C>T p.Phe120Phe	Rv1497	lipL	esterase LipL
+Chromosome	1690137	snp	G	A	A:235 G:0	CDS	-	210/213	70/70	synonymous_variant c.210C>T p.Ser70Ser	Rv1498A		hypothetical protein
+Chromosome	1694547	snp	C	A	A:201 C:0								
+Chromosome	1695674	snp	A	G	G:213 A:2	CDS	-	273/666	91/221	synonymous_variant c.273T>C p.Tyr91Tyr	Rv1505c		hypothetical protein
+Chromosome	1699849	snp	A	G	G:198 A:2	CDS	-	46/1800	16/599	missense_variant c.46T>C p.Ser16Pro	Rv1508c		membrane protein
+Chromosome	1706746	snp	A	C	C:221 A:0	CDS	-	781/897	261/298	missense_variant c.781T>G p.Phe261Val	Rv1515c		hypothetical protein
+Chromosome	1706885	snp	A	C	C:148 A:0	CDS	-	642/897	214/298	synonymous_variant c.642T>G p.Leu214Leu	Rv1515c		hypothetical protein
+Chromosome	1707731	snp	A	G	G:312 A:0	CDS	-	809/1011	270/336	missense_variant c.809T>C p.Val270Ala	Rv1516c		sugar transferase
+Chromosome	1709432	snp	T	C	C:200 T:0	CDS	+	562/765	188/254	missense_variant c.562T>C p.Phe188Leu	Rv1517		hypothetical protein
+Chromosome	1711676	snp	A	C	C:252 A:0	CDS	+	649/1041	217/346	missense_variant c.649A>C p.Lys217Gln	Rv1520		sugar transferase
+Chromosome	1713192	snp	G	A	A:210 G:0	CDS	+	891/1752	297/583	synonymous_variant c.891G>A p.Val297Val	Rv1521	fadD25	fatty-acid--CoA ligase FadD25
+Chromosome	1715531	snp	G	C	C:182 G:0	CDS	-	2082/3441	694/1146	missense_variant c.2082C>G p.Ser694Arg	Rv1522c	mmpL12	transmembrane transport protein MmpL12
+Chromosome	1716472	snp	G	A	A:154 G:0	CDS	-	1141/3441	381/1146	missense_variant c.1141C>T p.Pro381Ser	Rv1522c	mmpL12	transmembrane transport protein MmpL12
+Chromosome	1719391	snp	T	C	C:248 T:0	CDS	+	666/1245	222/414	synonymous_variant c.666T>C p.Phe222Phe	Rv1524		glycosyltransferase
+Chromosome	1719996	snp	C	T	T:185 C:0								
+Chromosome	1726816	snp	T	G	G:337 T:1	CDS	-	1594/6327	532/2108	missense_variant c.1594A>C p.Thr532Pro	Rv1527c	pks5	polyketide synthase
+Chromosome	1751493	snp	C	T	T:184 C:0	CDS	-	1841/2037	614/678	missense_variant c.1841G>A p.Gly614Asp	Rv1548c	PPE21	PPE family protein PPE21
+Chromosome	1753519	ins	G	GC	GC:159 G:0								
+Chromosome	1760923	snp	C	T	T:133 C:0	CDS	+	372/378	124/125	synonymous_variant c.372C>T p.Thr124Thr	Rv1555	frdD	fumarate reductase membrane anchor subunit
+Chromosome	1761789	snp	C	G	G:155 C:0	CDS	+	46/1194	16/397	missense_variant c.46C>G p.Leu16Val	Rv1557	mmpL6	transmembrane transport protein MmpL6
+Chromosome	1779854	snp	G	A	A:224 G:1								
+Chromosome	1779920	snp	T	C	C:234 T:2								
+Chromosome	1780586	ins	C	CG	CG:78 C:1	CDS	+	390/501	130/166	frameshift_variant c.389dupG p.Val131fs	Rv1575		phage protein
+Chromosome	1780800	snp	A	C	C:207 A:0	CDS	-	1265/1422	422/473	missense_variant c.1265T>G p.Val422Gly	Rv1576c		phage capsid protein
+Chromosome	1792777	mnp	CC	TT	TT:177 CC:0	CDS	-	964/1341	321/446	missense_variant c.963_964delGGinsAA p.Val322Ile	Rv1592c		hypothetical protein
+Chromosome	1796750	snp	A	G	G:264 A:0	CDS	+	946/1584	316/527	missense_variant c.946A>G p.Thr316Ala	Rv1595	nadB	L-aspartate oxidase
+Chromosome	1797577	snp	G	A	A:193 G:0	CDS	+	190/858	64/285	missense_variant c.190G>A p.Asp64Asn	Rv1596	nadC	nicotinate-nucleotide pyrophosphatase
+Chromosome	1819488	snp	G	A	A:211 G:0	CDS	+	914/1455	305/484	missense_variant c.914G>A p.Arg305Gln	Rv1619		hypothetical protein
+Chromosome	1826054	snp	C	T	T:172 C:0	CDS	-	532/588	178/195	missense_variant c.532G>A p.Ala178Thr	Rv1624c		membrane protein
+Chromosome	1839260	snp	G	T	T:174 G:0	CDS	+	93/1416	31/471	synonymous_variant c.93G>T p.Leu31Leu	Rv1634		multidrug-efflux transporter
+Chromosome	1839759	snp	C	G	G:149 C:0	CDS	+	592/1416	198/471	missense_variant c.592C>G p.Arg198Gly	Rv1634		multidrug-efflux transporter
+Chromosome	1849609	snp	C	T	T:188 C:0	CDS	-	2427/3519	809/1172	synonymous_variant c.2427G>A p.Arg809Arg	Rv1640c	lysX	bifunctional lysine--tRNA ligase/phosphatidylglycerol lysyltransferase
+Chromosome	1853674	snp	G	A	A:232 G:0	CDS	+	69/783	23/260	synonymous_variant c.69G>A p.Arg23Arg	Rv1644	tsnR	23S rRNA methyltransferase TsnR
+Chromosome	1859559	snp	A	C	C:159 A:0	CDS	+	827/1026	276/341	missense_variant c.827A>C p.Asp276Ala	Rv1649	pheS	phenylalanine--tRNA ligase subunit alpha
+Chromosome	1861042	snp	A	G	G:187 A:1	CDS	+	1285/2496	429/831	missense_variant c.1285A>G p.Ile429Val	Rv1650	pheT	phenylalanine--tRNA ligase subunit beta
+Chromosome	1864924	snp	T	A	A:116 T:0	CDS	-	459/3036	153/1011	synonymous_variant c.459A>T p.Gly153Gly	Rv1651c	PE_PGRS30	PE-PGRS family protein PE_PGRS30
+Chromosome	1872959	snp	G	A	A:417 G:1	CDS	+	321/1413	107/470	synonymous_variant c.321G>A p.Arg107Arg	Rv1659	argH	argininosuccinate lyase
+Chromosome	1873140	snp	A	C	C:317 A:0	CDS	+	502/1413	168/470	missense_variant c.502A>C p.Ile168Leu	Rv1659	argH	argininosuccinate lyase
+Chromosome	1888128	snp	A	G	G:161 A:1	CDS	+	103/3054	35/1017	missense_variant c.103A>G p.Thr35Ala	Rv1664	pks9	polyketide synthase
+Chromosome	1889073	snp	C	G	G:28 C:0	CDS	+	1048/3054	350/1017	missense_variant c.1048C>G p.Pro350Ala	Rv1664	pks9	polyketide synthase
+Chromosome	1894300	ins	G	GGTCTTGCCGC	GGTCTTGCCGC:123 G:0								
+Chromosome	1894422	snp	G	A	A:213 G:0								
+Chromosome	1900800	snp	G	A	A:178 G:0	CDS	-	176/735	59/244	missense_variant c.176C>T p.Ala59Val	Rv1675c	cmr	HTH-type transcriptional regulator Cmr
+Chromosome	1906336	snp	G	A	A:226 G:0								
+Chromosome	1916137	snp	G	A	A:328 G:0	CDS	+	189/753	63/250	synonymous_variant c.189G>A p.Leu63Leu	Rv1691		hypothetical protein
+Chromosome	1920120	snp	T	G	G:279 T:0	CDS	+	438/1764	146/587	synonymous_variant c.438T>G p.Pro146Pro	Rv1696	recN	DNA repair protein RecN
+Chromosome	1924959	snp	C	T	T:153 C:0	CDS	+	1131/1761	377/586	synonymous_variant c.1131C>T p.Gly377Gly	Rv1699	pyrG	CTP synthase
+Chromosome	1927918	snp	C	A	A:172 C:0	CDS	-	658/1365	220/454	missense_variant c.658G>T p.Ala220Ser	Rv1702c		hypothetical protein
+Chromosome	1931470	snp	A	G	G:158 A:0								
+Chromosome	1931718	snp	C	G	G:232 C:0	CDS	-	937/1158	313/385	missense_variant c.937G>C p.Val313Leu	Rv1705c	PPE22	PPE family protein PPE22
+Chromosome	1935695	snp	G	T	T:129 G:1	CDS	+	814/1461	272/486	missense_variant c.814G>T p.Ala272Ser	Rv1707		transmembrane protein
+Chromosome	1936525	snp	A	G	G:142 A:2	CDS	+	166/957	56/318	missense_variant c.166A>G p.Thr56Ala	Rv1708		initiation inhibitor protein
+Chromosome	1937374	snp	C	A	A:191 C:0	CDS	+	62/837	21/278	missense_variant c.62C>A p.Ala21Asp	Rv1709	scpA	segregation and condensation protein ScpA
+Chromosome	1938311	snp	G	A	A:142 G:0	CDS	+	166/696	56/231	missense_variant c.166G>A p.Val56Ile	Rv1710	scpB	segregation and condensation protein ScpB
+Chromosome	1939763	snp	A	G	G:203 A:0	CDS	+	165/693	55/230	synonymous_variant c.165A>G p.Pro55Pro	Rv1712	cmk	cytidylate kinase
+Chromosome	1952160	snp	C	T	T:230 C:0	CDS	+	309/1386	103/461	synonymous_variant c.309C>T p.Thr103Thr	Rv1726		oxidoreductase
+Chromosome	1956523	snp	A	C	C:235 A:0	CDS	-	723/1554	241/517	synonymous_variant c.723T>G p.Thr241Thr	Rv1730c		penicillin-binding protein
+Chromosome	1963957	snp	C	T	T:226 C:1	CDS	-	230/1959	77/652	missense_variant c.230G>A p.Gly77Asp	Rv1736c	narX	nitrate reductase-like protein NarX
+Chromosome	1971725	snp	C	G	G:161 C:0	CDS	-	267/612	89/203	synonymous_variant c.267G>C p.Arg89Arg	Rv1745c	idi	isopentenyl-diphosphate delta-isomerase
+Chromosome	1980719	snp	C	T	T:224 C:0	CDS	+	1099/1383	367/460	missense_variant c.1099C>T p.Pro367Ser	Rv1751		oxidoreductase
+Chromosome	1982901	snp	G	T	T:123 G:0	CDS	-	1875/3162	625/1053	synonymous_variant c.1875C>A p.Pro625Pro	Rv1753c	PPE24	PPE family protein PPE24
+Chromosome	2010614	snp	A	G	G:215 A:0								
+Chromosome	2016998	snp	G	C	C:201 G:0	CDS	-	479/2175	160/724	missense_variant c.479C>G p.Pro160Arg	Rv1781c	malQ	4-alpha-glucanotransferase
+Chromosome	2017291	snp	C	T	T:206 C:0	CDS	-	186/2175	62/724	synonymous_variant c.186G>A p.Arg62Arg	Rv1781c	malQ	4-alpha-glucanotransferase
+Chromosome	2019236	snp	G	T	T:197 G:0	CDS	+	1497/1521	499/506	synonymous_variant c.1497G>T p.Pro499Pro	Rv1782	eccB5	ESX-5 type VII secretion system protein EccB5
+Chromosome	2022126	snp	G	C	C:166 G:0	CDS	+	2870/4176	957/1391	missense_variant c.2870G>C p.Gly957Ala	Rv1783	eccC5	ESX-5 type VII secretion system protein EccC5
+Chromosome	2022172	snp	G	A	A:177 G:0	CDS	+	2916/4176	972/1391	synonymous_variant c.2916G>A p.Glu972Glu	Rv1783	eccC5	ESX-5 type VII secretion system protein EccC5
+Chromosome	2033890	snp	G	T	T:143 G:0	CDS	+	162/1758	54/585	synonymous_variant c.162G>T p.Gly54Gly	Rv1796	mycP5	membrane-anchored mycosin MycP
+Chromosome	2039884	snp	G	T	T:192 G:0	CDS	+	432/1968	144/655	missense_variant c.432G>T p.Trp144Cys	Rv1800	PPE28	PPE family protein PPE28
+Chromosome	2050061	snp	G	A	A:189 G:0	CDS	+	141/1230	47/409	synonymous_variant c.141G>A p.Ser47Ser	Rv1808	PPE32	PPE family protein PPE32
+Chromosome	2050822	snp	C	G	G:246 C:0	CDS	+	902/1230	301/409	missense_variant c.902C>G p.Ala301Gly	Rv1808	PPE32	PPE family protein PPE32
+Chromosome	2052687	snp	C	G	G:203 C:0	CDS	+	1406/1407	469/468	stop_gained&splice_region_variant c.1406C>G p.Ser469*	Rv1809	PPE33	PPE family protein PPE33
+Chromosome	2061958	snp	G	A	A:312 G:0	CDS	-	717/1497	239/498	synonymous_variant c.717C>T p.Ala239Ala	Rv1818c	PE_PGRS33	PE-PGRS family protein PE_PGRS33
+Chromosome	2061974	snp	C	A	A:292 C:0	CDS	-	701/1497	234/498	missense_variant c.701G>T p.Gly234Val	Rv1818c	PE_PGRS33	PE-PGRS family protein PE_PGRS33
+Chromosome	2062015	del	GCCGCCGGCC	G	G:184 GCCGCCGGCC:0	CDS	-	659/1497	217/498	disruptive_inframe_deletion c.651_659delGGCCGGCGG p.Ala218_Gly220del	Rv1818c	PE_PGRS33	PE-PGRS family protein PE_PGRS33
+Chromosome	2062922	snp	C	T	T:220 C:0	CDS	-	1807/1920	603/639	missense_variant c.1807G>A p.Val603Ile	Rv1819c	bacA	vitamin B12 transport ATP-binding protein BacA
+Chromosome	2066599	snp	G	A	A:172 G:0	CDS	+	143/2427	48/808	missense_variant c.143G>A p.Arg48Gln	Rv1821	secA2	protein translocase subunit SecA
+Chromosome	2072190	snp	C	A	A:188 C:0	CDS	+	239/405	80/134	missense_variant c.239C>A p.Ala80Glu	Rv1826	gcvH	glycine cleavage system protein H
+Chromosome	2074754	snp	T	C	C:189 T:0								
+Chromosome	2077218	snp	G	A	A:180 G:0	CDS	+	1342/2826	448/941	missense_variant c.1342G>A p.Ala448Thr	Rv1832	gcvB	glycine dehydrogenase
+Chromosome	2080611	snp	T	C	C:211 T:0	CDS	+	782/867	261/288	missense_variant c.782T>C p.Val261Ala	Rv1834	lipZ	hydrolase
+Chromosome	2088226	snp	G	A	A:329 G:0	CDS	-	1293/1548	431/515	synonymous_variant c.1293C>T p.Pro431Pro	Rv1840c	PE_PGRS34	PE-PGRS family protein PE_PGRS34
+Chromosome	2093715	snp	C	T	T:159 C:0								
+Chromosome	2094911	del	ACAGCGT	A	A:161 ACAGCGT:0	CDS	-	277/1458	91/485	disruptive_inframe_deletion c.272_277delACGCTG p.Asp91_Ala92del	Rv1844c	gnd1	6-phosphogluconate dehydrogenase
+Chromosome	2097144	snp	C	G	G:196 C:0	CDS	+	268/423	90/140	missense_variant c.268C>G p.Leu90Val	Rv1847		esterase
+Chromosome	2097368	snp	A	C	C:175 A:0	CDS	+	21/303	7/100	missense_variant c.21A>C p.Glu7Asp	Rv1848	ureA	urease subunit gamma
+Chromosome	2102990	snp	A	G	G:170 A:1	CDS	-	53/1392	18/463	missense_variant c.53T>C p.Val18Ala	Rv1854c	ndh	NADH dehydrogenase
+Chromosome	2108890	snp	C	A	A:212 C:0								
+Chromosome	2109523	ins	C	CG	CG:104 C:0								
+Chromosome	2110365	snp	C	A	A:199 C:0	CDS	+	822/1041	274/346	synonymous_variant c.822C>A p.Thr274Thr	Rv1862	adhA	alcohol dehydrogenase A
+Chromosome	2120796	snp	A	T	T:210 A:0	CDS	-	635/636	212/211	stop_gained&splice_region_variant c.635T>A p.Leu212*	Rv1870c		hypothetical protein
+Chromosome	2121742	snp	C	G	G:138 C:0	CDS	-	143/390	48/129	missense_variant c.143G>C p.Gly48Ala	Rv1871c		hypothetical protein
+Chromosome	2122625	snp	G	A	A:170 G:0	CDS	-	527/1245	176/414	missense_variant c.527C>T p.Ala176Val	Rv1872c	lldD2	L-lactate dehydrogenase
+Chromosome	2122976	snp	G	C	C:155 G:0	CDS	-	176/1245	59/414	missense_variant c.176C>G p.Ala59Gly	Rv1872c	lldD2	L-lactate dehydrogenase
+Chromosome	2123145	snp	C	T	T:178 C:0	CDS	-	7/1245	3/414	missense_variant c.7G>A p.Val3Ile	Rv1872c	lldD2	L-lactate dehydrogenase
+Chromosome	2125977	snp	G	A	A:138 G:0	CDS	+	74/2064	25/687	missense_variant c.74G>A p.Arg25Gln	Rv1877		MFS-type transporter
+Chromosome	2128372	snp	G	A	A:185 G:0	CDS	+	351/1353	117/450	synonymous_variant c.351G>A p.Thr117Thr	Rv1878	glnA3	glutamine synthetase GlnA
+Chromosome	2129281	snp	A	C	C:175 A:0	CDS	+	1260/1353	420/450	synonymous_variant c.1260A>C p.Ala420Ala	Rv1878	glnA3	glutamine synthetase GlnA
+Chromosome	2130529	snp	G	A	A:196 G:0								
+Chromosome	2137521	ins	A	ACTCCGATCAC	ACTCCGATCAC:93 A:1								
+Chromosome	2145878	snp	G	A	A:173 G:2	CDS	-	368/1032	123/343	missense_variant c.368C>T p.Pro123Leu	Rv1899c	lppD	lipoprotein LppD
+Chromosome	2151678	snp	T	G	G:212 T:0	CDS	-	718/963	240/320	missense_variant c.718A>C p.Thr240Pro	Rv1905c	aao	D-amino acid oxidase
+Chromosome	2154724	snp	A	C	C:219 A:0	CDS	-	1388/2223	463/740	missense_variant c.1388T>G p.Leu463Arg	Rv1908c	katG	catalase-peroxidase
+Chromosome	2155168	snp	C	G	G:175 C:0	CDS	-	944/2223	315/740	missense_variant c.944G>C p.Ser315Thr	Rv1908c	katG	catalase-peroxidase
+Chromosome	2156868	snp	T	G	G:169 T:0	CDS	-	432/594	144/197	synonymous_variant c.432A>C p.Gly144Gly	Rv1910c		hypothetical protein
+Chromosome	2158109	snp	C	T	T:153 C:0	CDS	-	983/1005	328/334	missense_variant c.983G>A p.Gly328Asp	Rv1912c	fadB5	oxidoreductase FadB
+Chromosome	2159655	snp	C	T	T:157 C:0	CDS	+	465/753	155/250	synonymous_variant c.465C>T p.Leu155Leu	Rv1913		hypothetical protein
+Chromosome	2160998	snp	A	G	G:134 A:0	CDS	+	536/1104	179/367	missense_variant c.536A>G p.Asp179Gly	Rv1915	aceAa	isocitrate lyase AceAa
+Chromosome	2165503	snp	T	A	A:30 T:2	CDS	-	1809/4380	603/1459	synonymous_variant c.1809A>T p.Ala603Ala	Rv1917c	PPE34	PPE family protein PPE34
+Chromosome	2167926	snp	G	A	A:224 G:3	CDS	-	2687/2964	896/987	missense_variant c.2687C>T p.Ser896Leu	Rv1918c	PPE35	PPE family protein PPE35
+Chromosome	2169840	snp	C	T	T:175 C:1	CDS	-	773/2964	258/987	missense_variant c.773G>A p.Gly258Asp	Rv1918c	PPE35	PPE family protein PPE35
+Chromosome	2176813	snp	C	T	T:161 C:0	CDS	-	118/381	40/126	missense_variant c.118G>A p.Val40Met	Rv1924c		hypothetical protein
+Chromosome	2177073	snp	C	T	T:162 C:0								
+Chromosome	2184173	ins	A	AC	AC:182 A:0	CDS	-	784/1092	262/363	frameshift_variant c.784dupG p.Val262fs	Rv1933c	fadE18	acyl-CoA dehydrogenase FadE18
+Chromosome	2197176	snp	A	G	G:74 A:0	CDS	+	1188/1365	396/454	synonymous_variant c.1188A>G p.Thr396Thr	Rv1945		hypothetical protein
+Chromosome	2198366	snp	C	T	T:124 C:0	CDS	+	343/402	115/133	missense_variant c.343C>T p.Arg115Trp	Rv1947		hypothetical protein
+Chromosome	2199052	snp	G	C	C:184 G:0	CDS	-	13/351	5/116	missense_variant c.13C>G p.Arg5Gly	Rv1948c		hypothetical protein
+Chromosome	2199416	snp	G	A	A:185 G:0								
+Chromosome	2201198	snp	C	T	T:217 C:0	CDS	+	261/312	87/103	synonymous_variant c.261C>T p.Pro87Pro	Rv1953	vapC14	ribonuclease VapC14
+Chromosome	2202582	snp	G	T	T:214 G:0	CDS	+	445/450	149/149	missense_variant c.445G>T p.Ala149Ser	Rv1956	higA	antitoxin HigA
+Chromosome	2207591	ins	T	TC	TC:156 T:0								
+Chromosome	2209465	snp	A	G	G:125 A:0	CDS	+	139/1278	47/425	missense_variant c.139A>G p.Thr47Ala	Rv1966	mce3A	Mce family protein Mce3A
+Chromosome	2211714	snp	A	G	G:174 A:1	CDS	+	89/1233	30/410	missense_variant c.89A>G p.Tyr30Cys	Rv1968	mce3C	Mce family protein Mce3C
+Chromosome	2218012	snp	G	A	A:201 G:0	CDS	+	354/378	118/125	synonymous_variant c.354G>A p.Ala118Ala	Rv1974		membrane protein
+Chromosome	2222308	snp	C	T	T:184 C:0	CDS	-	857/1446	286/481	missense_variant c.857G>A p.Gly286Asp	Rv1979c		permease
+Chromosome	2229801	snp	G	C	C:212 G:0	CDS	-	102/912	34/303	synonymous_variant c.102C>G p.Pro34Pro	Rv1985c		HTH-type transcriptional regulator
+Chromosome	2231486	snp	G	A	A:205 G:0								
+Chromosome	2234475	snp	C	T	T:189 C:2	CDS	-	175/345	59/114	missense_variant c.175G>A p.Gly59Ser	Rv1991c	mazF6	mRNA interferase MazF6
+Chromosome	2235930	snp	T	G	G:235 T:0	CDS	-	1377/2316	459/771	synonymous_variant c.1377A>C p.Val459Val	Rv1992c	ctpG	cation transporter ATPase G
+Chromosome	2240063	snp	C	T	T:210 C:0								
+Chromosome	2241742	snp	G	A	A:200 G:0	CDS	+	1584/2718	528/905	synonymous_variant c.1584G>A p.Pro528Pro	Rv1997	ctpF	cation transporter ATPase F
+Chromosome	2243034	snp	G	T	T:175 G:0	CDS	-	688/777	230/258	missense_variant c.688C>A p.Arg230Ser	Rv1998c		hypothetical protein
+Chromosome	2246960	snp	C	G	G:199 C:0	CDS	+	129/753	43/250	synonymous_variant c.129C>G p.Val43Val	Rv2001		hypothetical protein
+Chromosome	2247677	snp	C	A	A:199 C:0	CDS	+	18/783	6/260	synonymous_variant c.18C>A p.Ile6Ile	Rv2002	fabG3	20-beta-hydroxysteroid dehydrogenase
+Chromosome	2260100	snp	T	C	C:171 T:2								
+Chromosome	2271368	snp	G	A	A:177 G:0	CDS	-	381/999	127/332	synonymous_variant c.381C>T p.Ile127Ile	Rv2025c		cation efflux system protein
+Chromosome	2282376	mnp	TT	CC	CC:218 TT:0	CDS	+	278/642	93/213	missense_variant c.278_279delTTinsCC p.Val93Ala	Rv2036		hypothetical protein
+Chromosome	2289142	snp	A	C	C:158 A:0	CDS	-	100/561	34/186	missense_variant c.100T>G p.Tyr34Asp	Rv2043c	pncA	pyrazinamidase/nicotinamidase PncA
+Chromosome	2292118	snp	C	T	T:211 C:0	CDS	-	2409/2565	803/854	synonymous_variant c.2409G>A p.Glu803Glu	Rv2047c		hypothetical protein
+Chromosome	2301089	snp	C	T	T:211 C:1	CDS	-	5898/12456	1966/4151	synonymous_variant c.5898G>A p.Leu1966Leu	Rv2048c	pks12	polyketide synthase
+Chromosome	2311099	snp	G	C	C:370 G:1	CDS	-	1419/1605	473/534	synonymous_variant c.1419C>G p.Pro473Pro	Rv2052c		hypothetical protein
+Chromosome	2328543	snp	C	T	T:207 C:2	CDS	-	435/756	145/251	missense_variant c.435G>A p.Met145Ile	Rv2071c	cobM	precorrin-4 C(11)-methyltransferase
+Chromosome	2331620	snp	C	A	A:223 C:0	CDS	-	1260/1464	420/487	synonymous_variant c.1260G>T p.Gly420Gly	Rv2075c		hypothetical protein
+Chromosome	2331789	snp	T	G	G:207 T:1	CDS	-	1091/1464	364/487	missense_variant c.1091A>C p.Gln364Pro	Rv2075c		hypothetical protein
+Chromosome	2338866	snp	G	T	T:192 G:0	CDS	+	158/2166	53/721	missense_variant c.158G>T p.Arg53Leu	Rv2082		hypothetical protein
+Chromosome	2338912	snp	C	A	A:187 C:0	CDS	+	204/2166	68/721	synonymous_variant c.204C>A p.Arg68Arg	Rv2082		hypothetical protein
+Chromosome	2338990	complex	CGATA	GGATG	GGATG:178 CGATA:0	CDS	+	282/2166	94/721	missense_variant c.282_286delCGATAinsGGATG p.Thr96Ala	Rv2082		hypothetical protein
+Chromosome	2339255	snp	G	A	A:186 G:0	CDS	+	547/2166	183/721	missense_variant c.547G>A p.Ala183Thr	Rv2082		hypothetical protein
+Chromosome	2339719	snp	G	A	A:161 G:2	CDS	+	1011/2166	337/721	synonymous_variant c.1011G>A p.Ala337Ala	Rv2082		hypothetical protein
+Chromosome	2339726	snp	G	C	C:161 G:0	CDS	+	1018/2166	340/721	missense_variant c.1018G>C p.Val340Leu	Rv2082		hypothetical protein
+Chromosome	2341030	snp	A	G	G:256 A:0	CDS	+	160/945	54/314	missense_variant c.160A>G p.Thr54Ala	Rv2083		hypothetical protein
+Chromosome	2344853	snp	C	A	A:188 C:0	CDS	+	443/1770	148/589	missense_variant c.443C>A p.Ala148Asp	Rv2088	pknJ	transmembrane serine/threonine-protein kinase PknJ
+Chromosome	2347615	snp	G	A	A:163 G:0	CDS	+	243/1182	81/393	synonymous_variant c.243G>A p.Val81Val	Rv2090		5'-3' exonuclease
+Chromosome	2350186	snp	G	A	A:213 G:0	CDS	-	1869/2721	623/906	synonymous_variant c.1869C>T p.Arg623Arg	Rv2092c	helY	ATP-dependent DNA helicase HelY
+Chromosome	2356012	snp	G	A	A:190 G:0	CDS	-	666/1359	222/452	synonymous_variant c.666C>T p.Leu222Leu	Rv2097c	pafA	proteasome accessory factor PafA
+Chromosome	2357268	del	TGCC	T	T:251 TGCC:0								
+Chromosome	2358029	ins	T	TG	TG:161 T:0								
+Chromosome	2358916	snp	C	T	T:228 C:4	CDS	+	528/1653	176/550	synonymous_variant c.528C>T p.Ala176Ala	Rv2100		hypothetical protein
+Chromosome	2359456	ins	G	GA	GA:184 G:1	CDS	+	1070/1653	357/550	frameshift_variant c.1069dupA p.Ile357fs	Rv2100		hypothetical protein
+Chromosome	2368564	del	TA	T	T:132 TA:0								
+Chromosome	2369186	snp	C	G	G:205 C:0	CDS	-	544/747	182/248	missense_variant c.544G>C p.Gly182Arg	Rv2109c	prcA	proteasome subunit alpha
+Chromosome	2369326	snp	G	C	C:172 G:0	CDS	-	404/747	135/248	missense_variant c.404C>G p.Pro135Arg	Rv2109c	prcA	proteasome subunit alpha
+Chromosome	2376425	snp	G	A	A:196 G:0								
+Chromosome	2379743	snp	G	C	C:133 G:0								
+Chromosome	2383915	del	GGTTCCAGATAC	G	G:126 GGTTCCAGATAC:0	CDS	-	2152/3579	714/1192	frameshift_variant c.2142_2152delGTATCTGGAAC p.Tyr715fs	Rv2124c	metH	methionine synthase
+Chromosome	2387329	snp	A	G	G:328 A:1	CDS	-	644/771	215/256	missense_variant c.644T>C p.Val215Ala	Rv2126c	PE_PGRS37	PE-PGRS family protein PE_PGRS37
+Chromosome	2388641	snp	A	G	G:165 A:2	CDS	+	26/1470	9/489	missense_variant c.26A>G p.Asp9Gly	Rv2127	ansP1	L-asparagine permease
+Chromosome	2390299	snp	G	A	A:163 G:0								
+Chromosome	2413246	snp	A	C	C:365 A:0	CDS	-	106/1233	36/410	missense_variant c.106T>G p.Leu36Val	Rv2153c	murG	UDP-N-acetylglucosamine--N-acetylmuramyl- (pentapeptide) pyrophosphoryl-undecaprenol-N-acetylglucosamine transferase
+Chromosome	2416167	snp	G	T	T:211 G:0	CDS	-	228/1461	76/486	missense_variant c.228C>A p.Phe76Leu	Rv2155c	murD	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+Chromosome	2419142	snp	G	A	A:329 G:0	CDS	-	1467/1608	489/535	synonymous_variant c.1467C>T p.Val489Val	Rv2158c	murE	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase
+Chromosome	2421816	snp	G	A	A:320 G:0								
+Chromosome	2423819	snp	G	C	C:319 G:1	CDS	-	1020/1599	340/532	synonymous_variant c.1020C>G p.Gly340Gly	Rv2162c	PE_PGRS38	PE-PGRS family protein PE_PGRS38
+Chromosome	2424864	snp	G	A	A:188 G:0								
+Chromosome	2425471	snp	C	T	T:154 C:0	CDS	-	1617/2040	539/679	synonymous_variant c.1617G>A p.Arg539Arg	Rv2163c	pbpB	penicillin-binding membrane protein PbpB
+Chromosome	2436936	snp	G	A	A:126 G:0	CDS	+	1028/1551	343/516	missense_variant c.1028G>A p.Gly343Asp	Rv2174	mptA	alpha(1->6)-mannopyranosyltransferase A
+Chromosome	2437259	snp	T	G	G:156 T:0	CDS	+	1351/1551	451/516	missense_variant c.1351T>G p.Ser451Ala	Rv2174	mptA	alpha(1->6)-mannopyranosyltransferase A
+Chromosome	2447539	snp	G	A	A:209 G:0								
+Chromosome	2448458	snp	T	C	C:188 T:0	CDS	+	299/1803	100/600	missense_variant c.299T>C p.Ile100Thr	Rv2187	fadD15	long-chain-fatty-acid--CoA ligase FadD15
+Chromosome	2449295	snp	A	G	G:174 A:0	CDS	+	1136/1803	379/600	missense_variant c.1136A>G p.Glu379Gly	Rv2187	fadD15	long-chain-fatty-acid--CoA ligase FadD15
+Chromosome	2463195	snp	T	C	C:198 T:0								
+Chromosome	2467937	snp	G	A	A:175 G:0	CDS	-	91/975	31/324	missense_variant c.91C>T p.His31Tyr	Rv2202c	adoK	adenosine kinase
+Chromosome	2470591	snp	C	A	A:190 C:1								
+Chromosome	2471345	snp	G	A	A:182 G:2								
+Chromosome	2472956	snp	C	T	T:308 C:1	CDS	+	464/750	155/249	missense_variant c.464C>T p.Ser155Leu	Rv2208	cobS	cobalamin synthase
+Chromosome	2476128	snp	C	T	T:192 C:0	CDS	-	1054/1140	352/379	missense_variant c.1054G>A p.Gly352Ser	Rv2211c	gcvT	aminomethyltransferase
+Chromosome	2495500	snp	C	T	T:160 C:0	CDS	-	1524/1563	508/520	synonymous_variant c.1524G>A p.Leu508Leu	Rv2224c	caeA	carboxylesterase A
+Chromosome	2496830	snp	G	A	A:132 G:0	CDS	-	194/1563	65/520	missense_variant c.194C>T p.Pro65Leu	Rv2224c	caeA	carboxylesterase A
+Chromosome	2501148	snp	C	T	T:171 C:0	CDS	+	218/702	73/233	missense_variant c.218C>T p.Ala73Val	Rv2227		hypothetical protein
+Chromosome	2511712	snp	T	G	G:175 T:1	CDS	-	569/591	190/196	missense_variant c.569A>C p.Lys190Thr	Rv2240c		hypothetical protein
+Chromosome	2516567	snp	C	G	G:167 C:1								
+Chromosome	2518132	snp	T	C	C:243 T:0	CDS	+	18/1251	6/416	synonymous_variant c.18T>C p.Thr6Thr	Rv2245	kasA	3-oxoacyl-ACP synthase 1
+Chromosome	2523205	ins	G	GCGC	GCGC:152 G:10	repeat_region	+			intergenic_region n.2523205_2523206insCGC 			
+Chromosome	2525722	del	CG	C	C:190 CG:0	CDS	+	163/1428	55/475	frameshift_variant c.163delG p.Glu55fs	Rv2251		flavoprotein
+Chromosome	2526974	snp	C	T	T:178 C:0	CDS	+	1410/1428	470/475	synonymous_variant c.1410C>T p.Pro470Pro	Rv2251		flavoprotein
+Chromosome	2531610	snp	A	G	G:172 A:0	CDS	-	288/1062	96/353	synonymous_variant c.288T>C p.Arg96Arg	Rv2258c		transcriptional regulator
+Chromosome	2534561	del	CGG	C	C:153 CGG:0								
+Chromosome	2562783	snp	C	T	T:161 C:0	CDS	+	185/516	62/171	missense_variant c.185C>T p.Ala62Val	Rv2290	lppO	lipoprotein LppO
+Chromosome	2563958	snp	C	A	A:194 C:0	CDS	+	785/855	262/284	missense_variant c.785C>A p.Ala262Glu	Rv2291	sseB	thiosulfate sulfurtransferase SseB
+Chromosome	2566768	snp	G	A	A:209 G:0								
+Chromosome	2568442	snp	C	A	A:140 C:0	CDS	+	5/453	2/150	missense_variant c.5C>A p.Ala2Glu	Rv2297		hypothetical protein
+Chromosome	2577246	snp	G	A	A:185 G:0								
+Chromosome	2578626	snp	G	A	A:136 G:0	CDS	-	71/846	24/281	missense_variant c.71C>T p.Thr24Met	Rv2307c		hypothetical protein
+Chromosome	2578830	snp	A	G	G:126 A:1								
+Chromosome	2581109	snp	A	C	C:188 A:0	CDS	+	691/717	231/238	synonymous_variant c.691A>C p.Arg231Arg	Rv2308		hypothetical protein
+Chromosome	2589216	snp	C	G	G:192 C:0	CDS	+	379/873	127/290	missense_variant c.379C>G p.Leu127Val	Rv2316	uspA	sugar ABC transporter permease UspA
+Chromosome	2605293	snp	T	G	G:221 T:0	CDS	+	186/1647	62/548	missense_variant c.186T>G p.Asp62Glu	Rv2332	mez	malate oxidoreductase
+Chromosome	2608117	snp	A	C	C:170 A:0	CDS	-	205/1614	69/537	missense_variant c.205T>G p.Tyr69Asp	Rv2333c	stp	multidrug resistance protein
+Chromosome	2608488	snp	C	T	T:210 C:0								
+Chromosome	2614422	del	TG	T	T:163 TG:0								
+Chromosome	2619271	snp	C	T	T:197 C:0								
+Chromosome	2625924	snp	C	T	T:97 C:5	CDS	-	249/285	83/94	synonymous_variant c.249G>A p.Ala83Ala	Rv2346c	esxO	ESAT-6 like protein EsxO
+Chromosome	2626108	snp	G	C	C:175 G:2	CDS	-	65/285	22/94	missense_variant c.65C>G p.Ala22Gly	Rv2346c	esxO	ESAT-6 like protein EsxO
+Chromosome	2626490	snp	G	A	A:113 G:0	CDS	-	30/297	10/98	synonymous_variant c.30C>T p.His10His	Rv2347c	esxP	ESAT-6 like protein EsxP
+Chromosome	2628914	snp	A	G	G:195 A:1	CDS	-	1406/1539	469/512	missense_variant c.1406T>C p.Leu469Ser	Rv2350c	plcB	membrane-associated phospholipase B
+Chromosome	2631641	snp	G	T	T:141 G:0	CDS	-	435/1539	145/512	synonymous_variant c.435C>A p.Pro145Pro	Rv2351c	plcA	membrane-associated phospholipase A
+Chromosome	2632500	snp	G	A	A:170 G:0								
+Chromosome	2637541	snp	T	C	C:170 T:0								
+Chromosome	2641840	snp	G	A	A:187 G:0	CDS	+	191/393	64/130	missense_variant c.191G>A p.Arg64His	Rv2359	zur	zinc uptake regulation protein
+Chromosome	2642383	snp	T	C	C:205 T:0	CDS	-	196/429	66/142	missense_variant c.196A>G p.Thr66Ala	Rv2360c		hypothetical protein
+Chromosome	2662958	snp	G	A	A:154 G:0	CDS	-	4158/5049	1386/1682	synonymous_variant c.4158C>T p.Thr1386Thr	Rv2380c	mbtE	peptide synthetase
+Chromosome	2671091	snp	G	T	T:194 G:0	CDS	-	513/1335	171/444	synonymous_variant c.513C>A p.Thr171Thr	Rv2382c	mbtC	polyketide synthetase
+Chromosome	2691713	snp	C	T	T:165 C:0	CDS	+	1642/2004	548/667	missense_variant c.1642C>T p.Pro548Ser	Rv2395		integral membrane protein
+Chromosome	2693377	snp	C	T	T:251 C:0	CDS	+	579/1086	193/361	synonymous_variant c.579C>T p.Ala193Ala	Rv2396	PE_PGRS41	acid and phagosome regulated protein AprC
+Chromosome	2699050	snp	C	T	T:146 C:0	CDS	+	522/1929	174/642	synonymous_variant c.522C>T p.Asn174Asn	Rv2402		trehalase
+Chromosome	2704884	ins	A	ACAGCGACCATATCGCCGAGCT	ACAGCGACCATATCGCCGAGCT:48 A:0	CDS	+	190/822	64/273	conservative_inframe_insertion c.189_190insAGCGACCATATCGCCGAGCTC p.His63_Gly64insSerAspHisIleAlaGluLeu	Rv2407		ribonuclease Z
+Chromosome	2709795	snp	G	A	A:187 G:0	CDS	-	171/1656	57/551	synonymous_variant c.171C>T p.Ala57Ala	Rv2411c		hypothetical protein
+Chromosome	2712913	snp	A	C	C:219 A:0	CDS	-	872/894	291/297	missense_variant c.872T>G p.Leu291Arg	Rv2415c		hypothetical protein
+Chromosome	2721562	snp	G	C	C:193 G:0	CDS	-	216/1002	72/333	synonymous_variant c.216C>G p.Ala72Ala	Rv2424c		transposase
+Chromosome	2723314	snp	C	T	T:192 C:0	CDS	-	870/876	290/291	synonymous_variant c.870G>A p.Leu290Leu	Rv2426c		hypothetical protein
+Chromosome	2723506	snp	C	T	T:180 C:0	CDS	-	678/876	226/291	synonymous_variant c.678G>A p.Leu226Leu	Rv2426c		hypothetical protein
+Chromosome	2723744	snp	A	C	C:182 A:0	CDS	-	440/876	147/291	missense_variant c.440T>G p.Ile147Ser	Rv2426c		hypothetical protein
+Chromosome	2737572	snp	A	C	C:373 A:0	CDS	-	676/1131	226/376	missense_variant c.676T>G p.Ser226Ala	Rv2439c	proB	glutamate 5-kinase protein
+Chromosome	2739546	snp	G	C	C:143 G:0	CDS	-	141/1440	47/479	synonymous_variant c.141C>G p.Val47Val	Rv2440c	obg	GTPase Obg
+Chromosome	2740693	snp	C	T	T:174 C:0								
+Chromosome	2764939	snp	A	G	G:206 A:0	CDS	-	353/1401	118/466	missense_variant c.353T>C p.Leu118Pro	Rv2462c	tig	trigger factor
+Chromosome	2767631	snp	C	T	T:228 C:0	CDS	-	35/807	12/268	missense_variant c.35G>A p.Arg12Gln	Rv2464c		DNA glycosylase
+Chromosome	2767675	snp	G	A	A:245 G:0	CDS	-	485/489	162/162	missense_variant c.485C>T p.Ala162Val	Rv2465c	rpiB	ribose-5-phosphate isomerase B
+Chromosome	2770654	snp	C	T	T:187 C:0	CDS	+	1669/2586	557/861	missense_variant c.1669C>T p.Arg557Cys	Rv2467	pepN	aminopeptidase PepN
+Chromosome	2776641	snp	T	C	C:174 T:0	CDS	-	329/654	110/217	missense_variant c.329A>G p.Tyr110Cys	Rv2474c		hypothetical protein
+Chromosome	2788372	snp	G	T	T:186 G:0	CDS	-	912/2370	304/789	missense_variant c.912C>A p.Asn304Lys	Rv2482c	plsB2	glycerol-3-phosphate acyltransferase
+Chromosome	2790458	snp	C	A	A:226 C:0	CDS	-	565/1743	189/580	missense_variant c.565G>T p.Gly189Cys	Rv2483c	plsC	bifunctional L-3-phosphoserine phosphatase/1-acyl-sn-glycerol-3-phosphate acyltransferase
+Chromosome	2791098	snp	T	C	C:179 T:0	CDS	-	1397/1476	466/491	missense_variant c.1397A>G p.Asp466Gly	Rv2484c		diacyglycerol O-acyltransferase
+Chromosome	2791475	snp	G	A	A:192 G:0	CDS	-	1020/1476	340/491	synonymous_variant c.1020C>T p.Ala340Ala	Rv2484c		diacyglycerol O-acyltransferase
+Chromosome	2793515	snp	C	T	T:175 C:0	CDS	-	474/1266	158/421	synonymous_variant c.474G>A p.Arg158Arg	Rv2485c	lipQ	carboxylesterase LipQ
+Chromosome	2795561	del	TCCCGCCGGC	T	T:141 TCCCGCCGGC:0	CDS	-	1824/2085	606/694	conservative_inframe_deletion c.1816_1824delGCCGGCGGG p.Ala606_Gly608del	Rv2487c	PE_PGRS42	PE-PGRS family protein PE_PGRS42
+Chromosome	2799571	snp	C	T	T:227 C:0	CDS	-	1310/3414	437/1137	missense_variant c.1310G>A p.Arg437Gln	Rv2488c		LuxR family transcriptional regulator
+Chromosome	2803207	snp	C	A	A:496 C:0	CDS	-	3030/4983	1010/1660	synonymous_variant c.3030G>T p.Pro1010Pro	Rv2490c	PE_PGRS43	PE-PGRS family protein PE_PGRS43
+Chromosome	2807486	snp	A	C	C:243 A:0	CDS	+	209/753	70/250	missense_variant c.209A>C p.Asp70Ala	Rv2492		hypothetical protein
+Chromosome	2819180	snp	C	T	T:156 C:0	CDS	-	691/747	231/248	missense_variant c.691G>A p.Val231Met	Rv2504c	scoA	succinyl-CoA:3-ketoacid-CoA transferase subunit A
+Chromosome	2821864	snp	C	A	A:211 C:0	CDS	+	153/648	51/215	synonymous_variant c.153C>A p.Ile51Ile	Rv2506		TetR family transcriptional regulator
+Chromosome	2822255	snp	A	C	C:242 A:0	CDS	+	544/648	182/215	missense_variant c.544A>C p.Ser182Arg	Rv2506		TetR family transcriptional regulator
+Chromosome	2825466	snp	A	G	G:159 A:0	CDS	+	789/807	263/268	synonymous_variant c.789A>G p.Lys263Lys	Rv2509		short-chain type dehydrogenase/reductase
+Chromosome	2832900	snp	T	C	C:205 T:1	CDS	-	614/804	205/267	missense_variant c.614A>G p.Asp205Gly	Rv2516c		hypothetical protein
+Chromosome	2841022	snp	G	A	A:206 G:0	CDS	-	8311/9210	2771/3069	missense_variant c.8311C>T p.Arg2771Cys	Rv2524c	fas	fatty acid synthase
+Chromosome	2847281	snp	G	A	A:210 G:0	CDS	-	2052/9210	684/3069	synonymous_variant c.2052C>T p.Asp684Asp	Rv2524c	fas	fatty acid synthase
+Chromosome	2848587	snp	T	G	G:183 T:0	CDS	-	746/9210	249/3069	missense_variant c.746A>C p.Glu249Ala	Rv2524c	fas	fatty acid synthase
+Chromosome	2858669	snp	T	G	G:196 T:1	CDS	-	56/471	19/156	missense_variant c.56A>C p.Asp19Ala	Rv2533c	nusB	N utilization substance protein B
+Chromosome	2868358	snp	G	A	A:221 G:0	CDS	+	205/414	69/137	missense_variant c.205G>A p.Glu69Lys	Rv2546	vapC18	ribonuclease VapC18
+Chromosome	2868925	snp	G	A	A:201 G:0	CDS	+	66/378	22/125	synonymous_variant c.66G>A p.Leu22Leu	Rv2548	vapC19	ribonuclease VapC19
+Chromosome	2870386	snp	T	C	C:186 T:0								
+Chromosome	2876703	snp	G	C	C:188 G:0	CDS	-	263/390	88/129	missense_variant c.263C>G p.Ala88Gly	Rv2556c		hypothetical protein
+Chromosome	2878980	snp	T	C	C:265 T:0	CDS	-	950/1359	317/452	missense_variant c.950A>G p.Asp317Gly	Rv2559c		hypothetical protein
+Chromosome	2881597	del	AG	A	A:170 AG:0								
+Chromosome	2886570	snp	G	A	A:199 G:0	CDS	+	198/3423	66/1140	synonymous_variant c.198G>A p.Glu66Glu	Rv2566		hypothetical protein
+Chromosome	2897871	snp	G	A	A:178 G:0								
+Chromosome	2905505	snp	G	A	A:172 G:1	CDS	-	588/1272	196/423	synonymous_variant c.588C>T p.Thr196Thr	Rv2580c	hisS	histidine--tRNA ligase
+Chromosome	2914729	snp	G	C	C:163 G:0	CDS	-	1008/1722	336/573	synonymous_variant c.1008C>G p.Thr336Thr	Rv2587c	secD	protein translocase subunit SecD
+Chromosome	2922984	snp	C	T	T:258 C:1	CDS	+	1434/1632	478/543	synonymous_variant c.1434C>T p.Gly478Gly	Rv2591	PE_PGRS44	PE-PGRS family protein PE_PGRS44
+Chromosome	2925962	snp	C	T	T:156 C:0	CDS	+	229/405	77/134	missense_variant c.229C>T p.Arg77Cys	Rv2596	vapC40	ribonuclease VapC40
+Chromosome	2926654	snp	C	G	G:183 C:0	CDS	+	300/621	100/206	missense_variant c.300C>G p.Asp100Glu	Rv2597		membrane protein
+Chromosome	2927511	snp	T	G	G:192 T:2	CDS	+	35/432	12/143	missense_variant c.35T>G p.Ile12Ser	Rv2599		membrane protein
+Chromosome	2945342	snp	G	A	A:201 G:0	CDS	+	13/501	5/166	missense_variant c.13G>A p.Ala5Thr	Rv2616		hypothetical protein
+Chromosome	2953307	snp	T	G	G:203 T:0								
+Chromosome	2955233	snp	T	C	C:207 T:0	CDS	+	176/363	59/120	missense_variant c.176T>C p.Leu59Ser	Rv2628		hypothetical protein
+Chromosome	2959324	snp	G	A	A:186 G:0								
+Chromosome	2960249	snp	C	G	G:315 C:0	CDS	-	2193/2337	731/778	synonymous_variant c.2193G>C p.Gly731Gly	Rv2634c	PE_PGRS46	PE-PGRS family protein PE_PGRS46
+Chromosome	2961605	snp	G	C	C:244 G:0	CDS	-	837/2337	279/778	synonymous_variant c.837C>G p.Gly279Gly	Rv2634c	PE_PGRS46	PE-PGRS family protein PE_PGRS46
+Chromosome	2964281	snp	T	C	C:189 T:0								
+Chromosome	2970017	mnp	CGA	GTG	GTG:123 CGA:0								
+Chromosome	2970820	snp	A	G	G:207 A:0	CDS	+	270/999	90/332	synonymous_variant c.270A>G p.Pro90Pro	Rv2646		integrase
+Chromosome	2971122	snp	C	T	T:203 C:0	CDS	+	572/999	191/332	missense_variant c.572C>T p.Thr191Ile	Rv2646		integrase
+Chromosome	2975227	snp	G	T	T:188 G:0	CDS	-	8/1440	3/479	missense_variant c.8C>A p.Thr3Asn	Rv2650c		prophage protein
+Chromosome	2976106	snp	C	T	T:196 C:0	CDS	-	449/627	150/208	missense_variant c.449G>A p.Ser150Asn	Rv2652c		prophage protein
+Chromosome	2976616	snp	C	G	G:176 C:0	CDS	-	294/324	98/107	missense_variant c.294G>C p.Gln98His	Rv2653c		toxin
+Chromosome	2977169	complex	GGGGGCGGGGGG	CGGGCCGCCGAC	CGGGCCGCCGAC:108 GGGGGCGGGGGG:0	CDS	-	66/246	19/81	missense_variant c.55_66delCCCCCCGCCCCCinsGTCGGCGGCCCG p.ProProAla19ValGlyGly	Rv2654c		antitoxin
+Chromosome	2978220	snp	C	T	T:181 C:0	CDS	-	439/1428	147/475	missense_variant c.439G>A p.Gly147Ser	Rv2655c		prophage protein
+Chromosome	2980970	snp	C	A	A:204 C:2	CDS	-	221/228	74/75	missense_variant c.221G>T p.Cys74Phe	Rv2660c		hypothetical protein
+Chromosome	2985216	snp	A	G	G:240 A:0	CDS	+	484/522	162/173	missense_variant c.484A>G p.Lys162Glu	Rv2668		hypothetical protein
+Chromosome	2986827	snp	G	A	A:190 G:0	CDS	-	14/1110	5/369	missense_variant c.14C>T p.Ala5Val	Rv2670c		hypothetical protein
+Chromosome	2988630	snp	G	C	C:231 G:0	CDS	+	949/1587	317/528	missense_variant c.949G>C p.Asp317His	Rv2672		protease
+Chromosome	2989009	snp	G	A	A:195 G:0	CDS	+	1328/1587	443/528	missense_variant c.1328G>A p.Ser443Asn	Rv2672		protease
+Chromosome	2994187	snp	C	T	T:294 C:1	CDS	-	876/1074	292/357	synonymous_variant c.876G>A p.Leu292Leu	Rv2678c	hemE	uroporphyrinogen decarboxylase
+Chromosome	3000362	snp	C	T	T:160 C:0	CDS	+	251/498	84/165	missense_variant c.251C>T p.Ser84Leu	Rv2683		hypothetical protein
+Chromosome	3003115	snp	G	C	C:197 G:0	CDS	+	1133/1287	378/428	missense_variant c.1133G>C p.Gly378Ala	Rv2685	arsB1	arsenic-transport integral membrane protein ArsB
+Chromosome	3006898	snp	A	G	G:223 A:0	CDS	-	165/1218	55/405	synonymous_variant c.165T>C p.Tyr55Tyr	Rv2689c		hypothetical protein
+Chromosome	3007238	snp	G	A	A:174 G:1	CDS	-	1972/1974	658/657	stop_gained&splice_region_variant c.1972C>T p.Arg658*	Rv2690c		integral membrane protein
+Chromosome	3010420	snp	G	A	A:221 G:0	CDS	+	397/663	133/220	missense_variant c.397G>A p.Val133Ile	Rv2692	ceoC	TRK system potassium uptake protein CeoC
+Chromosome	3022391	snp	C	T	T:217 C:1								
+Chromosome	3027606	snp	G	C	C:206 G:0	CDS	+	542/975	181/324	missense_variant c.542G>C p.Trp181Ser	Rv2714		hypothetical protein
+Chromosome	3027798	snp	C	T	T:221 C:0	CDS	+	734/975	245/324	missense_variant c.734C>T p.Ala245Val	Rv2714		hypothetical protein
+Chromosome	3028344	snp	G	A	A:189 G:0	CDS	+	247/1026	83/341	missense_variant c.247G>A p.Asp83Asn	Rv2715		hydrolase
+Chromosome	3031168	snp	G	A	A:190 G:0	CDS	-	370/498	124/165	missense_variant c.370C>T p.His124Tyr	Rv2719c		membrane protein
+Chromosome	3037377	snp	C	T	T:192 C:0								
+Chromosome	3037917	snp	G	A	A:224 G:0	CDS	-	998/1488	333/495	missense_variant c.998C>T p.Pro333Leu	Rv2725c	hflX	GTP-binding protein HflX
+Chromosome	3047931	snp	G	A	A:188 G:0	CDS	-	622/993	208/330	missense_variant c.622C>T p.Arg208Cys	Rv2735c		hypothetical protein
+Chromosome	3053688	snp	C	A	A:249 C:0								
+Chromosome	3054659	complex	CCGGG	ACGGC	ACGGC:400 CCGGG:0	CDS	+	746/1578	249/525	missense_variant c.746_750delCCGGGinsACGGC p.Thr249Asn	Rv2741	PE_PGRS47	PE-PGRS family protein PE_PGRS47
+Chromosome	3054694	snp	C	G	G:405 C:1	CDS	+	781/1578	261/525	missense_variant c.781C>G p.Pro261Ala	Rv2741	PE_PGRS47	PE-PGRS family protein PE_PGRS47
+Chromosome	3054752	snp	C	G	G:225 C:0	CDS	+	839/1578	280/525	missense_variant c.839C>G p.Ala280Gly	Rv2741	PE_PGRS47	PE-PGRS family protein PE_PGRS47
+Chromosome	3055062	snp	A	C	C:201 A:1	CDS	+	1149/1578	383/525	synonymous_variant c.1149A>C p.Gly383Gly	Rv2741	PE_PGRS47	PE-PGRS family protein PE_PGRS47
+Chromosome	3062139	snp	A	G	G:287 A:0	CDS	-	368/2652	123/883	missense_variant c.368T>C p.Met123Thr	Rv2748c	ftsK	DNA translocase FtsK
+Chromosome	3064993	snp	C	T	T:177 C:0	CDS	-	1199/1677	400/558	stop_gained c.1199G>A p.Trp400*	Rv2752c		ribonuclease J
+Chromosome	3069167	snp	G	A	A:113 G:0	CDS	-	917/1623	306/540	missense_variant c.917C>T p.Pro306Leu	Rv2756c	hsdM	type I restriction/modification system DNA methylase HsdM
+Chromosome	3069805	snp	C	G	G:185 C:0	CDS	-	279/1623	93/540	synonymous_variant c.279G>C p.Val93Val	Rv2756c	hsdM	type I restriction/modification system DNA methylase HsdM
+Chromosome	3078178	snp	T	C	C:185 T:3	CDS	-	808/828	270/275	missense_variant c.808A>G p.Met270Val	Rv2769c	PE27	PE family protein PE27
+Chromosome	3078826	snp	A	G	G:166 A:0	CDS	-	160/828	54/275	missense_variant c.160T>C p.Ser54Pro	Rv2769c	PE27	PE family protein PE27
+Chromosome	3079877	snp	G	A	A:186 G:1	CDS	-	581/1149	194/382	missense_variant c.581C>T p.Ser194Phe	Rv2770c	PPE44	PPE family protein PPE44
+Chromosome	3088614	snp	A	G	G:203 A:0	CDS	-	371/1035	124/344	missense_variant c.371T>C p.Val124Ala	Rv2781c		oxidoreductase
+Chromosome	3088625	snp	G	A	A:210 G:0	CDS	-	360/1035	120/344	synonymous_variant c.360C>T p.Val120Val	Rv2781c		oxidoreductase
+Chromosome	3097404	snp	C	T	T:188 C:0	CDS	+	446/687	149/228	missense_variant c.446C>T p.Pro149Leu	Rv2788	sirR	transcriptional repressor SirR
+Chromosome	3102127	complex	AACACCG	GACGCCA	GACGCCA:154 AACACCG:2	mobile_element	+	36/582	10/193	synonymous_variant c.30_36delCGGTGTTinsTGGCGTC p.13			
+Chromosome	3104189	snp	G	A	A:183 G:4	CDS	-	723/975	241/324	synonymous_variant c.723C>T p.Cys241Cys	Rv2795c		hypothetical protein
+Chromosome	3105144	snp	A	C	C:200 A:0	CDS	-	476/564	159/187	missense_variant c.476T>G p.Phe159Cys	Rv2796c	lppV	lipoprotein LppV
+Chromosome	3112877	snp	A	G	G:222 A:0	CDS	-	218/630	73/209	missense_variant c.218T>C p.Val73Ala	Rv2804c		hypothetical protein
+Chromosome	3118449	snp	G	A	A:217 G:0	CDS	+	226/813	76/270	missense_variant c.226G>A p.Val76Ile	Rv2813		hypothetical protein
+Chromosome	3119513	snp	T	C	C:86 T:2	repeat_region	-			intergenic_region n.3119513T>C 			
+Chromosome	3119737	complex	GGGTT	CCGGA	CCGGA:82 GGGTT:0	repeat_region	-			intergenic_region n.3119737_3119741delGGGTTinsCCGGA 			
+Chromosome	3122943	snp	A	G	G:67 A:0	repeat_region	-			intergenic_region n.3122943A>G 			
+Chromosome	3122949	complex	CCT	TCA	TCA:71 CCT:0	repeat_region	-			intergenic_region n.3122949_3122951delCCTinsTCA 			
+Chromosome	3125171	snp	T	C	C:195 T:0	CDS	-	974/1149	325/382	missense_variant c.974A>G p.Asn325Ser	Rv2818c		CRISPR-associated protein Csm6
+Chromosome	3131473	ins	C	CGGCGATGTA	CGGCGATGTA:84 C:9	CDS	-	300/2430	100/809	conservative_inframe_insertion c.292_300dupTACATCGCC p.Ala100_Asp101insTyrIleAla	Rv2823c		CRISPR-associated protein Cas10/Csm1
+Chromosome	3133054	mnp	GC	CG	CG:233 GC:0	CDS	-	486/648	162/215	missense_variant c.485_486delGCinsCG p.Cys162Ser	Rv2825c		hypothetical protein
+Chromosome	3135912	snp	G	C	C:42 G:0	CDS	-	422/546	141/181	missense_variant c.422C>G p.Thr141Arg	Rv2828c		hypothetical protein
+Chromosome	3135961	mnp	GC	AG	AG:171 GC:0	CDS	-	373/546	124/181	synonymous_variant c.372_373delGCinsCT p.126	Rv2828c		hypothetical protein
+Chromosome	3137237	snp	C	T	T:220 C:0								
+Chromosome	3147376	snp	G	A	A:367 G:0	CDS	-	498/2703	166/900	synonymous_variant c.498C>T p.Pro166Pro	Rv2839c	infB	translation initiation factor IF-2
+Chromosome	3159936	snp	G	A	A:187 G:0	CDS	-	119/1890	40/629	missense_variant c.119C>T p.Ala40Val	Rv2850c		magnesium chelatase
+Chromosome	3162804	snp	C	A	A:251 C:0	CDS	+	537/1848	179/615	missense_variant c.537C>A p.Asn179Lys	Rv2853	PE_PGRS48	PE-PGRS family protein PE_PGRS48
+Chromosome	3163994	snp	C	G	G:360 C:0	CDS	+	1727/1848	576/615	missense_variant c.1727C>G p.Ala576Gly	Rv2853	PE_PGRS48	PE-PGRS family protein PE_PGRS48
+Chromosome	3168137	snp	C	T	T:279 C:0								
+Chromosome	3170166	snp	C	A	A:166 C:0	CDS	-	558/1368	186/455	missense_variant c.558G>T p.Lys186Asn	Rv2858c	aldC	aldehyde dehydrogenase AldC
+Chromosome	3174496	snp	G	A	A:221 G:0	CDS	-	148/585	50/194	missense_variant c.148C>T p.Arg50Cys	Rv2862c		hypothetical protein
+Chromosome	3180988	snp	A	C	C:164 A:0	CDS	-	775/1215	259/404	missense_variant c.775T>G p.Phe259Val	Rv2869c	rip	zinc metalloprotease
+Chromosome	3188769	snp	G	A	A:139 G:0	CDS	-	103/864	35/287	missense_variant c.103C>T p.His35Tyr	Rv2877c		integral membrane protein
+Chromosome	3189242	snp	G	A	A:207 G:0	CDS	-	156/522	52/173	synonymous_variant c.156C>T p.Ala52Ala	Rv2878c	mpt53	soluble secreted antigen Mpt53
+Chromosome	3189580	snp	C	T	T:226 C:4								
+Chromosome	3190145	del	TC	T	T:142 TC:0								
+Chromosome	3193602	snp	C	T	T:181 C:0	CDS	+	210/759	70/252	synonymous_variant c.210C>T p.Ala70Ala	Rv2884		transcriptional regulator
+Chromosome	3195731	snp	C	T	T:133 C:0	mobile_element	-	702/888	234/295	synonymous_variant c.702G>A p.Val234Val			
+Chromosome	3200304	snp	G	A	A:243 G:1	CDS	+	39/750	13/249	synonymous_variant c.39G>A p.Val13Val	Rv2891		hypothetical protein
+Chromosome	3203058	snp	C	T	T:256 C:0	CDS	+	639/978	213/325	synonymous_variant c.639C>T p.Asp213Asp	Rv2893		oxidoreductase
+Chromosome	3203190	snp	G	C	C:292 G:0	CDS	+	771/978	257/325	synonymous_variant c.771G>C p.Leu257Leu	Rv2893		oxidoreductase
+Chromosome	3211311	snp	G	A	A:203 G:0	CDS	-	435/2340	145/779	synonymous_variant c.435C>T p.His145His	Rv2900c	fdhF	formate dehydrogenase subunit alpha FdhF
+Chromosome	3211323	snp	G	T	T:187 G:0	CDS	-	423/2340	141/779	synonymous_variant c.423C>A p.Pro141Pro	Rv2900c	fdhF	formate dehydrogenase subunit alpha FdhF
+Chromosome	3223234	snp	G	A	A:199 G:1	CDS	-	291/1758	97/585	synonymous_variant c.291C>T p.Ala97Ala	Rv2914c	pknI	serine/threonine-protein kinase PknI
+Chromosome	3244414	snp	G	A	A:186 G:0	CDS	+	718/1752	240/583	missense_variant c.718G>A p.Val240Met	Rv2930	fadD26	fatty-acid--CoA ligase FadD26
+Chromosome	3247865	complex	GCAAA	TAGGG	TAGGG:86 GCAAA:4	CDS	+	2421/5631	807/1876	missense_variant c.2421_2425delGCAAAinsTAGGG p.GlnAsn808ArgAsp	Rv2931	ppsA	phthiocerol synthesis polyketide synthase type I PpsA
+Chromosome	3247874	snp	G	A	A:103 G:3	CDS	+	2430/5631	810/1876	synonymous_variant c.2430G>A p.Arg810Arg	Rv2931	ppsA	phthiocerol synthesis polyketide synthase type I PpsA
+Chromosome	3254880	snp	T	G	G:209 T:0	CDS	+	3809/4617	1270/1538	missense_variant c.3809T>G p.Leu1270Arg	Rv2932	ppsB	phthiocerol synthesis polyketide synthase type I PpsB
+Chromosome	3263130	snp	G	A	A:191 G:0	CDS	+	883/5484	295/1827	missense_variant c.883G>A p.Val295Met	Rv2934	ppsD	phthiocerol synthesis polyketide synthase type I PpsD
+Chromosome	3266030	snp	G	A	A:165 G:0	CDS	+	3783/5484	1261/1827	synonymous_variant c.3783G>A p.Ser1261Ser	Rv2934	ppsD	phthiocerol synthesis polyketide synthase type I PpsD
+Chromosome	3269805	snp	A	C	C:163 A:0	CDS	+	2069/4467	690/1488	missense_variant c.2069A>C p.Gln690Pro	Rv2935	ppsE	phthiocerol synthesis polyketide synthase type I PpsE
+Chromosome	3271037	snp	G	A	A:189 G:2	CDS	+	3301/4467	1101/1488	missense_variant c.3301G>A p.Asp1101Asn	Rv2935	ppsE	phthiocerol synthesis polyketide synthase type I PpsE
+Chromosome	3273138	snp	G	C	C:223 G:0	CDS	+	925/996	309/331	missense_variant c.925G>C p.Asp309His	Rv2936	drrA	daunorubicin ABC transporter ATP-binding protein DrrA
+Chromosome	3281523	snp	G	C	C:207 G:0	CDS	-	1193/6336	398/2111	missense_variant c.1193C>G p.Pro398Arg	Rv2940c	mas	multifunctional mycocerosic acid synthase
+Chromosome	3281659	snp	C	T	T:166 C:0	CDS	-	1057/6336	353/2111	missense_variant c.1057G>A p.Ala353Thr	Rv2940c	mas	multifunctional mycocerosic acid synthase
+Chromosome	3296721	snp	G	C	C:212 G:0	CDS	-	1120/1491	374/496	missense_variant c.1120C>G p.Arg374Gly	Rv2947c	pks15	polyketide synthase
+Chromosome	3302683	snp	T	C	C:179 T:0								
+Chromosome	3311119	snp	C	G	G:226 C:0	CDS	-	882/1287	294/428	synonymous_variant c.882G>C p.Val294Val	Rv2958c		PGL/p-HBAD biosynthesis glycosyltransferase
+Chromosome	3311442	snp	G	A	A:174 G:2	CDS	-	559/1287	187/428	missense_variant c.559C>T p.Pro187Ser	Rv2958c		PGL/p-HBAD biosynthesis glycosyltransferase
+Chromosome	3314412	snp	G	A	A:178 G:8	CDS	-	711/1350	237/449	synonymous_variant c.711C>T p.Ala237Ala	Rv2962c		PGL/p-HBAD biosynthesis rhamnosyltransferase
+Chromosome	3316498	snp	G	A	A:145 G:0								
+Chromosome	3326554	snp	C	A	A:195 C:0	CDS	+	454/849	152/282	missense_variant c.454C>A p.His152Asn	Rv2971		oxidoreductase
+Chromosome	3335708	snp	C	G	G:150 C:0	mobile_element	-	41/585	14/194	missense_variant c.41G>C p.Arg14Pro			
+Chromosome	3336764	snp	A	T	T:156 A:3								
+Chromosome	3339287	snp	G	T	T:128 G:0	CDS	+	170/645	57/214	missense_variant c.170G>T p.Arg57Leu	Rv2983		2-phospho-L-lactate guanylyltransferase
+Chromosome	3347480	snp	G	A	A:163 G:0	CDS	-	240/861	80/286	synonymous_variant c.240C>T p.Ala80Ala	Rv2990c		hypothetical protein
+Chromosome	3349564	snp	A	C	C:204 A:1	CDS	-	714/1473	238/490	synonymous_variant c.714T>G p.Ala238Ala	Rv2992c	gltS	glutamate--tRNA ligase
+Chromosome	3352932	snp	G	C	C:194 G:0	CDS	-	537/1011	179/336	synonymous_variant c.537C>G p.Thr179Thr	Rv2995c	leuB	3-isopropylmalate dehydrogenase
+Chromosome	3369382	snp	G	A	A:163 G:0	CDS	-	473/1032	158/343	missense_variant c.473C>T p.Ala158Val	Rv3010c	pfkA	6-phosphofructokinase
+Chromosome	3369869	snp	T	G	G:119 T:0								
+Chromosome	3371260	snp	C	T	T:202 C:0	CDS	-	175/1485	59/494	missense_variant c.175G>A p.Val59Ile	Rv3011c	gatA	glutamyl-tRNA(GLN) amidotransferase subunit A
+Chromosome	3376685	snp	G	A	A:185 G:0	CDS	-	168/363	56/120	synonymous_variant c.168C>T p.Ala56Ala	Rv3017c	esxQ	ESAT-6 like protein EsxQ
+Chromosome	3379751	snp	A	C	C:58 A:0								
+Chromosome	3379757	snp	A	C	C:65 A:0								
+Chromosome	3379763	snp	G	A	A:74 G:0								
+Chromosome	3380982	snp	T	G	G:89 T:0	CDS	-	12/315	4/104	missense_variant c.12A>C p.Arg4Ser	Rv3022A	PE29	PE family protein PE29
+Chromosome	3383749	snp	C	T	T:178 C:0	CDS	-	140/1104	47/367	missense_variant c.140G>A p.Gly47Asp	Rv3024c	trmU	tRNA-specific 2-thiouridylase
+Chromosome	3401501	snp	G	A	A:191 G:0	CDS	-	418/864	140/287	missense_variant c.418C>T p.Arg140Cys	Rv3041c		ABC transporter ATP-binding protein
+Chromosome	3401871	snp	G	A	A:138 G:0	CDS	-	48/864	16/287	synonymous_variant c.48C>T p.Ala16Ala	Rv3041c		ABC transporter ATP-binding protein
+Chromosome	3404376	snp	G	C	C:152 G:0	CDS	-	546/1722	182/573	synonymous_variant c.546C>G p.Thr182Thr	Rv3043c	ctaD	cytochrome C oxidase cytochrome 1
+Chromosome	3415332	snp	G	A	A:131 G:0								
+Chromosome	3419560	snp	C	T	T:167 C:0	CDS	+	69/1479	23/492	synonymous_variant c.69C>T p.Asn23Asn	Rv3059	cyp136	cytochrome P450 Cyp136
+Chromosome	3420825	snp	G	A	A:212 G:0	CDS	+	1334/1479	445/492	missense_variant c.1334G>A p.Gly445Asp	Rv3059	cyp136	cytochrome P450 Cyp136
+Chromosome	3433011	snp	G	A	A:209 G:0	CDS	-	612/1644	204/547	synonymous_variant c.612C>T p.Asp204Asp	Rv3068c	pgmA	phosphoglucomutase PgmA
+Chromosome	3440542	snp	G	A	A:251 G:1	CDS	+	1002/1812	334/603	synonymous_variant c.1002G>A p.Gly334Gly	Rv3077		hydrolase
+Chromosome	3448608	snp	G	A	A:182 G:0	CDS	+	105/1488	35/495	synonymous_variant c.105G>A p.Leu35Leu	Rv3083		FAD-containing monooxygenase MymA
+Chromosome	3450725	snp	C	T	T:269 C:0	CDS	+	729/927	243/308	synonymous_variant c.729C>T p.Val243Val	Rv3084	lipR	acetyl-hydrolase LipR
+Chromosome	3454263	snp	G	C	C:161 G:0	CDS	+	1339/1419	447/472	missense_variant c.1339G>C p.Val447Leu	Rv3087		diacyglycerol O-acyltransferase
+Chromosome	3455686	snp	C	G	G:192 C:0	CDS	+	1347/1425	449/474	synonymous_variant c.1347C>G p.Leu449Leu	Rv3088	tgs4	diacyglycerol O-acyltransferase
+Chromosome	3457514	snp	C	G	G:196 C:1								
+Chromosome	3463451	snp	G	C	C:237 G:0	CDS	-	441/1131	147/376	missense_variant c.441C>G p.Phe147Leu	Rv3094c		hypothetical protein
+Chromosome	3464629	snp	G	A	A:161 G:0	CDS	+	83/1140	28/379	missense_variant c.83G>A p.Gly28Glu	Rv3096		hypothetical protein
+Chromosome	3466919	snp	G	C	C:198 G:0	CDS	-	173/1314	58/437	missense_variant c.173C>G p.Ala58Gly	Rv3097c	lipY	triacylglycerol lipase Lip
+Chromosome	3467465	snp	G	C	C:173 G:0	CDS	-	198/453	66/150	synonymous_variant c.198C>G p.Ala66Ala	Rv3098c		hypothetical protein
+Chromosome	3473996	ins	G	GA	GA:188 G:0								
+Chromosome	3475159	snp	G	A	A:214 G:0	CDS	+	1153/1371	385/456	missense_variant c.1153G>A p.Asp385Asn	Rv3106	fprA	NADPH-ferredoxin reductase FprA
+Chromosome	3478814	snp	A	G	G:205 A:0	CDS	+	36/396	12/131	synonymous_variant c.36A>G p.Arg12Arg	Rv3110	moaB1	pterin-4-alpha-carbinolamine dehydratase
+Chromosome	3480474	snp	A	G	G:206 A:0	CDS	+	401/669	134/222	missense_variant c.401A>G p.Glu134Gly	Rv3113		phosphatase
+Chromosome	3480789	snp	C	T	T:172 C:0	CDS	+	31/531	11/176	missense_variant c.31C>T p.Pro11Ser	Rv3114		hypothetical protein
+Chromosome	3498418	snp	G	A	A:156 G:0	CDS	-	848/1737	283/578	missense_variant c.848C>T p.Thr283Ile	Rv3132c	devS	two component sensor histidine kinase DevS
+Chromosome	3501666	complex	CGC	AGG	AGG:139 CGC:0	CDS	+	333/399	111/132	missense_variant c.333_335delCGCinsAGG p.Ala112Gly	Rv3135	PPE50	PPE family protein PPE50
+Chromosome	3505005	snp	C	A	A:149 C:0	CDS	+	811/1089	271/362	missense_variant c.811C>A p.Pro271Thr	Rv3138	pflA	pyruvate formate lyase activating protein PflA
+Chromosome	3509091	snp	C	G	G:159 C:0								
+Chromosome	3510120	snp	G	T	T:156 G:0	CDS	-	1198/1230	400/409	missense_variant c.1198C>A p.Gln400Lys	Rv3144c	PPE52	PPE family protein PPE52
+Chromosome	3521044	snp	G	A	A:136 G:0	CDS	+	538/636	180/211	missense_variant c.538G>A p.Ala180Thr	Rv3153	nuoI	NADH-quinone oxidoreductase subunit I
+Chromosome	3529067	snp	C	G	G:239 C:1	CDS	-	97/1773	33/590	missense_variant c.97G>C p.Gly33Arg	Rv3159c	PPE53	PPE family protein PPE53
+Chromosome	3530955	snp	G	C	C:187 G:0	CDS	-	184/1149	62/382	missense_variant c.184C>G p.Leu62Val	Rv3161c		dioxygenase
+Chromosome	3555699	snp	G	A	A:211 G:0	CDS	-	989/1266	330/421	missense_variant c.989C>T p.Ala330Val	Rv3190c		hypothetical protein
+Chromosome	3560645	snp	T	C	C:148 T:0	CDS	-	2528/2979	843/992	missense_variant c.2528A>G p.Gln843Arg	Rv3193c		transmembrane protein
+Chromosome	3566943	snp	G	A	A:175 G:0								
+Chromosome	3571834	snp	G	T	T:206 G:0	CDS	-	710/942	237/313	missense_variant c.710C>A p.Pro237Gln	Rv3199c	nudC	NADH pyrophosphatase
+Chromosome	3573636	snp	C	T	T:157 C:0	CDS	-	34/1068	12/355	missense_variant c.34G>A p.Asp12Asn	Rv3200c		transmembrane cation transporter
+Chromosome	3575106	snp	A	G	G:245 A:0	CDS	-	1931/3306	644/1101	missense_variant c.1931T>C p.Val644Ala	Rv3201c		ATP-dependent DNA helicase
+Chromosome	3577958	snp	G	A	A:213 G:0	CDS	-	2243/3168	748/1055	missense_variant c.2243C>T p.Ala748Val	Rv3202c		ATP-dependent DNA helicase
+Chromosome	3580636	del	CT	C	C:159 CT:0								
+Chromosome	3585610	snp	A	G	G:195 A:2	CDS	+	607/687	203/228	missense_variant c.607A>G p.Ile203Val	Rv3208		TetR family transcriptional regulator
+Chromosome	3590686	ins	G	GC	GC:103 G:0								
+Chromosome	3591211	snp	G	A	A:199 G:0	CDS	-	282/801	94/266	synonymous_variant c.282C>T p.Gly94Gly	Rv3213c		SOJ/ParA-like protein
+Chromosome	3596273	del	TCCG	T	T:149 TCCG:0	CDS	-	1261/1506	420/501	disruptive_inframe_deletion c.1259_1261delCGG p.Ala420del	Rv3220c		two component sensor kinase
+Chromosome	3605433	snp	C	A	A:180 C:0	CDS	+	708/993	236/330	missense_variant c.708C>A p.His236Gln	Rv3228		hypothetical protein
+Chromosome	3608514	snp	G	A	A:172 G:0	CDS	-	360/510	120/169	synonymous_variant c.360C>T p.Gly120Gly	Rv3231c		hypothetical protein
+Chromosome	3612665	snp	A	G	G:145 A:3	CDS	-	452/1158	151/385	missense_variant c.452T>C p.Val151Ala	Rv3236c		integral membrane transport protein
+Chromosome	3621423	snp	G	A	A:166 G:0								
+Chromosome	3624486	snp	C	T	T:222 C:0	CDS	-	425/1752	142/583	missense_variant c.425G>A p.Gly142Asp	Rv3244c	lpqB	lipoprotein LpqB
+Chromosome	3638093	snp	A	G	G:190 A:0	CDS	-	617/1398	206/465	missense_variant c.617T>C p.Leu206Ser	Rv3257c	pmmA	phosphomannomutase PmmA
+Chromosome	3644631	ins	T	TA	TA:167 T:1	CDS	+	1457/1662	486/553	frameshift_variant c.1456dupA p.Met486fs	Rv3263		DNA methylase
+Chromosome	3647041	snp	G	A	A:314 G:0	CDS	-	769/915	257/304	missense_variant c.769C>T p.Pro257Ser	Rv3266c	rmlD	dTDP-4-dehydrorhamnose reductase
+Chromosome	3658266	snp	G	C	C:253 G:0	CDS	-	373/525	125/174	missense_variant c.373C>G p.Arg125Gly	Rv3275c	purE	N5-carboxyaminoimidazole ribonucleotide mutase
+Chromosome	3664135	snp	G	A	A:129 G:0	CDS	+	447/534	149/177	synonymous_variant c.447G>A p.Arg149Arg	Rv3281	accE5	bifunctional protein acetyl-/propionyl-CoAcarboxylase subunit epsilon AccE
+Chromosome	3670040	snp	T	C	C:141 T:0	CDS	-	372/378	124/125	synonymous_variant c.372A>G p.Ala124Ala	Rv3289c		transmembrane protein
+Chromosome	3679949	snp	G	A	A:394 G:0	CDS	+	3175/4542	1059/1513	missense_variant c.3175G>A p.Glu1059Lys	Rv3296	lhr	ATP-dependent helicase
+Chromosome	3681548	snp	C	A	A:147 C:0	CDS	+	229/768	77/255	synonymous_variant c.229C>A p.Arg77Arg	Rv3297	nei	endonuclease VIII
+Chromosome	3685355	snp	G	A	A:199 G:0	CDS	-	609/2913	203/970	synonymous_variant c.609C>T p.Pro203Pro	Rv3299c	atsB	arylsulfatase AtsB
+Chromosome	3690016	snp	G	A	A:195 G:0	CDS	-	923/1482	308/493	missense_variant c.923C>T p.Ser308Leu	Rv3303c	lpdA	NAD(P)H quinone reductase LpdA
+Chromosome	3693681	snp	C	A	A:187 C:0	CDS	-	309/1185	103/394	synonymous_variant c.309G>T p.Ala103Ala	Rv3306c	amiB1	amidase AmiB
+Chromosome	3696181	snp	G	A	A:166 G:0	CDS	+	1318/1605	440/534	missense_variant c.1318G>A p.Gly440Ser	Rv3308	pmmB	phosphomannomutase PmmB
+Chromosome	3697708	snp	G	A	A:175 G:2	CDS	+	511/900	171/299	missense_variant c.511G>A p.Ala171Thr	Rv3310	sapM	acid phosphatase
+Chromosome	3704686	snp	T	C	C:170 T:0	CDS	+	250/435	84/144	missense_variant c.250T>C p.Trp84Arg	Rv3317	sdhD	succinate dehydrogenase hydrophobic membrane anchor subunit
+Chromosome	3713652	snp	C	T	T:223 C:0	CDS	-	681/939	227/312	synonymous_variant c.681G>A p.Gly227Gly	Rv3328c	sigJ	ECF RNA polymerase sigma factor SigJ
+Chromosome	3716031	snp	C	T	T:262 C:0	CDS	+	255/1218	85/405	synonymous_variant c.255C>T p.Ser85Ser	Rv3330	dacB1	penicillin-binding protein DacB
+Chromosome	3732122	snp	A	G	G:81 A:4	CDS	-	4814/7572	1605/2523	missense_variant c.4814T>C p.Val1605Ala	Rv3343c	PPE54	PPE family protein PPE54
+Chromosome	3733503	snp	C	A	A:168 C:0	CDS	-	3433/7572	1145/2523	missense_variant c.3433G>T p.Val1145Phe	Rv3343c	PPE54	PPE family protein PPE54
+Chromosome	3733684	snp	G	A	A:165 G:0	CDS	-	3252/7572	1084/2523	synonymous_variant c.3252C>T p.Pro1084Pro	Rv3343c	PPE54	PPE family protein PPE54
+Chromosome	3734121	snp	T	C	C:149 T:0	CDS	-	2815/7572	939/2523	missense_variant c.2815A>G p.Asn939Asp	Rv3343c	PPE54	PPE family protein PPE54
+Chromosome	3737371	snp	G	T	T:503 G:2	CDS	-	630/1017	210/338	missense_variant c.630C>A p.Asn210Lys	Rv3344c	PE_PGRS49	PE-PGRS family protein PE_PGRS49
+Chromosome	3738415	complex	CTGGC	GTGGG	GTGGG:267 CTGGC:0	CDS	-	4360/4617	1452/1538	missense_variant c.4356_4360delGCCAGinsCCCAC p.Gly1454Arg	Rv3345c	PE_PGRS50	PE-PGRS family protein PE_PGRS50
+Chromosome	3738516	ins	C	CTGCCGCCGCTGCCGCCGT	CTGCCGCCGCTGCCGCCGT:42 C:0	CDS	-	4258/4617	1420/1538	conservative_inframe_insertion c.4241_4258dupACGGCGGCAGCGGCGGCA p.Gly1419_Ser1420insAsnGlyGlySerGlyGly	Rv3345c	PE_PGRS50	PE-PGRS family protein PE_PGRS50
+Chromosome	3738689	complex	CCCCCC	GGCGCT	GGCGCT:245 CCCCCC:0	CDS	-	4086/4617	1361/1538	missense_variant c.4081_4086delGGGGGGinsAGCGCC p.GlyGly1361SerAla	Rv3345c	PE_PGRS50	PE-PGRS family protein PE_PGRS50
+Chromosome	3739236	complex	CCC	GCG	GCG:294 CCC:0	CDS	-	3539/4617	1179/1538	missense_variant c.3537_3539delGGGinsCGC p.Gly1180Ala	Rv3345c	PE_PGRS50	PE-PGRS family protein PE_PGRS50
+Chromosome	3739358	complex	CTG	GTT	GTT:310 CTG:1	CDS	-	3417/4617	1139/1538	missense_variant c.3415_3417delCAGinsAAC p.Gln1139Asn	Rv3345c	PE_PGRS50	PE-PGRS family protein PE_PGRS50
+Chromosome	3739974	del	GCGTTGCCGC	G	G:238 GCGTTGCCGC:0	CDS	-	2800/4617	931/1538	disruptive_inframe_deletion c.2792_2800delGCGGCAACG p.Gly931_Asn933del	Rv3345c	PE_PGRS50	PE-PGRS family protein PE_PGRS50
+Chromosome	3741267	del	GCCTTGCCGCCGTCACCGC	G	G:168 GCCTTGCCGCCGTCACCGC:0	CDS	-	1507/4617	497/1538	disruptive_inframe_deletion c.1490_1507delGCGGTGACGGCGGCAAGG p.Gly497_Lys502del	Rv3345c	PE_PGRS50	PE-PGRS family protein PE_PGRS50
+Chromosome	3743549	snp	G	A	A:76 G:2	repeat_region	+			intergenic_region n.3743549G>A 			
+Chromosome	3745816	snp	T	C	C:172 T:1	CDS	-	7369/9474	2457/3157	missense_variant c.7369A>G p.Asn2457Asp	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3746845	snp	C	T	T:235 C:7	CDS	-	6340/9474	2114/3157	missense_variant c.6340G>A p.Val2114Ile	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3747998	snp	C	T	T:143 C:0	CDS	-	5187/9474	1729/3157	synonymous_variant c.5187G>A p.Pro1729Pro	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3750177	complex	TC	AA	AA:79 TC:0	CDS	-	3008/9474	1003/3157	missense_variant c.3007_3008delGAinsTT p.Asp1003Phe	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3750185	snp	G	C	C:71 G:1	CDS	-	3000/9474	1000/3157	synonymous_variant c.3000C>G p.Ser1000Ser	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3750205	complex	TGACGG	CGACAT	CGACAT:25 TGACGG:0	CDS	-	2980/9474	992/3157	missense_variant c.2975_2980delCCGTCAinsATGTCG p.ThrValAsn992AsnValAsp	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3750407	snp	C	G	G:226 C:0	CDS	-	2778/9474	926/3157	synonymous_variant c.2778G>C p.Gly926Gly	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3750417	complex	TAGCC	AAGCT	AAGCT:211 TAGCC:0	CDS	-	2768/9474	922/3157	missense_variant c.2764_2768delGGCTAinsAGCTT p.GlyTyr922SerPhe	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3750805	complex	CGTTCCCC	AGTCCCCG	AGTCCCCG:166 CGTTCCCC:0	CDS	-	2380/9474	791/3157	missense_variant c.2373_2380delGGGGAACGinsCGGGGACT p.AsnVal793AspPhe	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3750853	snp	G	A	A:155 G:0	CDS	-	2332/9474	778/3157	synonymous_variant c.2332C>T p.Leu778Leu	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3751199	snp	C	T	T:167 C:1	CDS	-	1986/9474	662/3157	synonymous_variant c.1986G>A p.Pro662Pro	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3753116	snp	C	T	T:85 C:5	CDS	-	69/9474	23/3157	synonymous_variant c.69G>A p.Pro23Pro	Rv3347c	PPE55	PPE family protein PPE55
+Chromosome	3757052	snp	T	C	C:226 T:8	CDS	-	10051/11151	3351/3716	missense_variant c.10051A>G p.Thr3351Ala	Rv3350c	PPE56	PPE family protein PPE56
+Chromosome	3771628	snp	C	A	A:221 C:0	CDS	+	285/1191	95/396	synonymous_variant c.285C>A p.Ile95Ile	Rv3359		oxidoreductase
+Chromosome	3772616	snp	A	G	G:173 A:1								
+Chromosome	3773573	snp	T	C	C:172 T:0								
+Chromosome	3779671	ins	C	CGGCAACGGT	CGGCAACGGT:103 C:7	CDS	+	1133/1767	378/588	disruptive_inframe_insertion c.1124_1132dupGCAACGGTG p.Gly375_Gly377dup	Rv3367	PE_PGRS51	PE-PGRS family protein PE_PGRS51
+Chromosome	3780542	snp	C	T	T:199 C:0	CDS	-	438/645	146/214	synonymous_variant c.438G>A p.Leu146Leu	Rv3368c		oxidoreductase
+Chromosome	3784011	snp	C	T	T:392 C:0	CDS	-	730/3240	244/1079	missense_variant c.730G>A p.Ala244Thr	Rv3370c	dnaE2	error-prone DNA polymerase
+Chromosome	3785946	snp	G	A	A:188 G:0	CDS	+	1015/1341	339/446	missense_variant c.1015G>A p.Gly339Arg	Rv3371		diacyglycerol O-acyltransferase
+Chromosome	3786033	snp	G	A	A:220 G:0	CDS	+	1102/1341	368/446	missense_variant c.1102G>A p.Val368Ile	Rv3371		diacyglycerol O-acyltransferase
+Chromosome	3788365	snp	G	T	T:247 G:0	CDS	+	640/642	214/213	stop_gained&splice_region_variant c.640G>T p.Gly214*	Rv3373	echA18	enoyl-CoA hydratase
+Chromosome	3791320	snp	G	C	C:209 G:1	CDS	-	1034/1506	345/501	missense_variant c.1034C>G p.Ala345Gly	Rv3377c		type B diterpene cyclase
+Chromosome	3792887	del	TA	T	T:179 TA:0	CDS	-	361/891	121/296	frameshift_variant c.361delT p.Tyr121fs	Rv3378c		diterpene synthase
+Chromosome	3798665	snp	C	T	T:183 C:0								
+Chromosome	3802202	snp	G	T	T:278 G:6	CDS	+	550/2196	184/731	missense_variant c.550G>T p.Gly184Trp	Rv3388	PE_PGRS52	PE-PGRS family protein PE_PGRS52
+Chromosome	3802642	snp	C	T	T:178 C:0	CDS	+	990/2196	330/731	synonymous_variant c.990C>T p.Thr330Thr	Rv3388	PE_PGRS52	PE-PGRS family protein PE_PGRS52
+Chromosome	3808103	snp	C	T	T:217 C:0	CDS	-	335/864	112/287	missense_variant c.335G>A p.Ser112Asn	Rv3392c	cmaA1	cyclopropane mycolic acid synthase CmaA
+Chromosome	3811629	snp	A	G	G:208 A:0	CDS	-	8/615	3/204	missense_variant c.8T>C p.Val3Ala	Rv3395c		hypothetical protein
+Chromosome	3813473	snp	G	A	A:190 G:0	CDS	-	606/1578	202/525	synonymous_variant c.606C>T p.Leu202Leu	Rv3396c	guaA	GMP synthase
+Chromosome	3815477	snp	T	G	G:212 T:0	CDS	-	630/1080	210/359	synonymous_variant c.630A>C p.Ala210Ala	Rv3398c	idsA1	multifunctional dimethylallyltransferase/geranyltranstransferase/farnesylt ranstransferase
+Chromosome	3819843	snp	A	C	C:207 A:1	CDS	+	1802/2361	601/786	missense_variant c.1802A>C p.Gln601Pro	Rv3401		glycosyl hydrolase
+Chromosome	3823876	snp	G	A	A:206 G:1								
+Chromosome	3830695	snp	G	A	A:168 G:1	CDS	-	825/1590	275/529	synonymous_variant c.825C>T p.Ala275Ala	Rv3411c	guaB2	inosine-5'-monophosphate dehydrogenase
+Chromosome	3842620	snp	A	G	G:184 A:12	CDS	+	382/531	128/176	missense_variant c.382A>G p.Thr128Ala	Rv3425	PPE57	PPE family protein PPE57
+Chromosome	3842625	snp	A	G	G:178 A:11	CDS	+	387/531	129/176	synonymous_variant c.387A>G p.Pro129Pro	Rv3425	PPE57	PPE family protein PPE57
+Chromosome	3843407	del	CG	C	C:123 CG:0	CDS	+	377/699	126/232	frameshift_variant c.377delG p.Gly126fs	Rv3426	PPE58	PPE family protein PPE58
+Chromosome	3844756	del	GC	G	G:147 GC:0	mobile_element	-	1214/1233	405/410	frameshift_variant c.1214delG p.Gly405fs			
+Chromosome	3845328	snp	C	T	T:237 C:1	mobile_element	-	643/1233	215/410	missense_variant c.643G>A p.Val215Met			
+Chromosome	3845695	snp	T	C	C:157 T:0	mobile_element	-	276/1233	92/410	synonymous_variant c.276A>G p.Arg92Arg			
+Chromosome	3847215	snp	T	C	C:94 T:0	CDS	+	51/537	17/178	synonymous_variant c.51T>C p.Gly17Gly	Rv3429	PPE59	PPE family protein PPE59
+Chromosome	3847221	snp	T	C	C:109 T:0	CDS	+	57/537	19/178	synonymous_variant c.57T>C p.Gly19Gly	Rv3429	PPE59	PPE family protein PPE59
+Chromosome	3847685	snp	G	A	A:163 G:1	CDS	+	521/537	174/178	missense_variant c.521G>A p.Gly174Glu	Rv3429	PPE59	PPE family protein PPE59
+Chromosome	3848101	snp	G	T	T:150 G:0	CDS	-	705/1164	235/387	missense_variant c.705C>A p.His235Gln	Rv3430c		transposase
+Chromosome	3851888	snp	C	T	T:303 C:0	CDS	-	1326/1422	442/473	synonymous_variant c.1326G>A p.Ala442Ala	Rv3433c		bifunctional ADP-dependent (S)-NAD(P)H-hydrate dehydratase/NAD(P)H-hydrate epimerase
+Chromosome	3861821	snp	G	A	A:160 G:0	CDS	-	130/456	44/151	missense_variant c.130C>T p.Pro44Ser	Rv3442c	rpsI	30S ribosomal protein S9
+Chromosome	3862472	del	GA	G	G:136 GA:0								
+Chromosome	3871246	snp	C	T	T:328 C:0	CDS	-	1251/1413	417/470	synonymous_variant c.1251G>A p.Gly417Gly	Rv3450c	eccB4	ESX-4 secretion system protein EccB4
+Chromosome	3874726	snp	C	A	A:114 C:0								
+Chromosome	3893480	snp	A	G	G:163 A:0								
+Chromosome	3895055	snp	A	G	G:215 A:3	CDS	+	630/1182	210/393	synonymous_variant c.630A>G p.Gln210Gln	Rv3478	PPE60	PE family protein PPE60
+Chromosome	3895727	snp	A	C	C:187 A:0								
+Chromosome	3898869	snp	A	C	C:124 A:0	CDS	+	3050/3066	1017/1021	missense_variant c.3050A>C p.Asn1017Thr	Rv3479		transmembrane protein
+Chromosome	3905330	snp	T	G	G:171 T:0	CDS	-	237/945	79/314	synonymous_variant c.237A>C p.Pro79Pro	Rv3485c		short-chain type dehydrogenase/reductase
+Chromosome	3909235	snp	C	G	G:173 C:0	CDS	+	1000/1503	334/500	missense_variant c.1000C>G p.Leu334Val	Rv3490	otsA	trehalose-phosphate synthase
+Chromosome	3922836	snp	C	T	T:133 C:0	CDS	+	366/1203	122/400	synonymous_variant c.366C>T p.Asp122Asp	Rv3504	fadE26	acyl-CoA dehydrogenase FadE26
+Chromosome	3927793	snp	C	A	A:372 C:0	CDS	+	1225/4146	409/1381	missense_variant c.1225C>A p.Pro409Thr	Rv3507	PE_PGRS53	PE-PGRS family protein PE_PGRS53
+Chromosome	3928207	del	CCCGGCGGGGCCGGCGGGG	C	C:40 CCCGGCGGGGCCGGCGGGG:0	CDS	+	1661/4146	554/1381	disruptive_inframe_deletion c.1661_1678delGCGGGGCCGGCGGGGCCG p.Gly554_Ala559del	Rv3507	PE_PGRS53	PE-PGRS family protein PE_PGRS53
+Chromosome	3928892	snp	G	A	A:411 G:0	CDS	+	2324/4146	775/1381	missense_variant c.2324G>A p.Gly775Asp	Rv3507	PE_PGRS53	PE-PGRS family protein PE_PGRS53
+Chromosome	3930526	snp	T	G	G:214 T:0	CDS	+	3958/4146	1320/1381	missense_variant c.3958T>G p.Trp1320Gly	Rv3507	PE_PGRS53	PE-PGRS family protein PE_PGRS53
+Chromosome	3930532	snp	A	G	G:212 A:0	CDS	+	3964/4146	1322/1381	missense_variant c.3964A>G p.Ser1322Gly	Rv3507	PE_PGRS53	PE-PGRS family protein PE_PGRS53
+Chromosome	3932705	del	TGGTGCTGGC	T	T:121 TGGTGCTGGC:0	CDS	+	1706/5706	569/1901	disruptive_inframe_deletion c.1706_1714delCTGGCGGTG p.Ala569_Gly571del	Rv3508	PE_PGRS54	PE-PGRS family protein PE_PGRS54
+Chromosome	3932779	snp	A	C	C:95 A:0	CDS	+	1775/5706	592/1901	missense_variant c.1775A>C p.Asp592Ala	Rv3508	PE_PGRS54	PE-PGRS family protein PE_PGRS54
+Chromosome	3932843	snp	T	C	C:40 T:0	CDS	+	1839/5706	613/1901	synonymous_variant c.1839T>C p.Ala613Ala	Rv3508	PE_PGRS54	PE-PGRS family protein PE_PGRS54
+Chromosome	3933545	snp	T	C	C:83 T:0	CDS	+	2541/5706	847/1901	synonymous_variant c.2541T>C p.Gly847Gly	Rv3508	PE_PGRS54	PE-PGRS family protein PE_PGRS54
+Chromosome	3934699	snp	G	A	A:96 G:2	CDS	+	3695/5706	1232/1901	missense_variant c.3695G>A p.Ser1232Asn	Rv3508	PE_PGRS54	PE-PGRS family protein PE_PGRS54
+Chromosome	3940909	snp	C	T	T:264 C:2	CDS	+	1293/2145	431/714	synonymous_variant c.1293C>T p.Tyr431Tyr	Rv3511	PE_PGRS55	PE-PGRS family protein PE_PGRS55
+Chromosome	3941424	snp	G	A	A:575 G:1	CDS	+	1808/2145	603/714	missense_variant c.1808G>A p.Gly603Asp	Rv3511	PE_PGRS55	PE-PGRS family protein PE_PGRS55
+Chromosome	3941497	snp	C	G	G:127 C:0	CDS	+	1881/2145	627/714	synonymous_variant c.1881C>G p.Gly627Gly	Rv3511	PE_PGRS55	PE-PGRS family protein PE_PGRS55
+Chromosome	3944282	snp	G	C	C:410 G:0	CDS	+	471/1152	157/383	synonymous_variant c.471G>C p.Gly157Gly	Rv3512	PE_PGRS56	PE-PGRS family protein PE_PGRS56
+Chromosome	3944490	snp	C	A	A:204 C:0	CDS	+	679/1152	227/383	missense_variant c.679C>A p.Pro227Thr	Rv3512	PE_PGRS56	PE-PGRS family protein PE_PGRS56
+Chromosome	3944514	snp	A	G	G:230 A:0	CDS	+	703/1152	235/383	missense_variant c.703A>G p.Asn235Asp	Rv3512	PE_PGRS56	PE-PGRS family protein PE_PGRS56
+Chromosome	3949000	mnp	GG	CA	CA:29 GG:0	CDS	+	3207/4470	1069/1489	missense_variant c.3207_3208delGGinsCA p.Ala1070Thr	Rv3514	PE_PGRS57	PE-PGRS family protein PE_PGRS57
+Chromosome	3966059	snp	G	C	C:181 G:0	CDS	-	980/1155	327/384	missense_variant c.980C>G p.Thr327Arg	Rv3529c		hypothetical protein
+Chromosome	3984321	snp	A	G	G:147 A:0	CDS	-	1125/1302	375/433	synonymous_variant c.1125T>C p.His375His	Rv3545c	cyp125	steroid C26-monooxygenase
+Chromosome	3988415	snp	C	T	T:147 C:0	CDS	-	684/780	228/259	synonymous_variant c.684G>A p.Ala228Ala	Rv3549c		short-chain type dehydrogenase/reductase
+Chromosome	3989914	snp	T	G	G:261 T:1	CDS	+	19/879	7/292	missense_variant c.19T>G p.Ser7Ala	Rv3551		CoA-transferase subunit alpha
+Chromosome	3994898	snp	G	A	A:149 G:0	CDS	-	802/870	268/289	missense_variant c.802C>T p.Arg268Trp	Rv3555c		hypothetical protein
+Chromosome	3995342	snp	G	A	A:225 G:0	CDS	-	358/870	120/289	missense_variant c.358C>T p.Arg120Cys	Rv3555c		hypothetical protein
+Chromosome	4004036	snp	C	T	T:195 C:0	CDS	+	876/1134	292/377	synonymous_variant c.876C>T p.Thr292Thr	Rv3562	fadE31	acyl-CoA dehydrogenase FadE31
+Chromosome	4005114	snp	C	G	G:304 C:1	CDS	+	824/960	275/319	missense_variant c.824C>G p.Ser275Trp	Rv3563	fadE32	acyl-CoA dehydrogenase FadE32
+Chromosome	4006527	snp	G	A	A:165 G:1	CDS	+	328/1167	110/388	missense_variant c.328G>A p.Ala110Thr	Rv3565	aspB	aspartate aminotransferase AspB
+Chromosome	4007564	snp	C	T	T:170 C:0	CDS	-	619/852	207/283	missense_variant c.619G>A p.Gly207Arg	Rv3566c	nat	arylamine N-acetyltransferase
+Chromosome	4008747	snp	G	A	A:156 G:0	CDS	-	536/564	179/187	missense_variant c.536C>T p.Thr179Ile	Rv3567c	hsaB	flavin-dependent monooxygenase reductase subunit HsaB
+Chromosome	4008835	snp	G	A	A:184 G:0	CDS	-	448/564	150/187	synonymous_variant c.448C>T p.Leu150Leu	Rv3567c	hsaB	flavin-dependent monooxygenase reductase subunit HsaB
+Chromosome	4012219	snp	C	T	T:189 C:0	CDS	-	52/1185	18/394	missense_variant c.52G>A p.Asp18Asn	Rv3570c	hsaA	flavin-dependent monooxygenase oxygenase subunit HsaA
+Chromosome	4020812	snp	C	T	T:192 C:0	CDS	+	671/1242	224/413	missense_variant c.671C>T p.Ala224Val	Rv3578	arsB2	arsenic transport integral membrane protein ArsB
+Chromosome	4028752	snp	G	A	A:212 G:0	CDS	+	862/1077	288/358	missense_variant c.862G>A p.Ala288Thr	Rv3586		DNA integrity scanning protein DisA
+Chromosome	4035305	snp	T	C	C:166 T:1	CDS	+	954/1359	318/452	synonymous_variant c.954T>C p.Arg318Arg	Rv3593	lpqF	lipoprotein LpqF
+Chromosome	4035338	snp	C	T	T:191 C:1	CDS	+	987/1359	329/452	synonymous_variant c.987C>T p.Pro329Pro	Rv3593	lpqF	lipoprotein LpqF
+Chromosome	4037185	complex	TTT	GTG	GTG:173 TTT:0	CDS	-	866/1320	288/439	missense_variant c.864_866delAAAinsCAC p.Asn289Thr	Rv3595c	PE_PGRS59	PE-PGRS family protein PE_PGRS59
+Chromosome	4037449	snp	G	A	A:321 G:3	CDS	-	602/1320	201/439	missense_variant c.602C>T p.Pro201Leu	Rv3595c	PE_PGRS59	PE-PGRS family protein PE_PGRS59
+Chromosome	4049837	snp	G	A	A:167 G:1	CDS	-	144/843	48/280	synonymous_variant c.144C>T p.Val48Val	Rv3608c	folP1	dihydropteroate synthase
+Chromosome	4051823	snp	T	C	C:165 T:0	CDS	-	1061/2283	354/760	missense_variant c.1061A>G p.Asp354Gly	Rv3610c	ftsH	zinc metalloprotease FtsH
+Chromosome	4054637	snp	G	A	A:177 G:0	CDS	-	60/555	20/184	synonymous_variant c.60C>T p.Gly20Gly	Rv3614c	espD	ESX-1 secretion-associated protein EspD
+Chromosome	4055993	snp	G	A	A:176 G:1	CDS	-	383/1179	128/392	missense_variant c.383C>T p.Ala128Val	Rv3616c	espA	ESX-1 secretion-associated protein EspA
+Chromosome	4056416	snp	A	C	C:203 A:0								
+Chromosome	4061113	snp	T	G	G:242 T:0	CDS	-	777/1242	259/413	synonymous_variant c.777A>C p.Ala259Ala	Rv3621c	PPE65	PPE family protein PPE65
+Chromosome	4067152	snp	A	G	G:193 A:0	CDS	-	134/1386	45/461	missense_variant c.134T>C p.Val45Ala	Rv3627c		hypothetical protein
+Chromosome	4069743	snp	C	T	T:187 C:0	CDS	+	569/1296	190/431	missense_variant c.569C>T p.Thr190Met	Rv3630		integral membrane protein
+Chromosome	4072313	snp	T	G	G:115 T:1	CDS	+	523/876	175/291	missense_variant c.523T>G p.Ser175Ala	Rv3633		hypothetical protein
+Chromosome	4078863	snp	T	C	C:206 T:0	mobile_element	-	887/1230	296/409	missense_variant c.887A>G p.Glu296Gly			
+Chromosome	4089058	snp	C	T	T:291 C:0	CDS	+	278/2316	93/771	missense_variant c.278C>T p.Pro93Leu	Rv3649		helicase
+Chromosome	4094053	del	CG	C	C:353 CG:0	CDS	+	121/588	41/195	frameshift_variant c.121delG p.Ala41fs	Rv3653	PE_PGRS61	PE-PGRS family-related protein PE_PGRS61
+Chromosome	4095001	del	CA	C	C:254 CA:0	CDS	-	299/378	100/125	frameshift_variant c.299delT p.Leu100fs	Rv3655c		hypothetical protein
+Chromosome	4095295	snp	C	T	T:211 C:1	CDS	-	6/378	2/125	synonymous_variant c.6G>A p.Glu2Glu	Rv3655c		hypothetical protein
+Chromosome	4097246	ins	T	TC	TC:181 T:0	CDS	-	748/1059	250/352	frameshift_variant c.748_749insG p.Asn250fs	Rv3659c		conjugal transfer protein
+Chromosome	4099481	snp	G	A	A:153 G:0								
+Chromosome	4105757	snp	T	C	C:168 T:0	CDS	-	1328/1626	443/541	missense_variant c.1328A>G p.Gln443Arg	Rv3666c	dppA	dipeptide ABC transporter substrate-binding lipoprotein DppA
+Chromosome	4107074	snp	C	T	T:187 C:0	CDS	-	11/1626	4/541	missense_variant c.11G>A p.Arg4Gln	Rv3666c	dppA	dipeptide ABC transporter substrate-binding lipoprotein DppA
+Chromosome	4112429	snp	C	T	T:168 C:1	CDS	-	1087/1194	363/397	missense_variant c.1087G>A p.Val363Ile	Rv3671c		serine protease
+Chromosome	4116682	snp	C	T	T:207 C:0	CDS	+	205/675	69/224	synonymous_variant c.205C>T p.Leu69Leu	Rv3676	crp	cAMP receptor protein
+Chromosome	4116773	snp	T	C	C:204 T:2	CDS	+	296/675	99/224	missense_variant c.296T>C p.Val99Ala	Rv3676	crp	cAMP receptor protein
+Chromosome	4117161	snp	A	C	C:256 A:0								
+Chromosome	4119246	snp	C	T	T:199 C:0	CDS	+	471/1023	157/340	synonymous_variant c.471C>T p.Asp157Asp	Rv3679		anion transporter ATPase
+Chromosome	4121099	ins	T	TA	TA:235 T:0								
+Chromosome	4121675	snp	T	C	C:172 T:0								
+Chromosome	4130711	snp	C	G	G:171 C:0	CDS	+	355/1356	119/451	missense_variant c.355C>G p.Leu119Val	Rv3689		transmembrane protein
+Chromosome	4138377	snp	G	A	A:176 G:1	CDS	-	1379/1554	460/517	missense_variant c.1379C>T p.Ala460Val	Rv3696c	glpK	glycerol kinase
+Chromosome	4140319	snp	G	A	A:203 G:0	CDS	-	145/225	49/74	missense_variant c.145C>T p.Arg49Cys	Rv3697A	vapB48	antitoxin VapB48
+Chromosome	4145737	snp	G	A	A:193 G:0	CDS	-	1155/1278	385/425	synonymous_variant c.1155C>T p.Tyr385Tyr	Rv3703c	etgB	iron(II)-dependent oxidoreductase EgtB
+Chromosome	4149144	snp	G	T	T:148 G:0	CDS	-	337/390	113/129	missense_variant c.337C>A p.Pro113Thr	Rv3705A		hypothetical protein
+Chromosome	4151558	snp	G	A	A:188 G:0	CDS	-	660/1038	220/345	synonymous_variant c.660C>T p.Gly220Gly	Rv3708c	asd	aspartate-semialdehyde dehydrogenase
+Chromosome	4151855	snp	G	A	A:168 G:0	CDS	-	363/1038	121/345	synonymous_variant c.363C>T p.Pro121Pro	Rv3708c	asd	aspartate-semialdehyde dehydrogenase
+Chromosome	4151996	snp	C	T	T:196 C:0	CDS	-	222/1038	74/345	synonymous_variant c.222G>A p.Ser74Ser	Rv3708c	asd	aspartate-semialdehyde dehydrogenase
+Chromosome	4153422	snp	C	A	A:193 C:0	CDS	-	62/1266	21/421	missense_variant c.62G>T p.Arg21Leu	Rv3709c	ask	aspartokinase
+Chromosome	4156239	snp	G	A	A:211 G:0	CDS	-	491/990	164/329	missense_variant c.491C>T p.Ala164Val	Rv3711c	dnaQ	DNA polymerase III subunit epsilon
+Chromosome	4156503	snp	T	C	C:192 T:1	CDS	-	227/990	76/329	missense_variant c.227A>G p.Asp76Gly	Rv3711c	dnaQ	DNA polymerase III subunit epsilon
+Chromosome	4158361	snp	G	A	A:220 G:0	CDS	+	135/696	45/231	synonymous_variant c.135G>A p.Pro45Pro	Rv3713	cobQ2	cobyric acid synthase CobQ
+Chromosome	4159195	snp	C	T	T:177 C:0	CDS	-	627/891	209/296	synonymous_variant c.627G>A p.Pro209Pro	Rv3714c		hypothetical protein
+Chromosome	4168445	del	GCGCGGACGGGAA	G	G:81 GCGCGGACGGGAA:1								
+Chromosome	4179089	snp	T	C	C:145 T:0	CDS	+	805/2331	269/776	missense_variant c.805T>C p.Ser269Pro	Rv3729		transferase
+Chromosome	4190285	snp	C	T	T:181 C:0	CDS	-	233/234	78/77	stop_gained&splice_region_variant c.233G>A p.Trp78*	Rv3739c	PPE67	PPE family protein PPE67
+Chromosome	4190532	snp	C	A	A:148 C:0								
+Chromosome	4197137	ins	G	GC	GC:175 G:0								
+Chromosome	4197189	snp	G	A	A:215 G:0								
+Chromosome	4198611	del	CG	C	C:189 CG:0								
+Chromosome	4200220	snp	G	A	A:214 G:0	CDS	-	2/501	1/166	missense_variant c.2C>T p.Thr1Met	Rv3753c		hypothetical protein
+Chromosome	4202383	snp	C	A	A:127 C:0	CDS	-	231/720	77/239	synonymous_variant c.231G>T p.Val77Val	Rv3756c	proZ	glycine betaine/carnitine/choline/L-proline ABC transporter permease ProZ
+Chromosome	4205120	snp	G	A	A:167 G:1	CDS	-	254/948	85/315	missense_variant c.254C>T p.Pro85Leu	Rv3759c	proX	glycine betaine/carnitine/choline/L-proline ABC transporter substrate-binding lipoprotein ProX
+Chromosome	4210876	snp	C	T	T:237 C:0	CDS	-	134/1428	45/475	missense_variant c.134G>A p.Arg45His	Rv3764c	tcrY	two component sensor kinase TcrY
+Chromosome	4214747	snp	C	T	T:188 C:0	CDS	+	133/273	45/90	missense_variant c.133C>T p.His45Tyr	Rv3769		hypothetical protein
+Chromosome	4215484	snp	C	G	G:214 C:0	CDS	-	292/576	98/191	missense_variant c.292G>C p.Ala98Pro	Rv3770c		hypothetical protein
+Chromosome	4216255	snp	G	C	C:177 G:0								
+Chromosome	4217557	snp	G	A	A:137 G:0	CDS	+	424/1062	142/353	missense_variant c.424G>A p.Ala142Thr	Rv3772	hisC2	histidinol-phosphate aminotransferase
+Chromosome	4223172	snp	C	T	T:92 C:0	CDS	+	479/987	160/328	missense_variant c.479C>T p.Ala160Val	Rv3777		oxidoreductase
+Chromosome	4232327	snp	G	A	A:228 G:0	CDS	+	1008/1074	336/357	synonymous_variant c.1008G>A p.Arg336Arg	Rv3785		hypothetical protein
+Chromosome	4238963	snp	C	T	T:179 C:2	CDS	+	1032/1932	344/643	synonymous_variant c.1032C>T p.His344His	Rv3792	aftA	arabinofuranosyltransferase
+Chromosome	4239274	snp	C	G	G:228 C:0	CDS	+	1343/1932	448/643	missense_variant c.1343C>G p.Pro448Arg	Rv3792	aftA	arabinofuranosyltransferase
+Chromosome	4240671	snp	T	C	C:190 T:0	CDS	+	809/3285	270/1094	missense_variant c.809T>C p.Ile270Thr	Rv3793	embC	arabinosyltransferase C
+Chromosome	4247429	snp	A	G	G:200 A:0	CDS	+	916/3297	306/1098	missense_variant c.916A>G p.Met306Val	Rv3795	embB	arabinosyltransferase B
+Chromosome	4247646	snp	C	A	A:221 C:1	CDS	+	1133/3297	378/1098	missense_variant c.1133C>A p.Ala378Glu	Rv3795	embB	arabinosyltransferase B
+Chromosome	4251297	snp	C	G	G:174 C:0	CDS	+	213/1782	71/593	synonymous_variant c.213C>G p.Gly71Gly	Rv3797	fadE35	acyl-CoA dehydrogenase FadE35
+Chromosome	4254290	snp	T	G	G:75 T:0	CDS	+	1298/1335	433/444	missense_variant c.1298T>G p.Leu433Arg	Rv3798		insertion sequence element IS1557 transposase
+Chromosome	4254478	snp	G	A	A:217 G:0	CDS	-	1471/1569	491/522	missense_variant c.1471C>T p.His491Tyr	Rv3799c	accD4	propionyl-CoA carboxylase subunit beta AccD
+Chromosome	4261499	snp	A	G	G:156 A:0	CDS	-	1568/1914	523/637	missense_variant c.1568T>C p.Val523Ala	Rv3801c	fadD32	long-chain-fatty-acid--AMP ligase FadD32
+Chromosome	4263279	snp	G	A	A:192 G:2								
+Chromosome	4269387	snp	G	T	T:203 G:0	CDS	-	447/909	149/302	missense_variant c.447C>A p.Asp149Glu	Rv3806c	ubiA	decaprenyl-phosphate phosphoribosyltransferase
+Chromosome	4269606	snp	G	A	A:174 G:0	CDS	-	228/909	76/302	synonymous_variant c.228C>T p.Arg76Arg	Rv3806c	ubiA	decaprenyl-phosphate phosphoribosyltransferase
+Chromosome	4269671	snp	C	G	G:161 C:0	CDS	-	163/909	55/302	missense_variant c.163G>C p.Val55Leu	Rv3806c	ubiA	decaprenyl-phosphate phosphoribosyltransferase
+Chromosome	4272945	snp	G	A	A:147 G:0	CDS	-	531/1200	177/399	synonymous_variant c.531C>T p.Asn177Asn	Rv3809c	glf	UDP-galactopyranose mutase
+Chromosome	4285955	snp	G	A	A:235 G:1								
+Chromosome	4287164	snp	G	A	A:205 G:0	CDS	+	444/1215	148/404	synonymous_variant c.444G>A p.Gly148Gly	Rv3822		hypothetical protein
+Chromosome	4287361	snp	T	C	C:140 T:0	CDS	+	641/1215	214/404	missense_variant c.641T>C p.Val214Ala	Rv3822		hypothetical protein
+Chromosome	4289953	snp	G	A	A:171 G:0	CDS	-	1577/3270	526/1089	missense_variant c.1577C>T p.Ala526Val	Rv3823c	mmpL8	integral membrane transport protein MmpL8
+Chromosome	4290564	snp	T	G	G:201 T:0	CDS	-	966/3270	322/1089	synonymous_variant c.966A>C p.Ala322Ala	Rv3823c	mmpL8	integral membrane transport protein MmpL8
+Chromosome	4290827	snp	G	C	C:195 G:0	CDS	-	703/3270	235/1089	missense_variant c.703C>G p.Arg235Gly	Rv3823c	mmpL8	integral membrane transport protein MmpL8
+Chromosome	4291593	snp	G	A	A:200 G:0								
+Chromosome	4296015	snp	A	G	G:207 A:0	CDS	-	3591/6381	1197/2126	synonymous_variant c.3591T>C p.Asp1197Asp	Rv3825c	pks2	phthioceranic/hydroxyphthioceranic acid synthase
+Chromosome	4307886	snp	G	A	A:146 G:0	CDS	-	1029/1260	343/419	synonymous_variant c.1029C>T p.Arg343Arg	Rv3834c	serS	serine--tRNA ligase
+Chromosome	4311329	snp	G	A	A:202 G:0	CDS	-	379/699	127/232	synonymous_variant c.379C>T p.Leu127Leu	Rv3837c		phosphoglycerate mutase
+Chromosome	4313128	snp	T	C	C:157 T:3	CDS	+	364/777	122/258	missense_variant c.364T>C p.Ser122Pro	Rv3839		hypothetical protein
+Chromosome	4314645	snp	G	A	A:213 G:0	CDS	+	468/546	156/181	synonymous_variant c.468G>A p.Leu156Leu	Rv3841	bfrB	bacterioferritin BfrB
+Chromosome	4316566	snp	G	C	C:196 G:1	CDS	-	31/1029	11/342	missense_variant c.31C>G p.Arg11Gly	Rv3843c		transmembrane protein
+Chromosome	4323006	snp	A	G	G:149 A:1	CDS	+	681/909	227/302	synonymous_variant c.681A>G p.Ala227Ala	Rv3848		transmembrane protein
+Chromosome	4329782	snp	A	G	G:207 A:0								
+Chromosome	4334425	snp	C	G	G:182 C:0	CDS	-	1657/4584	553/1527	missense_variant c.1657G>C p.Glu553Gln	Rv3859c	gltB	glutamate synthase large subunit
+Chromosome	4336597	snp	A	C	C:202 A:0								
+Chromosome	4338595	del	GT	G	G:164 GT:0								
+Chromosome	4339927	snp	C	T	T:178 C:0	CDS	+	1079/1179	360/392	missense_variant c.1079C>T p.Ala360Val	Rv3863		hypothetical protein
+Chromosome	4341333	snp	C	A	A:181 C:0	CDS	+	1064/1209	355/402	stop_gained c.1064C>A p.Ser355*	Rv3864	espE	ESX-1 secretion-associated protein EspE
+Chromosome	4343048	snp	G	C	C:190 G:0	CDS	+	279/552	93/183	missense_variant c.279G>C p.Lys93Asn	Rv3867	espH	ESX-1 secretion-associated protein EspH
+Chromosome	4343679	snp	C	T	T:209 C:0	CDS	+	366/1722	122/573	synonymous_variant c.366C>T p.Ala122Ala	Rv3868	eccA1	ESX-1 secretion system protein EccA1
+Chromosome	4353557	snp	C	T	T:103 C:0	CDS	+	548/2001	183/666	missense_variant c.548C>T p.Pro183Leu	Rv3876	espI	ESX-1 secretion-associated protein EspI
+Chromosome	4356509	snp	G	A	A:188 G:0	CDS	+	1503/1536	501/511	synonymous_variant c.1503G>A p.Gly501Gly	Rv3877	eccD1	ESX-1 secretion system protein EccD1
+Chromosome	4357597	snp	G	C	C:245 G:0	CDS	-	2186/2190	729/729	missense_variant c.2186C>G p.Ser729Cys	Rv3879c	espK	ESX-1 secretion-associated protein EspK
+Chromosome	4358979	ins	C	CG	CG:138 C:4	CDS	-	803/2190	268/729	frameshift_variant c.803dupC p.Val269fs	Rv3879c	espK	ESX-1 secretion-associated protein EspK
+Chromosome	4359165	snp	C	G	G:155 C:0	CDS	-	618/2190	206/729	synonymous_variant c.618G>C p.Thr206Thr	Rv3879c	espK	ESX-1 secretion-associated protein EspK
+Chromosome	4361879	snp	T	C	C:176 T:0	CDS	-	47/1383	16/460	missense_variant c.47A>G p.Asn16Ser	Rv3881c	espB	ESX-1 secretion-associated protein EspB
+Chromosome	4361899	ins	C	CA	CA:155 C:0	CDS	-	26/1383	9/460	frameshift_variant c.26dupT p.Asp10fs	Rv3881c	espB	ESX-1 secretion-associated protein EspB
+Chromosome	4366195	snp	C	T	T:157 C:0	CDS	-	644/1860	215/619	missense_variant c.644G>A p.Gly215Glu	Rv3884c	eccA2	ESX-2 secretion system protein EccA
+Chromosome	4367649	snp	G	A	A:164 G:0	CDS	-	873/1614	291/537	synonymous_variant c.873C>T p.Tyr291Tyr	Rv3885c	eccE2	ESX-2 secretion system protein EccE
+Chromosome	4370593	snp	T	C	C:156 T:1	CDS	-	1092/1530	364/509	synonymous_variant c.1092A>G p.Val364Val	Rv3887c	eccD2	ESX-2 secretion system protein EccD
+Chromosome	4372353	snp	C	G	G:165 C:0	CDS	-	354/1026	118/341	synonymous_variant c.354G>C p.Arg118Arg	Rv3888c		membrane protein
+Chromosome	4372634	snp	G	T	T:189 G:0	CDS	-	73/1026	25/341	missense_variant c.73C>A p.His25Asn	Rv3888c		membrane protein
+Chromosome	4374228	snp	C	T	T:246 C:0	CDS	-	145/324	49/107	missense_variant c.145G>A p.Ala49Thr	Rv3891c	esxD	ESAT-6 like protein EsxD
+Chromosome	4377033	snp	C	G	G:207 C:0	CDS	-	3420/4191	1140/1396	synonymous_variant c.3420G>C p.Ser1140Ser	Rv3894c	eccC2	ESX-2 type VII secretion system protein EccC
+Chromosome	4383144	ins	C	CCGGGG	CCGGGG:150 C:0	CDS	-	496/633	166/210	frameshift_variant c.496_497insCCCCG p.Gly166fs	Rv3897c		hypothetical protein
+Chromosome	4383655	snp	G	A	A:155 G:0	CDS	-	331/333	111/110	stop_gained&splice_region_variant c.331C>T p.Gln111*	Rv3898c		hypothetical protein
+Chromosome	4384007	snp	G	C	C:197 G:0								
+Chromosome	4385187	snp	G	A	A:326 G:0	CDS	-	193/1233	65/410	missense_variant c.193C>T p.Pro65Ser	Rv3899c		hypothetical protein
+Chromosome	4385709	snp	C	G	G:177 C:2	CDS	-	600/936	200/311	synonymous_variant c.600G>C p.Leu200Leu	Rv3900c		hypothetical protein
+Chromosome	4386142	snp	G	A	A:202 G:0	CDS	-	167/936	56/311	missense_variant c.167C>T p.Ser56Leu	Rv3900c		hypothetical protein
+Chromosome	4386228	snp	C	T	T:187 C:2	CDS	-	81/936	27/311	synonymous_variant c.81G>A p.Leu27Leu	Rv3900c		hypothetical protein
+Chromosome	4388832	snp	T	C	C:174 T:2	CDS	-	1601/2541	534/846	missense_variant c.1601A>G p.His534Arg	Rv3903c		hypothetical protein
+Chromosome	4393178	snp	G	A	A:208 G:0								
+Chromosome	4394210	snp	C	G	G:194 C:0	CDS	+	19/2409	7/802	missense_variant c.19C>G p.Arg7Gly	Rv3909		hypothetical protein
+Chromosome	4395387	snp	G	A	A:179 G:0	CDS	+	1196/2409	399/802	missense_variant c.1196G>A p.Ser399Asn	Rv3909		hypothetical protein
+Chromosome	4400660	del	AC	A	A:181 AC:0	CDS	+	478/669	160/222	frameshift_variant c.478delC p.Arg160fs	Rv3911	sigM	ECF RNA polymerase sigma factor SigM
+Chromosome	4407588	snp	C	T	T:175 C:0	CDS	-	615/675	205/224	synonymous_variant c.615G>A p.Ala205Ala	Rv3919c	gid	rRNA small subunit methyltransferase G
+Chromosome	4408920	complex	GGGT	AGGC	AGGC:134 GGGT:0								

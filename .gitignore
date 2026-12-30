@@ -1,0 +1,15 @@
+# raw/trimmed reads and alignments (large)
+data/
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+
+# Snippy: keep only the variant tables
+results/snippy_004-2/*
+!results/snippy_004-2/snps.vcf
+!results/snippy_004-2/snps.tab
+
+# misc
+.snakemake/
+__pycache__/

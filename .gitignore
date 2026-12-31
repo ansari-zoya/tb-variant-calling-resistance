@@ -13,3 +13,5 @@ results/snippy_004-2/*
 # misc
 .snakemake/
 __pycache__/
+results_wf/
+results_wf/

@@ -1,5 +1,7 @@
 samples:
   - 004-2
+  - ERR2704678
+  - ERR5987300
 ref_gbk: data/Mycobacterium_tuberculosis_ancestral_reference.gbk
 outdir: results_wf
 threads: 4

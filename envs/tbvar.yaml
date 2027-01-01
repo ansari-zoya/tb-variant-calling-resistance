@@ -1,0 +1,13 @@
+# QC, trimming, variant calling and the Snakemake workflow
+name: tbvar
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.14.11
+  - fastqc=0.13.0
+  - fastp=1.4.0
+  - multiqc=1.35
+  - snippy=5.0.0
+  - snakemake=9.27.2
+  - samtools=1.24

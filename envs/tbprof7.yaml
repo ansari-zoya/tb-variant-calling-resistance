@@ -1,0 +1,9 @@
+# TB-Profiler 7.0.1 (WHO v3 catalogue); used by the Snakemake workflow via tbprof_env_bin
+name: tbprof7
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12.15
+  - tb-profiler=7.0.1
+  - samtools=1.23

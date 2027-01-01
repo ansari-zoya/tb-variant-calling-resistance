@@ -1,0 +1,9 @@
+# TB-Profiler 4.0.3 (sample 004-2 only; its database was dated Nov 2021)
+name: tbprof
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10.2
+  - tb-profiler=4.0.3
+  - samtools=1.10

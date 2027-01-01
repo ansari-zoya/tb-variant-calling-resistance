@@ -119,6 +119,7 @@ After editing `config.yaml`, a plain `snakemake -n` may want to re-run TB-Profil
 
 ```
 Snakefile, config.yaml   workflow and its settings
+envs/                    conda environment files with pinned tool versions
 results/
   qc_raw/            FastQC reports (raw reads), all three isolates
   trimmed/           fastp reports (HTML, JSON), all three isolates
@@ -137,7 +138,7 @@ Download the sample reads, ancestral reference (`.gbk`) and H37Rv annotation fro
 
 ```bash
 # environment 1: QC, trimming, variant calling
-mamba create -n tbvar -c conda-forge -c bioconda fastqc fastp multiqc snippy snakemake
+mamba env create -f envs/tbvar.yaml
 mamba activate tbvar
 
 mkdir -p results/qc_raw results/trimmed
@@ -153,7 +154,7 @@ snippy --cpus 4 --ram 4 --outdir results/snippy_004-2 \
   --R1 results/trimmed/004-2_1.trim.fastq.gz --R2 results/trimmed/004-2_2.trim.fastq.gz
 
 # environment 2: TB-Profiler 4.0.3
-mamba create -n tbprof -c conda-forge -c bioconda tb-profiler
+mamba env create -f envs/tbprof.yaml
 mamba activate tbprof
 mkdir -p results/tbprofiler_v4
 tb-profiler profile --read1 results/trimmed/004-2_1.trim.fastq.gz \
@@ -161,7 +162,7 @@ tb-profiler profile --read1 results/trimmed/004-2_1.trim.fastq.gz \
   --prefix 004-2 --dir results/tbprofiler_v4 --txt --csv --threads 4
 
 # environment 3: TB-Profiler 7.0.1
-mamba create -n tbprof7 -c conda-forge -c bioconda tb-profiler=7.0.1
+mamba env create -f envs/tbprof7.yaml
 mamba activate tbprof7
 mkdir -p results/tbprofiler_v7
 tb-profiler profile --read1 results/trimmed/004-2_1.trim.fastq.gz \

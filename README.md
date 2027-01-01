@@ -86,7 +86,7 @@ TB-Profiler 7.0.1 reports this variant as resistance-associated, and the "Pre-XD
 - In the unfiltered `snps.raw.vcf` the alternate allele has 10 supporting reads against 56 for the reference (about 15%), the genotype is 0/1 and QUAL is ~0.08. For comparison, rpoB S450L in the same file is 35/35 alternate reads, genotype 1/1.
 - Snippy did not keep it in the filtered `snps.vcf`, while the other four resistance mutations above are present there.
 
-This could be a mixed population, contamination or a mapping artefact. Short-read data cannot tell these apart here, so it is left unresolved.
+A pileup of this position shows the 10 alternative reads split evenly across strands (5 forward, 5 reverse) and all 68 reads at mapping quality 60, so there is no sign of a mapping or strand artefact. It is consistent with a minority subpopulation (mixed infection or heteroresistance) or with contamination, which short-read data at about 50x cannot tell apart, so it is left unresolved.
 
 **Depth note:** ERR5987300 has the lowest depth (50x) and the highest duplication rate. Snippy removes duplicate reads (`samtools markdup -r` in its log), which explains part of the difference between its raw depth and the TB-Profiler depth; I have not investigated the rest. The fixed resistance mutations are well covered, but the read counts behind the gyrA fraction are small.
 

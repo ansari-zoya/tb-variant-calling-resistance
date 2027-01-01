@@ -4,6 +4,21 @@ Whole-genome sequencing analysis of three *Mycobacterium tuberculosis* isolates:
 
 > **Learning project.** This uses public data: sample 004-2 comes from the Galaxy training data (Zenodo record [3960260](https://zenodo.org/record/3960260)); the two extra isolates come from a training dataset of MTBC strains (Zenodo record [5911437](https://zenodo.org/record/5911437)). It is **not a clinical report** and must not be used for treatment decisions.
 
+## Workflow overview
+
+```mermaid
+flowchart TD
+    A["Paired-end reads (FASTQ)"] --> B["FastQC: raw read QC"]
+    A --> C["fastp: adapter and quality trimming"]
+    C --> D["Snippy: align to ancestral reference, call variants"]
+    C --> E["TB-Profiler 7.0.1: lineage and resistance"]
+    D --> F["Manual interpretation: raw VCF and pileup checks of low-frequency calls"]
+    E --> F
+    F --> G["Comparison across isolates"]
+```
+
+Sample 004-2 was also run through TB-Profiler 4.0.3 by hand (see below).
+
 ## Pipeline (sample 004-2)
 
 | # | Step | Tool | Result |

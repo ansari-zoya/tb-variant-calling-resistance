@@ -9,7 +9,7 @@ Whole-genome sequencing analysis of three *Mycobacterium tuberculosis* isolates:
 | # | Step | Tool | Result |
 |---|------|------|--------|
 | 1 | Raw read QC | FastQC | Read 1: 5,319,145 reads, 66% GC, good quality, small adapter signal at read ends |
-| 2 | Trimming | fastp 1.4.0 | 93.2% of pairs kept (4,958,101); Q30 rose from ~87% to 90.7%; duplication 0.56%; ~220x coverage |
+| 2 | Trimming | fastp 1.4.0 | 93.2% of pairs kept (4,958,101); Q30 rose from ~86% to 90.6%; duplication 0.56%; ~220x coverage |
 | 3 | Alignment and variant calling | Snippy 5.0.0 | 1,442 raw calls, 1,088 filtered SNPs; 587 low-coverage regions masked (~2% of genome) |
 | 4 | Lineage and resistance | TB-Profiler 4.0.3 (database Nov 2021) | Lineage 4.4.1.1.1, median depth 188x, genotypic MDR |
 | 5 | Cross-check | grep on Snippy `snps.tab` | All five resistance mutations below confirmed |

@@ -149,7 +149,11 @@ Raw FASTQ files and BAM alignments are **not** included because of their size (s
 
 ## Reproducing the analysis
 
-Download the sample reads, ancestral reference (`.gbk`) and H37Rv annotation from Zenodo record 3960260 into `data/`. For the extra isolates, download the two read files of each run from Zenodo record 5911437 and save them as `data/<run>_1.fastq.gz` and `data/<run>_2.fastq.gz` (the record names them `_R1`/`_R2`; ERR5987300 uses `.R1`/`.R2`), then check them against the MD5 sums listed on the record. To run everything, create the three environments below, then use the workflow above. The manual commands for sample 004-2 are:
+Download the sample reads, ancestral reference (`.gbk`) and H37Rv annotation from Zenodo record 3960260 into `data/`. For the extra isolates, download the two read files of each run from Zenodo record 5911437 and save them as `data/<run>_1.fastq.gz` and `data/<run>_2.fastq.gz` (the record names them `_R1`/`_R2`; ERR5987300 uses `.R1`/`.R2`), then check them against the MD5 sums listed on the record. To run everything, create the three environments below, then use the workflow above.
+
+The files in `envs/` pin the main tools only, not every dependency, so they approximate the original environments.
+
+The manual commands for sample 004-2 are:
 
 ```bash
 # environment 1: QC, trimming, variant calling
@@ -187,9 +191,8 @@ tb-profiler profile --read1 results/trimmed/004-2_1.trim.fastq.gz \
 
 ## Planned work
 
-- Add more isolates from Zenodo record 5911437 (other lineages, animal-adapted members)
-- Follow up the low-frequency gyrA S91P call in ERR5987300
-
+- Resolve whether the low-frequency gyrA S91P reads in ERR5987300 come from a mixed infection, heteroresistance or contamination
+  
 ## Tools and citations
 
 FastQC, fastp, Snippy, TB-Profiler, Snakemake. If you use TB-Profiler, cite:
